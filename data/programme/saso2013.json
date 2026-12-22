@@ -1,0 +1,366 @@
+{
+ "year": 2013,
+ "source": "https://www.cs.drexel.edu/saso2013/program.php",
+ "read": "2026-12-22",
+ "note": "Titles of the keynotes and of the industry talk from the call for participation (https://alice.wu.ac.at/hyperkitty/list/cfp@alice.wu.ac.at/thread/NRPSVUBWUN4L2ASBD7HVXTXIE3RKVCTB). A fourth tutorial, \"Adaptivity via Situation Awareness and Self-Modeling\", is listed there without speakers.",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "David Breen {David E. Breen Dblpdjxbhia}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "No Equations, No Variables: A Computer-Assisted Approach to Modeling Complex Systems",
+     "authors": [
+      "Yannis Kevrekidis"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Distributed Systems and Smart Grid",
+   "chairs": [
+    "Ichiro Satoh {Ichiro Satoh Dblpacxccii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Trust- and Cooperation-Based Solution of a Dynamic Resource Allocation Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Adapting Coalition Formation Among Electric Vehicles in Smart Grids",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Holonic Control Architecture for a Heterogeneous Multi-Objective Smart Micro-Grid",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Models and Algorithms",
+   "chairs": [
+    "Salima Hassas {Salima Hassas Dblpdixchej}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Regulating Concurrency in Software Transactional Memory: An Effective Model-based Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Model-based Design of Self-adapting Networked Signal Processing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "JA-BE-JA: A Distributed Algorithm for Balanced Graph Partitioning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short papers",
+   "chairs": [
+    "Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Search-Based Approach for Architectural Design of Feedback Control Concerns in Self-Adaptive Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simulating Self-Adaptive Component-Based Systems Using MATLAB/Simulink",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-managing Overlays for Infrastructure-less Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Organizing Time Synchronization of Wireless Sensor Networks with Adaptive Value Trackers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constraint-Based Autonomic Reconfiguration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward an Automatic, Online Behavioral Malware Classification System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Advisor Concept for Distributed Self-organizing Systems Acting in Highly Connected Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Configuration Management for Proactive Adaptation in Pervasive Environments",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Industry talk",
+   "chairs": [
+    "Larry Alexander"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Meeting the Challenge of Large-Scale Socio-Technical Systems Development in the Age of Complexity",
+     "authors": [
+      "Jeffrey Wilcox"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Swarms",
+   "chairs": [
+    "Paul Robertson {Paul Robertson Dblpegxefehyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Superdiffusive Dispersion and Mixing of Swarms with Reactive Levy Walks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Sequential Task Allocation in Foraging Swarms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tracking Time-Dependent Scalar Fields with Swarms of Mobile Sensors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling and Analyzing Large Swarms with Covert Leaders",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Autonomic Management and Middleware",
+   "chairs": [
+    "Luciano Baresi {Luciano Baresi Dblpbxlucianobaresi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Framework for the Coordination of Multiple Autonomic Managers in Cloud Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Increasing Efficiency of Data-flow Based Middleware Systems by Adapting Data Generation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "David Breen {David E. Breen Dblpdjxbhia}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Architectured Self-Organized Systems: Toward the Best of Both Worlds by \"Morphogenetic Engineering\"",
+     "authors": [
+      "Rene Doursat {Rene Doursat Dblpecxbfi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Heuristics and Learning",
+   "chairs": [
+    "Giacomo Cabri {Giacomo Cabri Dblpfbxfjga}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Making Mobile Users' Devices Aware of the Surrounding Physical Environment: An Approach Based on Cognitive Heuristics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to be Different: Heterogeneity and Efficiency in Distributed Smart Camera Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Meta-control for Adaptive Cybersecurity in FUZZBUSTER",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Reductionist Approach to Hypothesis-Catching for the Analysis of Self-Organizing Decision-Making Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Wireless Networks",
+   "chairs": [
+    "Ichiro Satoh {Ichiro Satoh Dblpacxccii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adaptive Online Estimation of Temporal Connectivity in Dynamic Wireless Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lightweight Self-organizing Reconfiguration of Opportunistic Infrastructure-mode WiFi Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Social Implications of SASO Systems and Technologies",
+     "authors": [
+      "Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt} [moderator]",
+      "Ingo Scholtes {Ingo Scholtes Dblpsxingoscholtes}",
+      "Mihaela Ulieru {Mihaela Ulieru Dblpigxgid}",
+      "Giuseppe Valetto {Giuseppe Valetto Dblpacxbgfb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Poster session: Demonstrations",
+   "chairs": [
+    "Ada Diaconescu {Ada Diaconescu Dblphfxbegb}"
+   ],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Spatial Computing Meets Realistic Mobile Wireless Problems",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Secure Channel Service for MANETs",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Ants, To-Go: A Portable Demonstration of Large Infrastructure Cyber Defense",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Interactive Graph View of Explicit Trusted Communities in an Open Trusted Desktop Grid System",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Self-Organizing Watch Platform for Assisting and Reminding Personal Activity",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Web Proto: Aggregate Programming for Everyone",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "CamSim: A Distributed Smart Camera Network Simulator",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Self Organising Flexible Demand for Smart Grid",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Toward Systematic Conveying of Architecture Design Knowledge for Self-Adaptive Systems",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Exemplifying Conflict Resolution in Multi-objective Smart Micro-Grids",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Tile Assembly Simulator: A Software Package for Tile-Based Algorithmic Self-Assembly",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Posters",
+   "chairs": [
+    "Daniel J. Dubois {Daniel J. Dubois Dblpgjxhhfj}"
+   ],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Self-synchronization of Nonidentical Machines in Machine-to-Machine Systems",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Self-Organising Services",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "FESAS: Towards a Framework for Engineering Self-Adaptive Systems",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Using CVL to Support Self-Adaptation of Fault-Tolerant Service Compositions",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "ASSISI: Charged Hot Bees Shakin' in the Spotlight",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpacxbgfb": "02/1651",
+  "Dblpacxccii": "02/2288",
+  "Dblpbxlucianobaresi": "b/LucianoBaresi",
+  "Dblpdixchej": "38/2749",
+  "Dblpdjxbhia": "39/1780",
+  "Dblpecxbfi": "42/158",
+  "Dblpegxefehyb": "46/4547-1",
+  "Dblpfbxfjga": "51/5960",
+  "Dblpgjxhhfj": "69/7759",
+  "Dblphfxbegb": "75/1461",
+  "Dblpigxgid": "86/683",
+  "Dblppxjeremyvpitt": "p/JeremyVPitt",
+  "Dblpsxingoscholtes": "s/IngoScholtes"
+ }
+}

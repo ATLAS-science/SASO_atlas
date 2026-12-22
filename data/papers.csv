@@ -133,7 +133,7 @@ edition,year,kind,title,people,session,programme
 2,2008,session,Analysis of Self-Organization,,,saso2008.txt
 2,2008,paper,Using Equation-Free Macroscopic Analysis for Studying Self-Organising Emergent Solutions,Giovanni Samaey; Tom Holvoet; Tom De Wolf,Analysis of Self-Organization,saso2008.txt
 2,2008,paper,A Tale of two Wells: Noise-Induced Adaptiveness in Self-Organized Systems,Bernd Meyer,Analysis of Self-Organization,saso2008.txt
-2,2008,paper,An Emergent System for Self-Aligning and Self-Organizing Shape Primitives,Linge Bai; Manolya Eyiyurekli; David E. Breen,Analysis of Self-Organization,saso2008.txt
+2,2008,paper,An Emergent System for Self-Aligning and Self-Organizing Shape Primitives,Linge Bai; Manolya Eyiyurekli; David Breen,Analysis of Self-Organization,saso2008.txt
 2,2008,session,Posters,,,saso2008.txt
 2,2008,poster,Action Generation Model for Multiple Tasks Based on the Ecological Approach,Manabu Gouko; Koji Ito,Posters,saso2008.txt
 2,2008,poster,Self-Organization of Creole Community in Spatial Language Dynamics,Makoto Nakamura; Takashi Hashimoto; Satoshi Tojo,Posters,saso2008.txt
@@ -346,52 +346,68 @@ edition,year,kind,title,people,session,programme
 6,2012,poster,RinSim: A Simulator for Collective Adaptive Systems in Transportation and Logistics,Rinde R. S. van Lon; Tom Holvoet,Posters,saso2012.txt
 6,2012,poster,Self-Stabilizing Robot Team Formation with Proto: IEEE Self-Adaptive and Self-Organizing Systems 2012 Demo Entry,Jacob Beal; Jeffrey Cleveland; Kyle Usbeck,Posters,saso2012.txt
 6,2012,poster,Automatic Self-Adaptation to Mitigate Software Vulnerabilities: A Fuzzbuster Progress Report (Extended Abstract for Poster),David J. Musliner; Jeffrey M. Rye; Timothy Woods; Tom Marble; Kevin Raison,Posters,saso2012.txt
-7,2013,paper,A Trust- and Cooperation-Based Solution of a Dynamic Resource Allocation Problem,Gerrit Anders; Jan-Philipp Steghöfer; Florian Siefert; Wolfgang Reif,,saso2013.txt
-7,2013,paper,Self-Adapting Coalition Formation Among Electric Vehicles in Smart Grids,Gabriel de Oliveira Ramos; Juan C. Burguillo-Rial; Ana L. C. Bazzan,,saso2013.txt
-7,2013,paper,A Holonic Control Architecture for a Heterogeneous Multi-Objective Smart Micro-Grid,Sylvain Frey; Ada Diaconescu; David Menga; Isabelle M. Demeure,,saso2013.txt
-7,2013,paper,Regulating Concurrency in Software Transactional Memory: An Effective Model-based Approach,Pierangelo di Sanzo; Francesco Del Re; Diego Rughetti; Bruno Ciciani; Francesco Quaglia,,saso2013.txt
-7,2013,paper,Model-based Design of Self-adapting Networked Signal Processing Systems,Julio A. de Oliveira Filho; Zoltán Papp; Relja Djapic; Job Oostveen,,saso2013.txt
-7,2013,paper,JA-BE-JA: A Distributed Algorithm for Balanced Graph Partitioning,Fatemeh Rahimian; Amir Hossein Payberah; Sarunas Girdzijauskas; Márk Jelasity; Seif Haridi,,saso2013.txt
-7,2013,paper,A Search-Based Approach for Architectural Design of Feedback Control Concerns in Self-Adaptive Systems,Sandro Santos Andrade; Raimundo José de Araújo Macêdo,,saso2013.txt
-7,2013,paper,Simulating Self-Adaptive Component-Based Systems Using MATLAB/Simulink,Christian Heinzemann; Jan Rieke; Wilhelm Schäfer,,saso2013.txt
-7,2013,paper,Self-managing Overlays for Infrastructure-less Networks,Luciano Baresi; Sam Guinea; Panteha Saeedi,,saso2013.txt
-7,2013,paper,Self-Organizing Time Synchronization of Wireless Sensor Networks with Adaptive Value Trackers,Önder Gürcan; Kasim Sinan Yildirim,,saso2013.txt
-7,2013,paper,Constraint-Based Autonomic Reconfiguration,John A. Hewson; Paul Anderson; Andrew D. Gordon,,saso2013.txt
-7,2013,paper,"Toward an Automatic, Online Behavioral Malware Classification System",Raymond Canzanese; Moshe Kam; Spiros Mancoridis,,saso2013.txt
-7,2013,paper,An Advisor Concept for Distributed Self-organizing Systems Acting in Highly Connected Environments,Philipp Grosselfinger; Jörg Denzinger; Bernhard Bauer,,saso2013.txt
-7,2013,paper,Configuration Management for Proactive Adaptation in Pervasive Environments,Sebastian VanSyckel; Dominik Schäfer; Gregor Schiele; Christian Becker,,saso2013.txt
-7,2013,paper,Superdiffusive Dispersion and Mixing of Swarms with Reactive Levy Walks,Jacob Beal,,saso2013.txt
-7,2013,paper,Distributed Sequential Task Allocation in Foraging Swarms,Harry Goldingay; Jort van Mourik,,saso2013.txt
-7,2013,paper,Tracking Time-Dependent Scalar Fields with Swarms of Mobile Sensors,Joshua Kirby; Marco Antonio Montes de Oca; Steven Senger; Louis F. Rossi; Chien-Chung Shen,,saso2013.txt
-7,2013,paper,Modeling and Analyzing Large Swarms with Covert Leaders,Yu Sun; Louis F. Rossi; Hao Luan; Chien-Chung Shen,,saso2013.txt
-7,2013,paper,A Framework for the Coordination of Multiple Autonomic Managers in Cloud Environments,Frederico Alvares de Oliveira Jr.; Thomas Ledoux; Rémi Sharrock,,saso2013.txt
-7,2013,paper,Increasing Efficiency of Data-flow Based Middleware Systems by Adapting Data Generation,Herwig Guggi; Bernhard Rinner,,saso2013.txt
-7,2013,paper,Making Mobile Users' Devices Aware of the Surrounding Physical Environment: An Approach Based on Cognitive Heuristics,Matteo Mordacchini; Andrea Passarella; Martin J. Chorley; Gualtiero Colombo; Vlad Tanasescu,,saso2013.txt
-7,2013,paper,Learning to be Different: Heterogeneity and Efficiency in Distributed Smart Camera Networks,Peter R. Lewis; Lukas Esterle; Arjun Chandra; Bernhard Rinner; Xin Yao,,saso2013.txt
-7,2013,paper,Meta-control for Adaptive Cybersecurity in FUZZBUSTER,David J. Musliner; Scott E. Friedman; Jeffrey M. Rye; Tom Marble,,saso2013.txt
-7,2013,paper,A Reductionist Approach to Hypothesis-Catching for the Analysis of Self-Organizing Decision-Making Systems,Heiko Hamann,,saso2013.txt
-7,2013,paper,Adaptive Online Estimation of Temporal Connectivity in Dynamic Wireless Networks,Venkat Iyer; Qingzhi Liu; Stefan Dulman; Koen Langendoen,,saso2013.txt
-7,2013,paper,Lightweight Self-organizing Reconfiguration of Opportunistic Infrastructure-mode WiFi Networks,Daniel J. Dubois; Yosuke Bando; Konosuke Watanabe; Henry Holtzman,,saso2013.txt
 7,2013,talk,From Self-Organizing Mechanisms to Design Patterns to Engineering Self-Organizing Applications,Jose Luis Fernandez-Marquez; Giovanna Di Marzo Serugendo,,saso2013.txt
 7,2013,talk,Formal Models of Social Processes: The Pursuit of Computational Justice in Self-Organising Multi-Agent Systems,Jeremy Pitt; Dídac Busquets; Régis Riveret,,saso2013.txt
 7,2013,talk,Complex Structures and Collective Dynamics in Networked Systems: A Tutorial,Ingo Scholtes; Markus Esch,,saso2013.txt
-7,2013,session,Posters,,,saso2013.txt
-7,2013,poster,Self-Organising Services,Giovanna Di Marzo Serugendo; Jose Luis Fernandez-Marquez,Posters,saso2013.txt
-7,2013,poster,ASSISI: Charged Hot Bees Shakin' in the Spotlight,Thomas Schmickl; Martina Szopek; Michael Bodi; Sibylle Hahshold; Gerald Radspieler; Ronald Thenius; Stjepan Bogdan; Damjan Miklic; Karlo Griparic; Tomislav Haus; Serge Kernbach; Olga Kernbach,Posters,saso2013.txt
-7,2013,poster,Using CVL to Support Self-Adaptation of Fault-Tolerant Service Compositions,Amanda Sávio Nascimento; Cecília M. F. Rubira; Fernando Castor,Posters,saso2013.txt
-7,2013,poster,FESAS: Towards a Framework for Engineering Self-Adaptive Systems,Christian Krupitzer; Sebastian VanSyckel; Christian Becker,Posters,saso2013.txt
+7,2013,session,Keynote,David Breen,,saso2013.txt
+7,2013,keynote,"No Equations, No Variables: A Computer-Assisted Approach to Modeling Complex Systems",Yannis Kevrekidis,Keynote,saso2013.txt
+7,2013,session,Distributed Systems and Smart Grid,Ichiro Satoh,,saso2013.txt
+7,2013,paper,A Trust- and Cooperation-Based Solution of a Dynamic Resource Allocation Problem,Gerrit Anders; Jan-Philipp Steghöfer; Florian Siefert; Wolfgang Reif,Distributed Systems and Smart Grid,saso2013.txt
+7,2013,paper,Self-Adapting Coalition Formation Among Electric Vehicles in Smart Grids,Gabriel de Oliveira Ramos; Juan C. Burguillo-Rial; Ana L. C. Bazzan,Distributed Systems and Smart Grid,saso2013.txt
+7,2013,paper,A Holonic Control Architecture for a Heterogeneous Multi-Objective Smart Micro-Grid,Sylvain Frey; Ada Diaconescu; David Menga; Isabelle M. Demeure,Distributed Systems and Smart Grid,saso2013.txt
+7,2013,session,Models and Algorithms,Salima Hassas,,saso2013.txt
+7,2013,paper,Regulating Concurrency in Software Transactional Memory: An Effective Model-based Approach,Pierangelo di Sanzo; Francesco Del Re; Diego Rughetti; Bruno Ciciani; Francesco Quaglia,Models and Algorithms,saso2013.txt
+7,2013,paper,Model-based Design of Self-adapting Networked Signal Processing Systems,Julio A. de Oliveira Filho; Zoltán Papp; Relja Djapic; Job Oostveen,Models and Algorithms,saso2013.txt
+7,2013,paper,JA-BE-JA: A Distributed Algorithm for Balanced Graph Partitioning,Fatemeh Rahimian; Amir Hossein Payberah; Sarunas Girdzijauskas; Márk Jelasity; Seif Haridi,Models and Algorithms,saso2013.txt
+7,2013,session,Short papers,Jeremy Pitt,,saso2013.txt
+7,2013,paper,A Search-Based Approach for Architectural Design of Feedback Control Concerns in Self-Adaptive Systems,Sandro Santos Andrade; Raimundo José de Araújo Macêdo,Short papers,saso2013.txt
+7,2013,paper,Simulating Self-Adaptive Component-Based Systems Using MATLAB/Simulink,Christian Heinzemann; Jan Rieke; Wilhelm Schäfer,Short papers,saso2013.txt
+7,2013,paper,Self-managing Overlays for Infrastructure-less Networks,Luciano Baresi; Sam Guinea; Panteha Saeedi,Short papers,saso2013.txt
+7,2013,paper,Self-Organizing Time Synchronization of Wireless Sensor Networks with Adaptive Value Trackers,Önder Gürcan; Kasim Sinan Yildirim,Short papers,saso2013.txt
+7,2013,paper,Constraint-Based Autonomic Reconfiguration,John A. Hewson; Paul Anderson; Andrew D. Gordon,Short papers,saso2013.txt
+7,2013,paper,"Toward an Automatic, Online Behavioral Malware Classification System",Raymond Canzanese; Moshe Kam; Spiros Mancoridis,Short papers,saso2013.txt
+7,2013,paper,An Advisor Concept for Distributed Self-organizing Systems Acting in Highly Connected Environments,Philipp Grosselfinger; Jörg Denzinger; Bernhard Bauer,Short papers,saso2013.txt
+7,2013,paper,Configuration Management for Proactive Adaptation in Pervasive Environments,Sebastian VanSyckel; Dominik Schäfer; Gregor Schiele; Christian Becker,Short papers,saso2013.txt
+7,2013,session,Industry talk,Larry Alexander,,saso2013.txt
+7,2013,invited,Meeting the Challenge of Large-Scale Socio-Technical Systems Development in the Age of Complexity,Jeffrey Wilcox,Industry talk,saso2013.txt
+7,2013,session,Swarms,Paul Robertson,,saso2013.txt
+7,2013,paper,Superdiffusive Dispersion and Mixing of Swarms with Reactive Levy Walks,Jacob Beal,Swarms,saso2013.txt
+7,2013,paper,Distributed Sequential Task Allocation in Foraging Swarms,Harry Goldingay; Jort van Mourik,Swarms,saso2013.txt
+7,2013,paper,Tracking Time-Dependent Scalar Fields with Swarms of Mobile Sensors,Joshua Kirby; Marco Antonio Montes de Oca; Steven Senger; Louis F. Rossi; Chien-Chung Shen,Swarms,saso2013.txt
+7,2013,paper,Modeling and Analyzing Large Swarms with Covert Leaders,Yu Sun; Louis F. Rossi; Hao Luan; Chien-Chung Shen,Swarms,saso2013.txt
+7,2013,session,Autonomic Management and Middleware,Luciano Baresi,,saso2013.txt
+7,2013,paper,A Framework for the Coordination of Multiple Autonomic Managers in Cloud Environments,Frederico Alvares de Oliveira Jr.; Thomas Ledoux; Rémi Sharrock,Autonomic Management and Middleware,saso2013.txt
+7,2013,paper,Increasing Efficiency of Data-flow Based Middleware Systems by Adapting Data Generation,Herwig Guggi; Bernhard Rinner,Autonomic Management and Middleware,saso2013.txt
+7,2013,session,Keynote,David Breen,,saso2013.txt
+7,2013,keynote,"Architectured Self-Organized Systems: Toward the Best of Both Worlds by ""Morphogenetic Engineering""",Rene Doursat,Keynote,saso2013.txt
+7,2013,session,Heuristics and Learning,Giacomo Cabri,,saso2013.txt
+7,2013,paper,Making Mobile Users' Devices Aware of the Surrounding Physical Environment: An Approach Based on Cognitive Heuristics,Matteo Mordacchini; Andrea Passarella; Martin J. Chorley; Gualtiero Colombo; Vlad Tanasescu,Heuristics and Learning,saso2013.txt
+7,2013,paper,Learning to be Different: Heterogeneity and Efficiency in Distributed Smart Camera Networks,Peter R. Lewis; Lukas Esterle; Arjun Chandra; Bernhard Rinner; Xin Yao,Heuristics and Learning,saso2013.txt
+7,2013,paper,Meta-control for Adaptive Cybersecurity in FUZZBUSTER,David J. Musliner; Scott E. Friedman; Jeffrey M. Rye; Tom Marble,Heuristics and Learning,saso2013.txt
+7,2013,paper,A Reductionist Approach to Hypothesis-Catching for the Analysis of Self-Organizing Decision-Making Systems,Heiko Hamann,Heuristics and Learning,saso2013.txt
+7,2013,session,Wireless Networks,Ichiro Satoh,,saso2013.txt
+7,2013,paper,Adaptive Online Estimation of Temporal Connectivity in Dynamic Wireless Networks,Venkat Iyer; Qingzhi Liu; Stefan Dulman; Koen Langendoen,Wireless Networks,saso2013.txt
+7,2013,paper,Lightweight Self-organizing Reconfiguration of Opportunistic Infrastructure-mode WiFi Networks,Daniel J. Dubois; Yosuke Bando; Konosuke Watanabe; Henry Holtzman,Wireless Networks,saso2013.txt
+7,2013,session,Panel,,,saso2013.txt
+7,2013,panel,Social Implications of SASO Systems and Technologies,Jeremy Pitt (moderator); Ingo Scholtes; Mihaela Ulieru; Giuseppe Valetto,Panel,saso2013.txt
+7,2013,session,Poster session: Demonstrations,Ada Diaconescu,,saso2013.txt
+7,2013,poster,Spatial Computing Meets Realistic Mobile Wireless Problems,Bernát Wiandt; Vilmos Simon; András Kokuti; Jacob Beal,Poster session: Demonstrations,saso2013.txt
+7,2013,poster,Secure Channel Service for MANETs,Francesco L. De Angelis; Jose Luis Fernandez-Marquez; Giovanna Di Marzo Serugendo,Poster session: Demonstrations,saso2013.txt
+7,2013,poster,"Ants, To-Go: A Portable Demonstration of Large Infrastructure Cyber Defense",Glenn A. Fink; Keith Fligg; Jereme N. Haack,Poster session: Demonstrations,saso2013.txt
+7,2013,poster,Interactive Graph View of Explicit Trusted Communities in an Open Trusted Desktop Grid System,Jan Kantert; Yvonne Bernard; Lukas Klejnowski; Christian Müller-Schloer,Poster session: Demonstrations,saso2013.txt
+7,2013,poster,Self-Organizing Watch Platform for Assisting and Reminding Personal Activity,Kyung Chun Lee; Ki Eun Seong; Soon-Ju Kang,Poster session: Demonstrations,saso2013.txt
+7,2013,poster,Web Proto: Aggregate Programming for Everyone,Kyle Usbeck; Jacob Beal,Poster session: Demonstrations,saso2013.txt
+7,2013,poster,CamSim: A Distributed Smart Camera Network Simulator,Lukas Esterle; Peter R. Lewis; Horatio Caine; Xin Yao; Bernhard Rinner,Poster session: Demonstrations,saso2013.txt
+7,2013,poster,Self Organising Flexible Demand for Smart Grid,Patricio E. Petruzzi; Dídac Busquets; Jeremy Pitt,Poster session: Demonstrations,saso2013.txt
+7,2013,poster,Toward Systematic Conveying of Architecture Design Knowledge for Self-Adaptive Systems,Sandro Santos Andrade; Raimundo José de Araújo Macêdo,Poster session: Demonstrations,saso2013.txt
+7,2013,poster,Exemplifying Conflict Resolution in Multi-objective Smart Micro-Grids,Sylvain Frey; Ada Diaconescu; David Menga; Isabelle M. Demeure,Poster session: Demonstrations,saso2013.txt
+7,2013,poster,Tile Assembly Simulator: A Software Package for Tile-Based Algorithmic Self-Assembly,Tyler Fochtman; Matthew J. Patitz,Poster session: Demonstrations,saso2013.txt
+7,2013,session,Posters,Daniel J. Dubois,,saso2013.txt
 7,2013,poster,Self-synchronization of Nonidentical Machines in Machine-to-Machine Systems,Iva Bojic; Mario Kusek,Posters,saso2013.txt
-7,2013,poster,Spatial Computing Meets Realistic Mobile Wireless Problems,Bernát Wiandt; Vilmos Simon; András Kokuti; Jacob Beal,Posters,saso2013.txt
-7,2013,poster,Secure Channel Service for MANETs,Francesco L. De Angelis; Jose Luis Fernandez-Marquez; Giovanna Di Marzo Serugendo,Posters,saso2013.txt
-7,2013,poster,"Ants, To-Go: A Portable Demonstration of Large Infrastructure Cyber Defense",Glenn A. Fink; Keith Fligg; Jereme N. Haack,Posters,saso2013.txt
-7,2013,poster,Interactive Graph View of Explicit Trusted Communities in an Open Trusted Desktop Grid System,Jan Kantert; Yvonne Bernard; Lukas Klejnowski; Christian Müller-Schloer,Posters,saso2013.txt
-7,2013,poster,Self-Organizing Watch Platform for Assisting and Reminding Personal Activity,Kyung Chun Lee; Ki Eun Seong; Soon-Ju Kang,Posters,saso2013.txt
-7,2013,poster,Web Proto: Aggregate Programming for Everyone,Kyle Usbeck; Jacob Beal,Posters,saso2013.txt
-7,2013,poster,CamSim: A Distributed Smart Camera Network Simulator,Lukas Esterle; Peter R. Lewis; Horatio Caine; Xin Yao; Bernhard Rinner,Posters,saso2013.txt
-7,2013,poster,Self Organising Flexible Demand for Smart Grid,Patricio E. Petruzzi; Dídac Busquets; Jeremy Pitt,Posters,saso2013.txt
-7,2013,poster,Toward Systematic Conveying of Architecture Design Knowledge for Self-Adaptive Systems,Sandro Santos Andrade; Raimundo José de Araújo Macêdo,Posters,saso2013.txt
-7,2013,poster,Exemplifying Conflict Resolution in Multi-objective Smart Micro-Grids,Sylvain Frey; Ada Diaconescu; David Menga; Isabelle M. Demeure,Posters,saso2013.txt
-7,2013,poster,Tile Assembly Simulator: A Software Package for Tile-Based Algorithmic Self-Assembly,Tyler Fochtman; Matthew J. Patitz,Posters,saso2013.txt
+7,2013,poster,Self-Organising Services,Giovanna Di Marzo Serugendo; Jose Luis Fernandez-Marquez,Posters,saso2013.txt
+7,2013,poster,FESAS: Towards a Framework for Engineering Self-Adaptive Systems,Christian Krupitzer; Sebastian VanSyckel; Christian Becker,Posters,saso2013.txt
+7,2013,poster,Using CVL to Support Self-Adaptation of Fault-Tolerant Service Compositions,Amanda Sávio Nascimento; Cecília M. F. Rubira; Fernando Castor,Posters,saso2013.txt
+7,2013,poster,ASSISI: Charged Hot Bees Shakin' in the Spotlight,Thomas Schmickl; Martina Szopek; Michael Bodi; Sibylle Hahshold; Gerald Radspieler; Ronald Thenius; Stjepan Bogdan; Damjan Miklic; Karlo Griparic; Tomislav Haus; Serge Kernbach; Olga Kernbach,Posters,saso2013.txt
 8,2014,session,Tutorials,,,saso2014.txt
 8,2014,talk,Complex Structures and Collective Dynamics in Networked Systems: Foundations for Self-Adaptation and Self-Organization,Ingo Scholtes; Markus Esch,Tutorials,saso2014.txt
 8,2014,talk,Predictable Self-Organization with Computational Fields,Jacob Beal; Mirko Viroli,Tutorials,saso2014.txt
@@ -526,26 +542,29 @@ edition,year,kind,title,people,session,programme
 10,2016,poster,Principle and Evaluation of a Self-Adaptive Multi-Agent System for State Estimation of Electrical Distribution Networks,Alexandre Perles; Guy Camilleri; Olivier Chilard; Dominique Croteau; Marie-Pierre Gleizes,Posters and demonstrations,saso2016.txt
 11,2017,session,Keynotes,,,saso2017.txt
 11,2017,keynote,The Simplicity and Unity Underlying the Complexity of Life,Geoffrey West,Keynotes,saso2017.txt
+11,2017,keynote,Industrial Immune Response to Cyberattacks - Is this even possible?,Lalit K. Mestha,Keynotes,saso2017.txt
 11,2017,keynote,Human-machine synergy: Bringing humans and autonomy into balance,David Garlan,Keynotes,saso2017.txt
-11,2017,session,Networks,,,saso2017.txt
+11,2017,session,Networks,Jacob Beal,,saso2017.txt
 11,2017,paper,"Centralised, Decentralised, and Self-Organised Coverage Maximisation in Smart Camera Networks",Lukas Esterle,Networks,saso2017.txt
 11,2017,paper,Self-Stabilising Target Counting in Wireless Sensor Networks Using Euler Integration,Danilo Pianini; Simon Dobson; Mirko Viroli,Networks,saso2017.txt
 11,2017,paper,PacketSkip: Skip Graph for Multidimensional Search in Structured Peer-to-Peer Systems,Andreas Disterhöft; Andreas Funke; Kalman Graffi,Networks,saso2017.txt
-11,2017,session,Organizations and Institutions,,,saso2017.txt
+11,2017,session,Organizations and Institutions,Jan-Philipp Steghöfer,,saso2017.txt
 11,2017,paper,Interactional Justice and Self-Governance of Open Self-Organising Systems,Jeremy Pitt,Organizations and Institutions,saso2017.txt
 11,2017,paper,A Requirements Model for Adaptive Multi-Organizational Systems,Mahmut Tamersoy; Erdem Eser Ekinci; Riza Cenk Erdur; Oguz Dikenelli,Organizations and Institutions,saso2017.txt
-11,2017,session,Resource and Network Management,,,saso2017.txt
+11,2017,session,Resource and Network Management,Jean Botev,,saso2017.txt
 11,2017,paper,Xor-Overlay Topology Management beyond Kademlia,Erick Lavoie; Miguel Correia; Laurie J. Hendren,Resource and Network Management,saso2017.txt
 11,2017,paper,Resource Adaptation via Test-Based Software Minimization,Arpit Christi; Alex Groce; Rahul Gopinath,Resource and Network Management,saso2017.txt
 11,2017,paper,Self Adaptive Safe Provisioning of Wireless Power Using DCOPs,Cornelis Jan van Leeuwen; Kasim Sinan Yildirim; Przemyslaw Pawelczak,Resource and Network Management,saso2017.txt
-11,2017,session,Fundamentals of Self-Organization,,,saso2017.txt
+11,2017,session,Fundamentals of Self-Organization,Simon Dobson,,saso2017.txt
 11,2017,paper,Edge Detection in Static and Dynamic Environments using Robot Swarms,Yara Khaluf,Fundamentals of Self-Organization,saso2017.txt
 11,2017,paper,Compositional Blocks for Optimal Self-Healing Gradients,Giorgio Audrito; Roberto Casadei; Ferruccio Damiani; Mirko Viroli,Fundamentals of Self-Organization,saso2017.txt
 11,2017,paper,Multi-Level Control Mechanisms for Non-Structured and Structured 2-Dimensional Self-Assembling,Ciprian Ionut Paduraru; Radu Stefan Mincu; Gheorghe Stefanescu,Fundamentals of Self-Organization,saso2017.txt
-11,2017,session,Fundamentals of Self-Adaptation,,,saso2017.txt
+11,2017,session,Fundamentals of Self-Adaptation,Antonio Bucchiarone,,saso2017.txt
 11,2017,paper,Decentrally Coordinated Execution of Adaptations in Distributed Self-Adaptive Software Systems,Martin Weißbach; Philipp Chrszon; Thomas Springer; Alexander Schill,Fundamentals of Self-Adaptation,saso2017.txt
 11,2017,paper,Embedding Verification Concerns in Self-Adaptive System Code,Sharmin Jahan; Allen Marshall; Rose F. Gamble,Fundamentals of Self-Adaptation,saso2017.txt
 11,2017,paper,Identifying Self-Organization and Adaptability in Complex Adaptive Systems,Lachlan Birdsey; Claudia Szabo; Katrina Falkner,Fundamentals of Self-Adaptation,saso2017.txt
+11,2017,session,Panel,,,saso2017.txt
+11,2017,panel,Human Roles & Interactions with(in) SASO Systems,Seth Frey; Rose F. Gamble; Jerzy W. Rozenblit,Panel,saso2017.txt
 11,2017,session,Doctoral Symposium,,,saso2017.txt
 11,2017,paper,Hybrid Planning in Self-Adaptive Systems,Ashutosh Pandey,Doctoral Symposium,saso2017.txt
 11,2017,paper,Conflict Handling for Autonomic Systems,Gilles Neyens,Doctoral Symposium,saso2017.txt

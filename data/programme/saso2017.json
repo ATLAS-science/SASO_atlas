@@ -1,8 +1,8 @@
 {
  "year": 2017,
- "source": "https://www.proceedings.com/content/036/036496webtoc.pdf",
+ "source": "https://saso2017.telecom-paristech.fr/resources/FASstar2017_program_v5.pdf",
  "read": "2026-12-22",
- "note": "Sessions from the table of contents of the proceedings (no session chairs there); keynotes from the conference site.",
+ "note": "The order of the papers is the one of the proceedings; the programme names no chair for the keynotes, the panel and the tutorial.",
  "sessions": [
   {
    "title": "Keynotes",
@@ -17,6 +17,13 @@
     },
     {
      "kind": "keynote",
+     "title": "Industrial Immune Response to Cyberattacks - Is this even possible?",
+     "authors": [
+      "Lalit K. Mestha"
+     ]
+    },
+    {
+     "kind": "keynote",
      "title": "Human-machine synergy: Bringing humans and autonomy into balance",
      "authors": [
       "David Garlan {David Garlan Dblpabxccab}"
@@ -26,7 +33,9 @@
   },
   {
    "title": "Networks",
-   "chairs": [],
+   "chairs": [
+    "Jacob Beal {Jacob Beal Dblpecxbjfd}"
+   ],
    "items": [
     {
      "kind": "paper",
@@ -47,7 +56,9 @@
   },
   {
    "title": "Organizations and Institutions",
-   "chairs": [],
+   "chairs": [
+    "Jan-Philipp Steghöfer {Jan-Philipp Steghöfer Dblpbgxhbch}"
+   ],
    "items": [
     {
      "kind": "paper",
@@ -63,7 +74,9 @@
   },
   {
    "title": "Resource and Network Management",
-   "chairs": [],
+   "chairs": [
+    "Jean Botev {Jean Botev Dblpfdxdcjf}"
+   ],
    "items": [
     {
      "kind": "paper",
@@ -84,7 +97,9 @@
   },
   {
    "title": "Fundamentals of Self-Organization",
-   "chairs": [],
+   "chairs": [
+    "Simon Dobson {Simon Dobson Dblpdxsimonadobson}"
+   ],
    "items": [
     {
      "kind": "paper",
@@ -105,7 +120,9 @@
   },
   {
    "title": "Fundamentals of Self-Adaptation",
-   "chairs": [],
+   "chairs": [
+    "Antonio Bucchiarone {Antonio Bucchiarone Dblphixgbg}"
+   ],
    "items": [
     {
      "kind": "paper",
@@ -121,6 +138,21 @@
      "kind": "paper",
      "title": "Identifying Self-Organization and Adaptability in Complex Adaptive Systems",
      "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Human Roles & Interactions with(in) SASO Systems",
+     "authors": [
+      "Seth Frey",
+      "Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}",
+      "Jerzy W. Rozenblit {Jerzy W. Rozenblit Dblpdgxcbej}"
+     ]
     }
    ]
   },
@@ -178,6 +210,13 @@
   }
  ],
  "dblp": {
-  "Dblpabxccab": "01/2201"
+  "Dblpabxccab": "01/2201",
+  "Dblpbgxhbch": "16/7127",
+  "Dblpcfxcbjd": "25/2193",
+  "Dblpdgxcbej": "36/2149",
+  "Dblpdxsimonadobson": "d/SimonADobson",
+  "Dblpecxbjfd": "42/1953",
+  "Dblpfdxdcjf": "53/3295",
+  "Dblphixgbg": "78/616"
  }
 }
