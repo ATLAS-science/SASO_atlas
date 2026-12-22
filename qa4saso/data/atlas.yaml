@@ -5,8 +5,8 @@ id: qa4saso
 short: "QA4SASO"
 name: "Workshop on Quality Assurance for Self-Adaptive, Self-Organising Systems"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/SASO_atlas
-site: https://zebozebo702.github.io/SASO_atlas/qa4saso/
+repo: https://github.com/ATLAS-science/SASO_atlas
+site: https://atlas-science.github.io/SASO_atlas/qa4saso/
 intro: >-
   Every circle is a person who gave a paper or a talk at QA4SASO, the Workshop on Quality Assurance for Self-Adaptive, Self-Organising Systems:
   a workshop on testing systems that change themselves while they run.

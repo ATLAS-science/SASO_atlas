@@ -1,6 +1,6 @@
 # SASO Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/SASO_atlas/**
+**Open the atlas: https://atlas-science.github.io/SASO_atlas/**
 
 A map of the people of **SASO, the IEEE International Conference on Self-Adaptive and Self-Organizing Systems**: the
 meeting on systems that change themselves when the world around them changes (self-adaptive) and in which order
@@ -18,7 +18,7 @@ Type a name or a word of a title in the search box.
 
 SASO met 13 times, from 2007 (Cambridge, Massachusetts) to 2019 (Umeå). In 2020 it was joined with ICAC, the International
 Conference on Autonomic Computing, into **ACSOS**. ICAC and ACSOS have an atlas of their own:
-[ACSOS (ICAC)](https://zebozebo702.github.io/ICAC_atlas/).
+[ACSOS (ICAC)](https://atlas-science.github.io/ICAC_atlas/).
 
 ## What is inside
 
@@ -67,27 +67,27 @@ ICAC, are in the ACSOS (ICAC) atlas.
 
 | Workshop | Full name | Years | Folder |
 |---|---|---|---|
-| [SELFMAN](https://zebozebo702.github.io/SASO_atlas/dsm/) | Workshop on Decentralized Self Management for Grids, P2P, and User Communities (2009: Workshop on Architectures and Languages for Self-Managing Distributed Systems) | 2008, 2009 | [`dsm/`](dsm/) |
-| [ECOSOA](https://zebozebo702.github.io/SASO_atlas/ecosoa/) | International Workshop on Environment-Mediated Coordination in Self-Organizing and Self-Adaptive Systems | 2008 | [`ecosoa/`](ecosoa/) |
-| [SARC](https://zebozebo702.github.io/SASO_atlas/sarc/) | Workshop on Self-Adaptation for Robustness and Cooperation in Holonic Multi-Agent Systems | 2008 | [`sarc/`](sarc/) |
-| [Metareasoning](https://zebozebo702.github.io/SASO_atlas/metareasoning/) | Workshop on Metareasoning in Self-Adaptive Systems | 2009 | [`metareasoning/`](metareasoning/) |
-| [QTESO](https://zebozebo702.github.io/SASO_atlas/qteso/) | International Workshop on Quality in Techno-Social Systems | 2010 | [`qteso/`](qteso/) |
-| [SAN](https://zebozebo702.github.io/SASO_atlas/san/) | Workshop on Self-Adaptive Networking | 2010 | [`san/`](san/) |
-| [SEISMYC](https://zebozebo702.github.io/SASO_atlas/seismyc/) | Workshop on Socio-Economics Inspiring Self-Managed Systems and Concepts | 2010 | [`seismyc/`](seismyc/) |
-| [TSOS](https://zebozebo702.github.io/SASO_atlas/tsos/) | Workshop on Trustworthy Self-Organizing Systems | 2010, 2011 | [`tsos/`](tsos/) |
-| [AWARE (AWARENESS)](https://zebozebo702.github.io/SASO_atlas/aware/) | Workshop on Challenges for Achieving Self-Awareness in Autonomic Systems | 2011, 2012, 2013 | [`aware/`](aware/) |
-| [SASO^ST (SocioAware)](https://zebozebo702.github.io/SASO_atlas/sasost/) | International Workshop on Self-Adaptive and Self-Organising Socio-Technical Systems | 2011, 2013, 2014, 2015, 2016, 2017 | [`sasost/`](sasost/) |
-| [AHANS](https://zebozebo702.github.io/SASO_atlas/ahans/) | Workshop on Adaptive Host and Network Security (2015: Diagnosing, Reacting, Evading and Maneuvering, DREAM) | 2012, 2013, 2015 | [`ahans/`](ahans/) |
-| [ASENSIS](https://zebozebo702.github.io/SASO_atlas/asensis/) | International Workshop on Adaptive Service Ecosystems: Nature and Socially Inspired Solutions | 2012 | [`asensis/`](asensis/) |
-| [Eval4SASO](https://zebozebo702.github.io/SASO_atlas/eval4saso/) | Workshop on Evaluation of Self-Adaptive and Self-Organizing Systems: Tools, Techniques and Case Studies | 2012 | [`eval4saso/`](eval4saso/) |
-| [TOAST](https://zebozebo702.github.io/SASO_atlas/toast/) | Workshop on Technologies for the Organisation, Adaptation and Simulation of Transportation Systems | 2012 | [`toast/`](toast/) |
-| [QA4SASO](https://zebozebo702.github.io/SASO_atlas/qa4saso/) | Workshop on Quality Assurance for Self-Adaptive, Self-Organising Systems | 2014, 2015, 2016 | [`qa4saso/`](qa4saso/) |
-| [SCOPES](https://zebozebo702.github.io/SASO_atlas/scopes/) | Spatial and Collective Pervasive Computing Systems Workshop | 2015 | [`scopes/`](scopes/) |
-| [FMEC/ISCW](https://zebozebo702.github.io/SASO_atlas/fmeciscw/) | International Joint Workshops on Fog and Mobile Edge Computing, and on Information Security and Privacy for Mobile Cloud Computing, Web and Internet of Things | 2016 | [`fmeciscw/`](fmeciscw/) |
-| [ACCO](https://zebozebo702.github.io/SASO_atlas/acco/) | IEEE Workshop on Automation of Cloud Configuration and Operations | 2017 | [`acco/`](acco/) |
-| [ACS](https://zebozebo702.github.io/SASO_atlas/acs/) | International Workshop on Autonomics and Cloud Security | 2017 | [`acs/`](acs/) |
-| [AMLCS](https://zebozebo702.github.io/SASO_atlas/amlcs/) | Workshop on Autonomic Management of Large Scale Container-based Systems | 2017 | [`amlcs/`](amlcs/) |
-| [ASBDA](https://zebozebo702.github.io/SASO_atlas/asbda/) | International Workshop on Autonomic Systems for Big Data Analytics | 2017 | [`asbda/`](asbda/) |
+| [SELFMAN](https://atlas-science.github.io/SASO_atlas/dsm/) | Workshop on Decentralized Self Management for Grids, P2P, and User Communities (2009: Workshop on Architectures and Languages for Self-Managing Distributed Systems) | 2008, 2009 | [`dsm/`](dsm/) |
+| [ECOSOA](https://atlas-science.github.io/SASO_atlas/ecosoa/) | International Workshop on Environment-Mediated Coordination in Self-Organizing and Self-Adaptive Systems | 2008 | [`ecosoa/`](ecosoa/) |
+| [SARC](https://atlas-science.github.io/SASO_atlas/sarc/) | Workshop on Self-Adaptation for Robustness and Cooperation in Holonic Multi-Agent Systems | 2008 | [`sarc/`](sarc/) |
+| [Metareasoning](https://atlas-science.github.io/SASO_atlas/metareasoning/) | Workshop on Metareasoning in Self-Adaptive Systems | 2009 | [`metareasoning/`](metareasoning/) |
+| [QTESO](https://atlas-science.github.io/SASO_atlas/qteso/) | International Workshop on Quality in Techno-Social Systems | 2010 | [`qteso/`](qteso/) |
+| [SAN](https://atlas-science.github.io/SASO_atlas/san/) | Workshop on Self-Adaptive Networking | 2010 | [`san/`](san/) |
+| [SEISMYC](https://atlas-science.github.io/SASO_atlas/seismyc/) | Workshop on Socio-Economics Inspiring Self-Managed Systems and Concepts | 2010 | [`seismyc/`](seismyc/) |
+| [TSOS](https://atlas-science.github.io/SASO_atlas/tsos/) | Workshop on Trustworthy Self-Organizing Systems | 2010, 2011 | [`tsos/`](tsos/) |
+| [AWARE (AWARENESS)](https://atlas-science.github.io/SASO_atlas/aware/) | Workshop on Challenges for Achieving Self-Awareness in Autonomic Systems | 2011, 2012, 2013 | [`aware/`](aware/) |
+| [SASO^ST (SocioAware)](https://atlas-science.github.io/SASO_atlas/sasost/) | International Workshop on Self-Adaptive and Self-Organising Socio-Technical Systems | 2011, 2013, 2014, 2015, 2016, 2017 | [`sasost/`](sasost/) |
+| [AHANS](https://atlas-science.github.io/SASO_atlas/ahans/) | Workshop on Adaptive Host and Network Security (2015: Diagnosing, Reacting, Evading and Maneuvering, DREAM) | 2012, 2013, 2015 | [`ahans/`](ahans/) |
+| [ASENSIS](https://atlas-science.github.io/SASO_atlas/asensis/) | International Workshop on Adaptive Service Ecosystems: Nature and Socially Inspired Solutions | 2012 | [`asensis/`](asensis/) |
+| [Eval4SASO](https://atlas-science.github.io/SASO_atlas/eval4saso/) | Workshop on Evaluation of Self-Adaptive and Self-Organizing Systems: Tools, Techniques and Case Studies | 2012 | [`eval4saso/`](eval4saso/) |
+| [TOAST](https://atlas-science.github.io/SASO_atlas/toast/) | Workshop on Technologies for the Organisation, Adaptation and Simulation of Transportation Systems | 2012 | [`toast/`](toast/) |
+| [QA4SASO](https://atlas-science.github.io/SASO_atlas/qa4saso/) | Workshop on Quality Assurance for Self-Adaptive, Self-Organising Systems | 2014, 2015, 2016 | [`qa4saso/`](qa4saso/) |
+| [SCOPES](https://atlas-science.github.io/SASO_atlas/scopes/) | Spatial and Collective Pervasive Computing Systems Workshop | 2015 | [`scopes/`](scopes/) |
+| [FMEC/ISCW](https://atlas-science.github.io/SASO_atlas/fmeciscw/) | International Joint Workshops on Fog and Mobile Edge Computing, and on Information Security and Privacy for Mobile Cloud Computing, Web and Internet of Things | 2016 | [`fmeciscw/`](fmeciscw/) |
+| [ACCO](https://atlas-science.github.io/SASO_atlas/acco/) | IEEE Workshop on Automation of Cloud Configuration and Operations | 2017 | [`acco/`](acco/) |
+| [ACS](https://atlas-science.github.io/SASO_atlas/acs/) | International Workshop on Autonomics and Cloud Security | 2017 | [`acs/`](acs/) |
+| [AMLCS](https://atlas-science.github.io/SASO_atlas/amlcs/) | Workshop on Autonomic Management of Large Scale Container-based Systems | 2017 | [`amlcs/`](amlcs/) |
+| [ASBDA](https://atlas-science.github.io/SASO_atlas/asbda/) | International Workshop on Autonomic Systems for Big Data Analytics | 2017 | [`asbda/`](asbda/) |
 
 ## Not in yet
 
@@ -99,7 +99,7 @@ ICAC, are in the ACSOS (ICAC) atlas.
 ## One of several conference atlases
 
 This atlas is built with the same tools and the same data format as the other conference atlases
-(for example the [IWLS Authors Atlas](https://github.com/ZeboZebo702/IWLS_ATLAS)). Every build also writes
+(for example the [IWLS Authors Atlas](https://github.com/ATLAS-science/IWLS_ATLAS)). Every build also writes
 [`docs/exchange.json`](docs/exchange.json) in the shared format described in
 [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md), so that a combined atlas can follow one person
 across conferences.

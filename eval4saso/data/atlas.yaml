@@ -5,8 +5,8 @@ id: eval4saso
 short: "Eval4SASO"
 name: "Workshop on Evaluation of Self-Adaptive and Self-Organizing Systems: Tools, Techniques and Case Studies"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/SASO_atlas
-site: https://zebozebo702.github.io/SASO_atlas/eval4saso/
+repo: https://github.com/ATLAS-science/SASO_atlas
+site: https://atlas-science.github.io/SASO_atlas/eval4saso/
 intro: >-
   Every circle is a person who gave a paper or a talk at Eval4SASO, the Workshop on Evaluation of Self-Adaptive and Self-Organizing Systems: Tools, Techniques and Case Studies:
   a one-time workshop on measuring how well self-adaptive systems work.

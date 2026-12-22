@@ -5,8 +5,8 @@ id: metareasoning
 short: "Metareasoning"
 name: "Workshop on Metareasoning in Self-Adaptive Systems"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/SASO_atlas
-site: https://zebozebo702.github.io/SASO_atlas/metareasoning/
+repo: https://github.com/ATLAS-science/SASO_atlas
+site: https://atlas-science.github.io/SASO_atlas/metareasoning/
 intro: >-
   Every circle is a person who gave a paper or a talk at Metareasoning, the Workshop on Metareasoning in Self-Adaptive Systems:
   a one-time workshop on programs that think about their own thinking: they check how well they reason and change it.

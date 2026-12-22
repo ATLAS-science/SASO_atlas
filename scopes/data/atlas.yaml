@@ -5,8 +5,8 @@ id: scopes
 short: "SCOPES"
 name: "Spatial and Collective Pervasive Computing Systems Workshop"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/SASO_atlas
-site: https://zebozebo702.github.io/SASO_atlas/scopes/
+repo: https://github.com/ATLAS-science/SASO_atlas
+site: https://atlas-science.github.io/SASO_atlas/scopes/
 intro: >-
   Every circle is a person who gave a paper or a talk at SCOPES, the Spatial and Collective Pervasive Computing Systems Workshop:
   a one-time workshop on programming many devices spread over a place (a street, a city) as one whole.
