@@ -92,8 +92,8 @@ ICAC, are in the ACSOS (ICAC) atlas.
 
 ## Not in yet
 
-- The programme of 2011, the keynotes of 2014, the titles of the keynotes of 2015.
-- The session chairs of 2007-2009, 2012, 2014, 2015 and 2018.
+- The titles of the keynotes of 2015.
+- The session chairs of 2007-2009, 2011 and 2015.
 - The programmes of most workshops.
 - Affiliations.
 

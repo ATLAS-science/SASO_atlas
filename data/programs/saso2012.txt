@@ -3,53 +3,55 @@
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
 # checked 2026-12-22 against Crossref (https://api.crossref.org/, the IEEE records of the proceedings): dblp lists every paper.
 # All papers of the proceedings, in the order of their first pages.
-# programme: https://www.proceedings.com/content/016/016963webtoc.pdf (read 2026-12-22)
-#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 29 papers of the proceedings placed in their sessions, 3 talks only in the programme, 7 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
-#   Sessions from the table of contents of the proceedings (no session chairs there); keynotes and tutorials from https://lists.cs.umbc.edu/pipermail/agents/Week-of-Mon-20120813/002244.html
-@session Keynotes | 
-@keynote Secrets of Swarms Architects: Understanding Construction Dynamics in Ant Colonies | Guy Theraulaz {Guy Theraulaz Dblpegxghij}
-@keynote Social Consensus as a Self-organization Phenomenon | Maxi San Miguel
+# programme: http://saso2012.univ-lyon1.fr/program.php (copy of 2021-12-05 on https://web.archive.org/) (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 29 papers of the proceedings placed in their sessions, 4 talks only in the programme, 7 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   Tutorials from the proceedings.
 @session Tutorials | 
 @talk How to Build Self-Modeling Systems | Christopher Landauer {Christopher Landauer Dblpdcxbef}; Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}; Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}
 @talk Architectural Styles for Adaptive Systems: A Tutorial | Luciano Baresi {Luciano Baresi Dblpbxlucianobaresi}; Sam Guinea {Sam Guinea Dblpahxchhc}
 @talk Engineering Organised Adaptation: A Tutorial | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Alexander Artikis {Alexander Artikis Dblpaxaartikis}
 @talk Metaheuristic Algorithms for Self-Organizing Systems: A Tutorial | Xin-She Yang {Xin-She Yang Dblpbexgbhiyb}
-@session Biologically-Inspired Self-Organization | 
+@session Keynote | Salima Hassas {Salima Hassas Dblpdixchej}
+@keynote Secrets of Swarms Architects: Understanding Construction Dynamics in Ant Colonies | Guy Theraulaz {Guy Theraulaz Dblpegxghij}
+@session Biologically-Inspired Self-Organization I | Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
 Directional Bias and Pheromone for Discovery and Coverage on Networks | Glenn A. Fink {Glenn A. Fink Dblpifxjag}; Kenneth S. Berenhaut {Kenneth S. Berenhaut Dblpjhxfeib}; Christopher S. Oehmen {Christopher S. Oehmen Dblpcjxccec}
 Simulating Human Single Motor Units Using Self-Organizing Agents | Önder Gürcan {Önder Gürcan Dblpdexejhf}; Carole Bernon {Carole Bernon Dblpbaxca}; Kemal S. Türker {Kemal S. Türker Dblpbbhxdhaf}; Jean-Pierre Mano {Jean-Pierre Mano Dblpajxfbg}; Pierre Glize {Pierre Glize Dblpdixgbbd}; Oguz Dikenelli {Oguz Dikenelli Dblpgixggbd}
 The Role of Memory in Stabilizing Swarms | Jennifer M. Miller {Jennifer M. Miller Dblpbcdxigef}; Louis F. Rossi {Louis F. Rossi Dblpdhxbbig}; Hao Luan {Hao Luan Dblpdcxegff}; Chien-Chung Shen {Chien-Chung Shen Dblpjjxeag}
-@session Engineering Self-Adaptive Systems | 
-On the Influence of Inter-Agent Variation on Multi-Agent Algorithms Solving a Dynamic Task Allocation Problem under Uncertainty | Gerrit Anders {Gerrit Anders Dblpebxbajec}; Christian Hinrichs {Christian Hinrichs Dblpbcdxigfg}; Florian Siefert {Florian Siefert Dblpbbhxgada}; Pascal Behrmann {Pascal Behrmann Dblpbcdxigfb}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}; Michael Sonnenschein {Michael Sonnenschein Dblpsxmichaelsonnenschein}
-Realizing a Proactive, Self-Optimizing System Behavior within Adaptive, Heterogeneous Many-Core Architectures | David Kramer {David Kramer Dblpfaxgbdf}; Wolfgang Karl {Wolfgang Karl Dblpfcxghbh}
-@session SASO and Software Engineering | 
-Towards Meta-Adaptation Support with Reusable and Composable Adaptation Components | Ning Gui {Ning Gui Dblpdaxdaei}; Vincenzo De Florio {Vincenzo De Florio Dblpefxbeje}
-Towards Dynamic Evolution of Self-Adaptive Systems Based on Dynamic Updating of Control Loops | Hiroyuki Nakagawa {Hiroyuki Nakagawa Dblphfxgief}; Akihiko Ohsuga {Akihiko Ohsuga Dblpdfxccij}; Shinichi Honiden {Shinichi Honiden Dblpbbxcfcc}
-Controlling Self-Organising Software Applications with Archetypes | Bassem Debbabi {Bassem Debbabi Dblpedxicji}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Philippe Lalanda {Philippe Lalanda Dblpdexefab}
-@session Self-Organizing Distributed Systems | 
-Gossip-Based Learning under Drifting Concepts in Fully Distributed Networks | István Hegedüs {István Hegedüs Dblpbbxidje}; Róbert Ormándi {Róbert Ormándi Dblpdfxegeh}; Márk Jelasity {Márk Jelasity Dblpjjxgbi}
-An Extremum Seeking Algorithm for Message Batching in Total Order Protocols | Diego Didona {Diego Didona Dblpijxbbbee}; Daniele Carnevale {Daniele Carnevale Dblpeaxhbdjyb}; Sergio Galeani {Sergio Galeani Dblpeexbgdb}; Paolo Romano {Paolo Romano Dblprxpaoloromanoa}
-Reconfiguration Primitives for Self-Adapting Overlays in Distributed Publish-Subscribe Systems | Elisabetta Di Nitto {Elisabetta Di Nitto Dblphgxegdf}; Daniel J. Dubois {Daniel J. Dubois Dblpgjxhhfj}; Alessandro Margara {Alessandro Margara Dblpafxhdia}
-Bridging Interference Barriers in Self-Organized Synchronization | Parth Amin {Parth Amin Dblpicxbaidg}; Vishnu Prasad Kaushik Ganesan {Vishnu Prasad Kaushik Ganesan Dblpbcdxigff}; Olav Tirkkonen {Olav Tirkkonen Dblpfexdag}
-@session Self-Organization in Socio-Economic Systems | 
-Self-Organising Common-Pool Resource Allocation and Canons of Distributive Justice | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Julia Schaumeier {Julia Schaumeier Dblphixbadad}; Dídac Busquets {Dídac Busquets Dblpjhxcfhf}; Sam Macbeth {Sam Macbeth Dblpdjxbaffa}
-Optimised Reputation-Based Adaptive Punishment for Limited Observability | Samhar Mahmoud {Samhar Mahmoud Dblpidxbahbg}; Daniel Villatoro {Daniel Villatoro Dblpihxghe}; Jeroen Keppens {Jeroen Keppens Dblpdhxbegj}; Michael Luck {Michael Luck Dblpajxggeb}
-@session Self-Organization in Networks | 
-Constructing Communication Networks with Evolved Digital Organisms | David B. Knoester {David B. Knoester Dblpjjxgbef}; Philip K. McKinley {Philip K. McKinley Dblpmxphilipkmckinley}
-Dealing with Bootstrapping, Maintenance, and Network Partitions and Mergers in Structured Overlay Networks | Tallat M. Shafaat {Tallat M. Shafaat Dblpdfxedic}; Ali Ghodsi {Ali Ghodsi Dblphbxeccgyc}; Seif Haridi {Seif Haridi Dblphxseifharidi}
-Can Degree Correlation Help to Design Resilient Superpeer Networks? | Animesh Srivastava {Animesh Srivastava Dblpbcdxigfi}; Niloy Ganguly {Niloy Ganguly Dblpfcxgjih}; Fernando Peruani {Fernando Peruani Dblpgfxbfcc}; Bivas Mitra {Bivas Mitra Dblpejxeiad}
-@session Biologically-Inspired Self-Organization (short papers) | 
+@session Biologically-Inspired Self-Organization II | Jacob Beal {Jacob Beal Dblpecxbjfd}
 Gradient-Based Self-Organisation Patterns of Anticipative Adaptation | Sara Montagna {Sara Montagna Dblpcaxbacf}; Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
 Modelling Situated Action Based on Affordances and Stigmergy | Zoubida Afoutni {Zoubida Afoutni Dblpbcdxigfc}; François Guerrin {François Guerrin Dblpidxcdeb}; Rémy Courdier {Rémy Courdier Dblpaexbdja}
 Mutational Analysis-Inspired Algorithms for Cells Self-Organization towards a Dynamic under Viability Constraints | Alexandra Fronville {Alexandra Fronville Dblpjfxhaf}; Abdoulaye Sarr {Abdoulaye Sarr Dblpcdxjaga}; Pascal Ballet {Pascal Ballet Dblpjfxgabj}; Vincent Rodin {Vincent Rodin Dblpaixcdcf}
-@session Engineering Self-Adaptive Systems (short papers) | 
+@session Engineering Self-Adaptive Systems | Jean-Pierre Georgé {Jean-Pierre Georgé Dblpbbxbfhc}
+On the Influence of Inter-Agent Variation on Multi-Agent Algorithms Solving a Dynamic Task Allocation Problem under Uncertainty | Gerrit Anders {Gerrit Anders Dblpebxbajec}; Christian Hinrichs {Christian Hinrichs Dblpbcdxigfg}; Florian Siefert {Florian Siefert Dblpbbhxgada}; Pascal Behrmann {Pascal Behrmann Dblpbcdxigfb}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}; Michael Sonnenschein {Michael Sonnenschein Dblpsxmichaelsonnenschein}
 Fast Precise Distributed Control for Energy Demand Management | Jacob Beal {Jacob Beal Dblpecxbjfd}; Jeffrey Berliner {Jeffrey Berliner Dblpbcdxigei}; Kevin Hunter {Kevin Hunter Dblpbcdxigfd}
-@session SASO and Software Engineering (short papers) | 
+Realizing a Proactive, Self-Optimizing System Behavior within Adaptive, Heterogeneous Many-Core Architectures | David Kramer {David Kramer Dblpfaxgbdf}; Wolfgang Karl {Wolfgang Karl Dblpfcxghbh}
+@session SASO and Software Engineering I | Kurt Geihs {Kurt Geihs Dblpgxkurtgeihs}
+Towards Meta-Adaptation Support with Reusable and Composable Adaptation Components | Ning Gui {Ning Gui Dblpdaxdaei}; Vincenzo De Florio {Vincenzo De Florio Dblpefxbeje}
+Towards Dynamic Evolution of Self-Adaptive Systems Based on Dynamic Updating of Control Loops | Hiroyuki Nakagawa {Hiroyuki Nakagawa Dblphfxgief}; Akihiko Ohsuga {Akihiko Ohsuga Dblpdfxccij}; Shinichi Honiden {Shinichi Honiden Dblpbbxcfcc}
 Collective Self-Tuning for Complex Product Design | Elsy Kaddoum {Elsy Kaddoum Dblpfexccjc}; Jean-Pierre Georgé {Jean-Pierre Georgé Dblpbbxbfhc}
 Augmenting the Repertoire of Design Patterns for Self-Organized Software by Reverse Engineering a Bio-Inspired P2P System | Paul L. Snyder {Paul L. Snyder Dblpgexhgdf}; Giuseppe Valetto {Giuseppe Valetto Dblpacxbgfb}; Jose Luis Fernandez-Marquez {Jose Luis Fernandez-Marquez Dblpgexccbd}; Giovanna Di Marzo Serugendo {Giovanna Di Marzo Serugendo Dblpsxgdmserugendo}
-@session Self-Organization in Socio-Economic Systems (short papers) | 
+@session SASO and Software Engineering II | Niloy Ganguly {Niloy Ganguly Dblpfcxgjih}
+Controlling Self-Organising Software Applications with Archetypes | Bassem Debbabi {Bassem Debbabi Dblpedxicji}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Philippe Lalanda {Philippe Lalanda Dblpdexefab}
+@session Self-Organizing Distributed Systems I | Anthony Karageorgos {Anthony Karageorgos Dblpijxfdii}
+Gossip-Based Learning under Drifting Concepts in Fully Distributed Networks | István Hegedüs {István Hegedüs Dblpbbxidje}; Róbert Ormándi {Róbert Ormándi Dblpdfxegeh}; Márk Jelasity {Márk Jelasity Dblpjjxgbi}
+An Extremum Seeking Algorithm for Message Batching in Total Order Protocols | Diego Didona {Diego Didona Dblpijxbbbee}; Daniele Carnevale {Daniele Carnevale Dblpeaxhbdjyb}; Sergio Galeani {Sergio Galeani Dblpeexbgdb}; Paolo Romano {Paolo Romano Dblprxpaoloromanoa}
+@session Self-Organizing Distributed Systems II | Márk Jelasity {Márk Jelasity Dblpjjxgbi}
+Reconfiguration Primitives for Self-Adapting Overlays in Distributed Publish-Subscribe Systems | Elisabetta Di Nitto {Elisabetta Di Nitto Dblphgxegdf}; Daniel J. Dubois {Daniel J. Dubois Dblpgjxhhfj}; Alessandro Margara {Alessandro Margara Dblpafxhdia}
+Bridging Interference Barriers in Self-Organized Synchronization | Parth Amin {Parth Amin Dblpicxbaidg}; Vishnu Prasad Kaushik Ganesan {Vishnu Prasad Kaushik Ganesan Dblpbcdxigff}; Olav Tirkkonen {Olav Tirkkonen Dblpfexdag}
+@session Keynote | Paul Robertson {Paul Robertson Dblpegxefehyb}
+@keynote Social Consensus as a Self-organization Phenomenon | Maxi San Miguel {Maxi San Miguel Dblpjgxbbajd}
+@session Self-Organization in Socio-Economic Systems | Franco Zambonelli {Franco Zambonelli Dblpfexdbea}
+Self-Organising Common-Pool Resource Allocation and Canons of Distributive Justice | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Julia Schaumeier {Julia Schaumeier Dblphixbadad}; Dídac Busquets {Dídac Busquets Dblpjhxcfhf}; Sam Macbeth {Sam Macbeth Dblpdjxbaffa}
+Optimised Reputation-Based Adaptive Punishment for Limited Observability | Samhar Mahmoud {Samhar Mahmoud Dblpidxbahbg}; Daniel Villatoro {Daniel Villatoro Dblpihxghe}; Jeroen Keppens {Jeroen Keppens Dblpdhxbegj}; Michael Luck {Michael Luck Dblpajxggeb}
 Modeling Adaptative Social Behavior in Collective Problem Solving Algorithms | Diego Noble {Diego Noble Dblpjixjhic}; Luís C. Lamb {Luís C. Lamb Dblplxlclamb}; Ricardo Matsumura de Araújo {Ricardo Matsumura de Araújo Dblpaxrmdaraujo}
 Collective Attention through Public Displays | Alois Ferscha {Alois Ferscha Dblpfxaloisferscha}; Kashif Zia {Kashif Zia Dblpjcxbhec}; Benedikt Gollan {Benedikt Gollan Dblphexbabaa}
 SOCIAL: A Self-Organized Entropy-Based Algorithm for Identifying Communities in Networks | Ben Collingsworth {Ben Collingsworth Dblpbcdxigeh}; Ronaldo Menezes {Ronaldo Menezes Dblpbaxgcch}
+@session Self-Organization in Networks | Ozalp Babaoglu {Özalp Babaoglu Dblpbxobabaoglu}
+Constructing Communication Networks with Evolved Digital Organisms | David B. Knoester {David B. Knoester Dblpjjxgbef}; Philip K. McKinley {Philip K. McKinley Dblpmxphilipkmckinley}
+Dealing with Bootstrapping, Maintenance, and Network Partitions and Mergers in Structured Overlay Networks | Tallat M. Shafaat {Tallat M. Shafaat Dblpdfxedic}; Ali Ghodsi {Ali Ghodsi Dblphbxeccgyc}; Seif Haridi {Seif Haridi Dblphxseifharidi}
+Can Degree Correlation Help to Design Resilient Superpeer Networks? | Animesh Srivastava {Animesh Srivastava Dblpbcdxigfi}; Niloy Ganguly {Niloy Ganguly Dblpfcxgjih}; Fernando Peruani {Fernando Peruani Dblpgfxbfcc}; Bivas Mitra {Bivas Mitra Dblpejxeiad}
+@session Panel | 
+@panel SASO Systems - New Research Directions | Niloy Ganguly {Niloy Ganguly Dblpfcxgjih} [moderator]; Maxi San Miguel {Maxi San Miguel Dblpjgxbbajd}; Márk Jelasity {Márk Jelasity Dblpjjxgbi}; Alois Ferscha {Alois Ferscha Dblpfxaloisferscha}; Jacob Beal {Jacob Beal Dblpecxbjfd}; Howard E. Shrobe {Howard E. Shrobe Dblpsxhowardeshrobe}
 @session Posters |
 An Adaptive Multi-Agent System for Integrative Multidisciplinary Design Optimization | Tom Jorquera {Tom Jorquera Dblpbcdxigga}; Jean-Pierre Georgé {Jean-Pierre Georgé Dblpbbxbfhc}; Christine Régis {Christine Régis Dblpicxibad}
 Animation of Self-Organising Resource Allocation Using Presage2 | Sam Macbeth {Sam Macbeth Dblpdjxbaffa}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Julia Schaumeier {Julia Schaumeier Dblphixbadad}; Dídac Busquets {Dídac Busquets Dblpjhxcfhf}

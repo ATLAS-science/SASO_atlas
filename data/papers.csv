@@ -2,7 +2,7 @@ edition,year,kind,title,people,session,track,programme
 1,2007,session,Tutorials,,,,saso2007.txt
 1,2007,talk,Global-to-Local Programming: Design and Analysis for Amorphous Computers,Radhika Nagpal; Daniel Yamins,Tutorials,,saso2007.txt
 1,2007,talk,Introduction to Complex Systems and Applications to Engineering,Yaneer Bar-Yam,Tutorials,,saso2007.txt
-1,2007,talk,Engineering Self-Organizing Applications,Sven Brueckner; H. Van Dyke Parunak,Tutorials,,saso2007.txt
+1,2007,talk,Engineering Self-Organizing Applications,Sven A. Brueckner; H. Van Dyke Parunak,Tutorials,,saso2007.txt
 1,2007,talk,Peer-to-Peer Systems and Gossip Algorithms,Márk Jelasity,Tutorials,,saso2007.txt
 1,2007,session,Keynote,,,,saso2007.txt
 1,2007,keynote,99% (Biological) Inspiration,Michael G. Hinchey,Keynote,,saso2007.txt
@@ -57,7 +57,7 @@ edition,year,kind,title,people,session,track,programme
 1,2007,session,Applications Track,,,,saso2007.txt
 1,2007,paper,Emergence of Smooth Pursuit using Chaos,Boris Durán; Giorgio Metta; Giulio Sandini,Applications Track,,saso2007.txt
 1,2007,paper,Distributing Genome Sequence Databases with a Publish/Subscribe Middleware,Chen Wang; Bing Bing Zhou; Fabian Brites; Bin Liu; Albert Y. Zomaya,Applications Track,,saso2007.txt
-1,2007,paper,Self-Organizing Information Matching in InformANTS,Rainer Hilscher; Sven Brueckner; Theodore C. Belding; H. Van Dyke Parunak,Applications Track,,saso2007.txt
+1,2007,paper,Self-Organizing Information Matching in InformANTS,Rainer Hilscher; Sven A. Brueckner; Theodore C. Belding; H. Van Dyke Parunak,Applications Track,,saso2007.txt
 1,2007,paper,DynCNET: A Protocol for Dynamic Task Assignment in Multiagent Systems,Danny Weyns; Nelis Boucké; Tom Holvoet; Bart Demarsin,Applications Track,,saso2007.txt
 1,2007,paper,Improving ICE Service Selection in a P2P System using the Gradient Topology,Jim Dowling; Jan Sacha; Seif Haridi,Applications Track,,saso2007.txt
 1,2007,paper,"Adaptive SSL: Design, Implementation and Overhead Analysis",Christiaan J. Lamprecht; Aad P. A. van Moorsel,Applications Track,,saso2007.txt
@@ -77,6 +77,11 @@ edition,year,kind,title,people,session,track,programme
 1,2007,paper,"Towards Cooperative, Self-Organised Replica Management",David Hales; Andrea Marcozzi; Giovanni Cortese,Work in Progress: Self-Organization,,saso2007.txt
 1,2007,paper,In Search of Simplicity: A Self-Organizing Group Communication Overlay,Matei Ripeanu; Adriana Iamnitchi; Ian T. Foster; Anne Rogers,Work in Progress: Self-Organization,,saso2007.txt
 1,2007,paper,Meta-Regression: A Framework for Robust Reactive Optimization,Daniel W. McClary; Violet R. Syrotiuk; Murat Kulahci,Work in Progress: Self-Organization,,saso2007.txt
+2,2008,session,Tutorials,,,,saso2008.txt
+2,2008,talk,Consensus-based Design of Self-Organizing Multi-Agent Systems,Reza Olfati-Saber,Tutorials,,saso2008.txt
+2,2008,talk,Autonomic Grid Computing: Self-Adapting and Self-Organizing Approaches and Applications,Manish Parashar; Omer F. Rana,Tutorials,,saso2008.txt
+2,2008,talk,Self-Organizing Applications with Polyagents,Sven A. Brueckner,Tutorials,,saso2008.txt
+2,2008,talk,Spatial Approaches to Pervasive Computing,Jonathan Bachrach; Jacob Beal; Cristian Borcea; Marco Mamei,Tutorials,,saso2008.txt
 2,2008,session,Invited talks,,,,saso2008.txt
 2,2008,invited,Universal Patterns of Collective Motion from Minimal Models of Flocking,Tamás Vicsek,Invited talks,,saso2008.txt
 2,2008,invited,When Will the Internet Monitor and Manage Itself?,Scott Kirkpatrick,Invited talks,,saso2008.txt
@@ -154,6 +159,10 @@ edition,year,kind,title,people,session,track,programme
 2,2008,poster,Self-Aggregation Techniques for Load Balancing in Distributed Systems,Elisabetta Di Nitto; Daniel J. Dubois; Raffaela Mirandola; Fabrice Saffre; Richard Tateson,Posters,,saso2008.txt
 2,2008,poster,Flexible and Robust Run-Time Configuration for Self-Managing Systems,Richard John Anthony; Mariusz Pelc; Paul Ward; James Hawthorne,Posters,,saso2008.txt
 2,2008,poster,Security Issues in Small World Network Routing,Felix Halim; Yongzheng Wu; Roland H. C. Yap,Posters,,saso2008.txt
+3,2009,session,Tutorials,,,,saso2009.txt
+3,2009,talk,Structured Overlay Networks: Self-Organization and Scalability Issues,Anwitaman Datta; Ali Ghodsi,Tutorials,,saso2009.txt
+3,2009,talk,Organic Computing: Methodology and Applications,Hartmut Schmeck,Tutorials,,saso2009.txt
+3,2009,talk,Spatial Computing for Swarms,Jacob Beal,Tutorials,,saso2009.txt
 3,2009,session,Keynote,,,,saso2009.txt
 3,2009,keynote,Applying Machine Learning to Systems Management,David Patterson,Keynote,,saso2009.txt
 3,2009,session,Theory,,,,saso2009.txt
@@ -163,10 +172,10 @@ edition,year,kind,title,people,session,track,programme
 3,2009,session,Peer-to-Peer and Swarms,,,,saso2009.txt
 3,2009,paper,Self-organized Fault-tolerant Routing in Peer-to-Peer Overlays,Wojciech Galuba; Karl Aberer; Zoran Despotovic; Wolfgang Kellerer,Peer-to-Peer and Swarms,,saso2009.txt
 3,2009,paper,Myconet: A Fungi-Inspired Model for Superpeer-Based Peer-to-Peer Overlay Topologies,Paul L. Snyder; Rachel Greenstadt; Giuseppe Valetto,Peer-to-Peer and Swarms,,saso2009.txt
-3,2009,paper,Swarming Polyagents Executing Hierarchical Task Networks,Sven Brueckner; Theodore C. Belding; Robert Bisson; Elizabeth Downs; H. Van Dyke Parunak,Peer-to-Peer and Swarms,,saso2009.txt
+3,2009,paper,Swarming Polyagents Executing Hierarchical Task Networks,Sven A. Brueckner; Theodore C. Belding; Robert Bisson; Elizabeth Downs; H. Van Dyke Parunak,Peer-to-Peer and Swarms,,saso2009.txt
 3,2009,session,Swarms,,,,saso2009.txt
 3,2009,paper,Self-Organization of Patrolling-Ant Algorithms,Arnaud Glad; Olivier Buffet; Olivier Simonin; François Charpillet,Swarms,,saso2009.txt
-3,2009,paper,"Swarming Geographic Event Profiling, Link Analysis, and Prediction",Sven Brueckner,Swarms,,saso2009.txt
+3,2009,paper,"Swarming Geographic Event Profiling, Link Analysis, and Prediction",Sven A. Brueckner,Swarms,,saso2009.txt
 3,2009,paper,Study of Self-adaptation Mechanisms in a Swarm of Logistic Agents,Rodolphe Charrier; Christine Bourjot; François Charpillet,Swarms,,saso2009.txt
 3,2009,session,Sensor Networks,,,,saso2009.txt
 3,2009,paper,Optimising Sensor Layouts for Direct Measurement of Discrete Variables,X. Rosalind Wang; George M. Mathews; Don Price; Mikhail Prokopenko,Sensor Networks,,saso2009.txt
@@ -210,7 +219,7 @@ edition,year,kind,title,people,session,track,programme
 3,2009,poster,Self-Organization of Creole Community in a Scale-Free Network,Makoto Nakamura; Takashi Hashimoto; Satoshi Tojo,Posters,,saso2009.txt
 4,2010,session,Tutorials,,,,saso2010.txt
 4,2010,talk,Parameters and Tuning Methods in Evolutionary Computing,Gusz Eiben,Tutorials,,saso2010.txt
-4,2010,talk,Self-Organizing Applications with Polyagents (SOAPa),Sven Brueckner,Tutorials,,saso2010.txt
+4,2010,talk,Self-Organizing Applications with Polyagents (SOAPa),Sven A. Brueckner,Tutorials,,saso2010.txt
 4,2010,session,Keynotes,,,,saso2010.txt
 4,2010,keynote,"Cooperation, Norms, and Conflict in Peer-to-Peer and Social Systems",Dirk Helbing,Keynotes,,saso2010.txt
 4,2010,keynote,Computing in a Dangerous World,Howard E. Shrobe,Keynotes,,saso2010.txt
@@ -234,7 +243,7 @@ edition,year,kind,title,people,session,track,programme
 4,2010,paper,Toward Physically-Adaptive Computing,Kenneth M. Zick; John P. Hayes,Sensors and Networks,,saso2010.txt
 4,2010,paper,Self-Configuring Sensors for Uncharted Environments,Norman Salazar; Juan A. Rodríguez-Aguilar; Josep Lluís Arcos,Sensors and Networks,,saso2010.txt
 4,2010,paper,ASH: Tackling Node Mobility in Large-Scale Networks,Andrei Pruteanu; Stefan Dulman; Koen Langendoen,Sensors and Networks,,saso2010.txt
-4,2010,session,Agents,Sven Brueckner,,,saso2010.txt
+4,2010,session,Agents,Sven A. Brueckner,,,saso2010.txt
 4,2010,paper,Decentralized Real-Time Control of Water Distribution Networks Using Self-Organizing Multi-agent Systems,Florian Dötsch; Jörg Denzinger; Holger Kasinger; Bernhard Bauer,Agents,,saso2010.txt
 4,2010,paper,Designing Comprehensible Self-Organising Systems,Nicolas Höning; Han La Poutré,Agents,,saso2010.txt
 4,2010,paper,Incremental Social Learning Applied to a Decentralized Decision-Making Mechanism: Collective Learning Made Faster,Marco Antonio Montes de Oca; Thomas Stützle; Mauro Birattari; Marco Dorigo,Agents,,saso2010.txt
@@ -258,31 +267,47 @@ edition,year,kind,title,people,session,track,programme
 4,2010,poster,A Self-Tuning Protocol for Optimal Bandwidth Allocation in Wireless Networks,András Faragó; Dung T. Tran,Poster introductions,,saso2010.txt
 4,2010,poster,A Decentralised Architecture for Multi-objective Autonomic Management,Sylvain Frey; Philippe Lalanda; Ada Diaconescu,Poster introductions,,saso2010.txt
 4,2010,poster,Towards a Stem Architecture Description Language for Self-Adaptive Systems,Antinisca Di Marco; Francesco Gallo; Paola Inverardi; Rodolfo Ippoliti,Poster introductions,,saso2010.txt
-4,2010,poster,Swarming Pattern Analysis to Identify IED Threat,Sven Brueckner; Steve Brophy; Elizabeth Downs,Poster introductions,,saso2010.txt
+4,2010,poster,Swarming Pattern Analysis to Identify IED Threat,Sven A. Brueckner; Steve Brophy; Elizabeth Downs,Poster introductions,,saso2010.txt
 4,2010,poster,Self-Organized Routing for Unstructured Peer-to-Peer Networks,Frederic Armetta; Mohammed Haddad; Salima Hassas; Hamamache Kheddouci,Poster introductions,,saso2010.txt
-5,2011,paper,Controlling the Learning Dynamics of Interacting Self-Adapting Systems,Nils Rosemann; Werner Brockmann; Christian Lintze,,,saso2011.txt
-5,2011,paper,Dependable Risk-Aware Efficiency Improvement for Self-Organizing Emergent Systems,Jonathan Hudson; Jörg Denzinger; Holger Kasinger; Bernhard Bauer,,,saso2011.txt
-5,2011,paper,VSO: Self-Organizing Spatial Publish Subscribe,Shun-Yun Hu; Kuan-Ta Chen,,,saso2011.txt
-5,2011,paper,NetDetect: Neighborhood Discovery in Wireless Networks Using Adaptive Beacons,Venkat Iyer; Andrei Pruteanu; Stefan Dulman,,,saso2011.txt
-5,2011,paper,Self-Stabilizing Computation and Preservation of Knowledge of Neighbor Clusters,Colette Johnen; Fouzi Mekhaldi,,,saso2011.txt
-5,2011,paper,Incentive-Based Self-Organization for 2 Dimensional Event Tracking,John Meyer; Fatma Mili; Swapna Ghanekar,,,saso2011.txt
-5,2011,paper,Autonomic Role and Mission Allocation Framework for Wireless Sensor Networks,Themistoklis Bourdenas; Kenji Tei; Shinichi Honiden; Morris Sloman,,,saso2011.txt
-5,2011,paper,Using an Automated Planner to Control an Organic Middleware,Julia Schmitt; Michael Roth; Rolf Kiefhaber; Florian Kluge; Theo Ungerer,,,saso2011.txt
-5,2011,paper,"Towards Self-Adaptation in Real-Time, Networked Systems: Efficient Solving of System Constraints for Automotive Embedded Systems",Marc Zeller; Christian Prehofer; Gereon Weiss; Dirk Eilers; Rudi Knorr,,,saso2011.txt
-5,2011,paper,A Safety Engineering Framework for Open Adaptive Systems,Daniel Schneider; Mario Trapp,,,saso2011.txt
-5,2011,paper,Spectrum-Based Health Monitoring for Self-Adaptive Systems,Éric Piel; Alberto González-Sanchez; Hans-Gerhard Groß; Arjan J. C. van Gemund,,,saso2011.txt
-5,2011,paper,Modeling Self-* Systems Using Chemically-Inspired Composable Patterns,Akla-Esso Tchao; Matteo Risoldi; Giovanna Di Marzo Serugendo,,,saso2011.txt
-5,2011,paper,On the Impact of Variation on Self-Organizing Systems,Adam Campbell; Cortney Riggs; Annie S. Wu,,,saso2011.txt
-5,2011,paper,A Reactive Agent Based Vehicle Platoon Algorithm with Integrated Obstacle Avoidance Ability,Franck Gechter; Jean-Michel Contet; Pablo Gruer; Abderrafiaa Koukam,,,saso2011.txt
-5,2011,paper,The Axiomatisation of Socio-Economic Principles for Self-Organising Systems,Jeremy Pitt; Julia Schaumeier; Alexander Artikis,,,saso2011.txt
-5,2011,paper,Using the Process of Norm Emergence to Model Consensus Formation,Christopher D. Hollander; Annie S. Wu,,,saso2011.txt
-5,2011,paper,Socially-Constrained Exogenously-Driven Opinion Dynamics: Explorations with a Multi-agent Model,H. Van Dyke Parunak; Elizabeth Downs; Andrew Yinger,,,saso2011.txt
-5,2011,paper,A Self-Organized Load-Balancing Algorithm for Overlay-Based Decentralized Service Networks,Giuseppe Valetto; Paul L. Snyder; Daniel J. Dubois; Elisabetta Di Nitto; Nicolò Maria Calcavecchia,,,saso2011.txt
-5,2011,paper,Combining Trust and Self-Organization for Robust Maintaining of Information Coherence in Disturbed MAS,Quang-Anh Nguyen Vu; Salima Hassas; Frederic Armetta; Benoît Gaudou; Richard Canal,,,saso2011.txt
-5,2011,paper,Neuroevolution of Controllers for Self-Organizing Mobile Ad Hoc Networks,David B. Knoester; Philip K. McKinley,,,saso2011.txt
-5,2011,paper,An Evolutionary Approach to Network Self-Organization and Resilient Data Diffusion,Andres J. Ramirez; Betty H. C. Cheng; Philip K. McKinley,,,saso2011.txt
-5,2011,talk,Self-Aware Networks,Erol Gelenbe,,,saso2011.txt
-5,2011,talk,Modeling and Application of Self-Organizing Systems,Richard Holzer; Hermann de Meer,,,saso2011.txt
+5,2011,session,Tutorials,,,,saso2011.txt
+5,2011,talk,Self-Aware Networks,Erol Gelenbe,Tutorials,,saso2011.txt
+5,2011,talk,Modeling and Application of Self-Organizing Systems,Richard Holzer; Hermann de Meer,Tutorials,,saso2011.txt
+5,2011,talk,Self-organizing Smart Camera Systems,Jörg Hähner,Tutorials,,saso2011.txt
+5,2011,talk,How to Build Self-Modeling Systems,Christopher Landauer; Kirstie L. Bellman,Tutorials,,saso2011.txt
+5,2011,session,Keynote,,,,saso2011.txt
+5,2011,keynote,"Self-Organizing and Self-Adaptive Methods for Autonomous Naval Systems: Research Progress, Lessons Learned, Future Directions",Marc Steinberg,Keynote,,saso2011.txt
+5,2011,session,Meta-Adaptation,,,,saso2011.txt
+5,2011,paper,Controlling the Learning Dynamics of Interacting Self-Adapting Systems,Nils Rosemann; Werner Brockmann; Christian Lintze,Meta-Adaptation,,saso2011.txt
+5,2011,paper,Dependable Risk-Aware Efficiency Improvement for Self-Organizing Emergent Systems,Jonathan Hudson; Jörg Denzinger; Holger Kasinger; Bernhard Bauer,Meta-Adaptation,,saso2011.txt
+5,2011,session,Spatial Computing,,,,saso2011.txt
+5,2011,paper,VSO: Self-Organizing Spatial Publish Subscribe,Shun-Yun Hu; Kuan-Ta Chen,Spatial Computing,,saso2011.txt
+5,2011,paper,NetDetect: Neighborhood Discovery in Wireless Networks Using Adaptive Beacons,Venkat Iyer; Andrei Pruteanu; Stefan Dulman,Spatial Computing,,saso2011.txt
+5,2011,paper,Self-Stabilizing Computation and Preservation of Knowledge of Neighbor Clusters,Colette Johnen; Fouzi Mekhaldi,Spatial Computing,,saso2011.txt
+5,2011,paper,Incentive-Based Self-Organization for 2 Dimensional Event Tracking,John Meyer; Fatma Mili; Swapna Ghanekar,Spatial Computing,,saso2011.txt
+5,2011,session,Planning and Resource Allocation,,,,saso2011.txt
+5,2011,paper,Autonomic Role and Mission Allocation Framework for Wireless Sensor Networks,Themistoklis Bourdenas; Kenji Tei; Shinichi Honiden; Morris Sloman,Planning and Resource Allocation,,saso2011.txt
+5,2011,paper,Using an Automated Planner to Control an Organic Middleware,Julia Schmitt; Michael Roth; Rolf Kiefhaber; Florian Kluge; Theo Ungerer,Planning and Resource Allocation,,saso2011.txt
+5,2011,paper,"Towards Self-Adaptation in Real-Time, Networked Systems: Efficient Solving of System Constraints for Automotive Embedded Systems",Marc Zeller; Christian Prehofer; Gereon Weiss; Dirk Eilers; Rudi Knorr,Planning and Resource Allocation,,saso2011.txt
+5,2011,session,Monitoring,,,,saso2011.txt
+5,2011,paper,A Safety Engineering Framework for Open Adaptive Systems,Daniel Schneider; Mario Trapp,Monitoring,,saso2011.txt
+5,2011,paper,Spectrum-Based Health Monitoring for Self-Adaptive Systems,Éric Piel; Alberto González-Sanchez; Hans-Gerhard Groß; Arjan J. C. van Gemund,Monitoring,,saso2011.txt
+5,2011,session,New Architectures,,,,saso2011.txt
+5,2011,paper,Modeling Self-* Systems Using Chemically-Inspired Composable Patterns,Akla-Esso Tchao; Matteo Risoldi; Giovanna Di Marzo Serugendo,New Architectures,,saso2011.txt
+5,2011,session,Dynamics of Self-Organization,,,,saso2011.txt
+5,2011,paper,On the Impact of Variation on Self-Organizing Systems,Adam Campbell; Cortney Riggs; Annie S. Wu,Dynamics of Self-Organization,,saso2011.txt
+5,2011,paper,A Reactive Agent Based Vehicle Platoon Algorithm with Integrated Obstacle Avoidance Ability,Franck Gechter; Jean-Michel Contet; Pablo Gruer; Abderrafiaa Koukam,Dynamics of Self-Organization,,saso2011.txt
+5,2011,session,Keynote,,,,saso2011.txt
+5,2011,keynote,Self Organized Collective Wisdom (with a little help),Scott Page,Keynote,,saso2011.txt
+5,2011,session,Social Dynamics,,,,saso2011.txt
+5,2011,paper,The Axiomatisation of Socio-Economic Principles for Self-Organising Systems,Jeremy Pitt; Julia Schaumeier; Alexander Artikis,Social Dynamics,,saso2011.txt
+5,2011,paper,Using the Process of Norm Emergence to Model Consensus Formation,Christopher D. Hollander; Annie S. Wu,Social Dynamics,,saso2011.txt
+5,2011,paper,Socially-Constrained Exogenously-Driven Opinion Dynamics: Explorations with a Multi-agent Model,H. Van Dyke Parunak; Elizabeth Downs; Andrew Yinger,Social Dynamics,,saso2011.txt
+5,2011,session,Graph Self-Organization,,,,saso2011.txt
+5,2011,paper,A Self-Organized Load-Balancing Algorithm for Overlay-Based Decentralized Service Networks,Giuseppe Valetto; Paul L. Snyder; Daniel J. Dubois; Elisabetta Di Nitto; Nicolò Maria Calcavecchia,Graph Self-Organization,,saso2011.txt
+5,2011,paper,Combining Trust and Self-Organization for Robust Maintaining of Information Coherence in Disturbed MAS,Quang-Anh Nguyen Vu; Salima Hassas; Frederic Armetta; Benoît Gaudou; Richard Canal,Graph Self-Organization,,saso2011.txt
+5,2011,session,Exploratory Systems,,,,saso2011.txt
+5,2011,paper,Neuroevolution of Controllers for Self-Organizing Mobile Ad Hoc Networks,David B. Knoester; Philip K. McKinley,Exploratory Systems,,saso2011.txt
+5,2011,paper,An Evolutionary Approach to Network Self-Organization and Resilient Data Diffusion,Andres J. Ramirez; Betty H. C. Cheng; Philip K. McKinley,Exploratory Systems,,saso2011.txt
 5,2011,session,Posters,,,,saso2011.txt
 5,2011,poster,The Dentition: A Complex System Demonstrating Self-* Principles,Alan Brook; Matthew Brook O'Donnell,Posters,,saso2011.txt
 5,2011,poster,"Towards Aware, Adaptive and Autonomic Sensor-Actuator Networks",Mahmoud ElGammal; Mohamed Eltoweissy,Posters,,saso2011.txt
@@ -294,50 +319,52 @@ edition,year,kind,title,people,session,track,programme
 5,2011,poster,Exploratory Self-Adaptation in Software Systems,Stavros Stavru; Sylvia Ilieva,Posters,,saso2011.txt
 5,2011,poster,Towards a Coordination Approach to Adaptive Pervasive Service Ecosystems,Mirko Viroli; Elena Nardini; Gabriella Castelli; Marco Mamei; Franco Zambonelli,Posters,,saso2011.txt
 5,2011,poster,Adaptive Scheduling and Overhead Tuning for Deadline Constrained Computations,Xinghui Zhao; Nadeem Jamali,Posters,,saso2011.txt
-6,2012,session,Keynotes,,,,saso2012.txt
-6,2012,keynote,Secrets of Swarms Architects: Understanding Construction Dynamics in Ant Colonies,Guy Theraulaz,Keynotes,,saso2012.txt
-6,2012,keynote,Social Consensus as a Self-organization Phenomenon,Maxi San Miguel,Keynotes,,saso2012.txt
 6,2012,session,Tutorials,,,,saso2012.txt
 6,2012,talk,How to Build Self-Modeling Systems,Christopher Landauer; Kirstie L. Bellman; Phyllis R. Nelson,Tutorials,,saso2012.txt
 6,2012,talk,Architectural Styles for Adaptive Systems: A Tutorial,Luciano Baresi; Sam Guinea,Tutorials,,saso2012.txt
 6,2012,talk,Engineering Organised Adaptation: A Tutorial,Jeremy Pitt; Alexander Artikis,Tutorials,,saso2012.txt
 6,2012,talk,Metaheuristic Algorithms for Self-Organizing Systems: A Tutorial,Xin-She Yang,Tutorials,,saso2012.txt
-6,2012,session,Biologically-Inspired Self-Organization,,,,saso2012.txt
-6,2012,paper,Directional Bias and Pheromone for Discovery and Coverage on Networks,Glenn A. Fink; Kenneth S. Berenhaut; Christopher S. Oehmen,Biologically-Inspired Self-Organization,,saso2012.txt
-6,2012,paper,Simulating Human Single Motor Units Using Self-Organizing Agents,Önder Gürcan; Carole Bernon; Kemal S. Türker; Jean-Pierre Mano; Pierre Glize; Oguz Dikenelli,Biologically-Inspired Self-Organization,,saso2012.txt
-6,2012,paper,The Role of Memory in Stabilizing Swarms,Jennifer M. Miller; Louis F. Rossi; Hao Luan; Chien-Chung Shen,Biologically-Inspired Self-Organization,,saso2012.txt
-6,2012,session,Engineering Self-Adaptive Systems,,,,saso2012.txt
+6,2012,session,Keynote,Salima Hassas,,,saso2012.txt
+6,2012,keynote,Secrets of Swarms Architects: Understanding Construction Dynamics in Ant Colonies,Guy Theraulaz,Keynote,,saso2012.txt
+6,2012,session,Biologically-Inspired Self-Organization I,Mirko Viroli,,,saso2012.txt
+6,2012,paper,Directional Bias and Pheromone for Discovery and Coverage on Networks,Glenn A. Fink; Kenneth S. Berenhaut; Christopher S. Oehmen,Biologically-Inspired Self-Organization I,,saso2012.txt
+6,2012,paper,Simulating Human Single Motor Units Using Self-Organizing Agents,Önder Gürcan; Carole Bernon; Kemal S. Türker; Jean-Pierre Mano; Pierre Glize; Oguz Dikenelli,Biologically-Inspired Self-Organization I,,saso2012.txt
+6,2012,paper,The Role of Memory in Stabilizing Swarms,Jennifer M. Miller; Louis F. Rossi; Hao Luan; Chien-Chung Shen,Biologically-Inspired Self-Organization I,,saso2012.txt
+6,2012,session,Biologically-Inspired Self-Organization II,Jacob Beal,,,saso2012.txt
+6,2012,paper,Gradient-Based Self-Organisation Patterns of Anticipative Adaptation,Sara Montagna; Danilo Pianini; Mirko Viroli,Biologically-Inspired Self-Organization II,,saso2012.txt
+6,2012,paper,Modelling Situated Action Based on Affordances and Stigmergy,Zoubida Afoutni; François Guerrin; Rémy Courdier,Biologically-Inspired Self-Organization II,,saso2012.txt
+6,2012,paper,Mutational Analysis-Inspired Algorithms for Cells Self-Organization towards a Dynamic under Viability Constraints,Alexandra Fronville; Abdoulaye Sarr; Pascal Ballet; Vincent Rodin,Biologically-Inspired Self-Organization II,,saso2012.txt
+6,2012,session,Engineering Self-Adaptive Systems,Jean-Pierre Georgé,,,saso2012.txt
 6,2012,paper,On the Influence of Inter-Agent Variation on Multi-Agent Algorithms Solving a Dynamic Task Allocation Problem under Uncertainty,Gerrit Anders; Christian Hinrichs; Florian Siefert; Pascal Behrmann; Wolfgang Reif; Michael Sonnenschein,Engineering Self-Adaptive Systems,,saso2012.txt
+6,2012,paper,Fast Precise Distributed Control for Energy Demand Management,Jacob Beal; Jeffrey Berliner; Kevin Hunter,Engineering Self-Adaptive Systems,,saso2012.txt
 6,2012,paper,"Realizing a Proactive, Self-Optimizing System Behavior within Adaptive, Heterogeneous Many-Core Architectures",David Kramer; Wolfgang Karl,Engineering Self-Adaptive Systems,,saso2012.txt
-6,2012,session,SASO and Software Engineering,,,,saso2012.txt
-6,2012,paper,Towards Meta-Adaptation Support with Reusable and Composable Adaptation Components,Ning Gui; Vincenzo De Florio,SASO and Software Engineering,,saso2012.txt
-6,2012,paper,Towards Dynamic Evolution of Self-Adaptive Systems Based on Dynamic Updating of Control Loops,Hiroyuki Nakagawa; Akihiko Ohsuga; Shinichi Honiden,SASO and Software Engineering,,saso2012.txt
-6,2012,paper,Controlling Self-Organising Software Applications with Archetypes,Bassem Debbabi; Ada Diaconescu; Philippe Lalanda,SASO and Software Engineering,,saso2012.txt
-6,2012,session,Self-Organizing Distributed Systems,,,,saso2012.txt
-6,2012,paper,Gossip-Based Learning under Drifting Concepts in Fully Distributed Networks,István Hegedüs; Róbert Ormándi; Márk Jelasity,Self-Organizing Distributed Systems,,saso2012.txt
-6,2012,paper,An Extremum Seeking Algorithm for Message Batching in Total Order Protocols,Diego Didona; Daniele Carnevale; Sergio Galeani; Paolo Romano,Self-Organizing Distributed Systems,,saso2012.txt
-6,2012,paper,Reconfiguration Primitives for Self-Adapting Overlays in Distributed Publish-Subscribe Systems,Elisabetta Di Nitto; Daniel J. Dubois; Alessandro Margara,Self-Organizing Distributed Systems,,saso2012.txt
-6,2012,paper,Bridging Interference Barriers in Self-Organized Synchronization,Parth Amin; Vishnu Prasad Kaushik Ganesan; Olav Tirkkonen,Self-Organizing Distributed Systems,,saso2012.txt
-6,2012,session,Self-Organization in Socio-Economic Systems,,,,saso2012.txt
+6,2012,session,SASO and Software Engineering I,Kurt Geihs,,,saso2012.txt
+6,2012,paper,Towards Meta-Adaptation Support with Reusable and Composable Adaptation Components,Ning Gui; Vincenzo De Florio,SASO and Software Engineering I,,saso2012.txt
+6,2012,paper,Towards Dynamic Evolution of Self-Adaptive Systems Based on Dynamic Updating of Control Loops,Hiroyuki Nakagawa; Akihiko Ohsuga; Shinichi Honiden,SASO and Software Engineering I,,saso2012.txt
+6,2012,paper,Collective Self-Tuning for Complex Product Design,Elsy Kaddoum; Jean-Pierre Georgé,SASO and Software Engineering I,,saso2012.txt
+6,2012,paper,Augmenting the Repertoire of Design Patterns for Self-Organized Software by Reverse Engineering a Bio-Inspired P2P System,Paul L. Snyder; Giuseppe Valetto; Jose Luis Fernandez-Marquez; Giovanna Di Marzo Serugendo,SASO and Software Engineering I,,saso2012.txt
+6,2012,session,SASO and Software Engineering II,Niloy Ganguly,,,saso2012.txt
+6,2012,paper,Controlling Self-Organising Software Applications with Archetypes,Bassem Debbabi; Ada Diaconescu; Philippe Lalanda,SASO and Software Engineering II,,saso2012.txt
+6,2012,session,Self-Organizing Distributed Systems I,Anthony Karageorgos,,,saso2012.txt
+6,2012,paper,Gossip-Based Learning under Drifting Concepts in Fully Distributed Networks,István Hegedüs; Róbert Ormándi; Márk Jelasity,Self-Organizing Distributed Systems I,,saso2012.txt
+6,2012,paper,An Extremum Seeking Algorithm for Message Batching in Total Order Protocols,Diego Didona; Daniele Carnevale; Sergio Galeani; Paolo Romano,Self-Organizing Distributed Systems I,,saso2012.txt
+6,2012,session,Self-Organizing Distributed Systems II,Márk Jelasity,,,saso2012.txt
+6,2012,paper,Reconfiguration Primitives for Self-Adapting Overlays in Distributed Publish-Subscribe Systems,Elisabetta Di Nitto; Daniel J. Dubois; Alessandro Margara,Self-Organizing Distributed Systems II,,saso2012.txt
+6,2012,paper,Bridging Interference Barriers in Self-Organized Synchronization,Parth Amin; Vishnu Prasad Kaushik Ganesan; Olav Tirkkonen,Self-Organizing Distributed Systems II,,saso2012.txt
+6,2012,session,Keynote,Paul Robertson,,,saso2012.txt
+6,2012,keynote,Social Consensus as a Self-organization Phenomenon,Maxi San Miguel,Keynote,,saso2012.txt
+6,2012,session,Self-Organization in Socio-Economic Systems,Franco Zambonelli,,,saso2012.txt
 6,2012,paper,Self-Organising Common-Pool Resource Allocation and Canons of Distributive Justice,Jeremy Pitt; Julia Schaumeier; Dídac Busquets; Sam Macbeth,Self-Organization in Socio-Economic Systems,,saso2012.txt
 6,2012,paper,Optimised Reputation-Based Adaptive Punishment for Limited Observability,Samhar Mahmoud; Daniel Villatoro; Jeroen Keppens; Michael Luck,Self-Organization in Socio-Economic Systems,,saso2012.txt
-6,2012,session,Self-Organization in Networks,,,,saso2012.txt
+6,2012,paper,Modeling Adaptative Social Behavior in Collective Problem Solving Algorithms,Diego Noble; Luís C. Lamb; Ricardo Matsumura de Araújo,Self-Organization in Socio-Economic Systems,,saso2012.txt
+6,2012,paper,Collective Attention through Public Displays,Alois Ferscha; Kashif Zia; Benedikt Gollan,Self-Organization in Socio-Economic Systems,,saso2012.txt
+6,2012,paper,SOCIAL: A Self-Organized Entropy-Based Algorithm for Identifying Communities in Networks,Ben Collingsworth; Ronaldo Menezes,Self-Organization in Socio-Economic Systems,,saso2012.txt
+6,2012,session,Self-Organization in Networks,Ozalp Babaoglu,,,saso2012.txt
 6,2012,paper,Constructing Communication Networks with Evolved Digital Organisms,David B. Knoester; Philip K. McKinley,Self-Organization in Networks,,saso2012.txt
 6,2012,paper,"Dealing with Bootstrapping, Maintenance, and Network Partitions and Mergers in Structured Overlay Networks",Tallat M. Shafaat; Ali Ghodsi; Seif Haridi,Self-Organization in Networks,,saso2012.txt
 6,2012,paper,Can Degree Correlation Help to Design Resilient Superpeer Networks?,Animesh Srivastava; Niloy Ganguly; Fernando Peruani; Bivas Mitra,Self-Organization in Networks,,saso2012.txt
-6,2012,session,Biologically-Inspired Self-Organization (short papers),,,,saso2012.txt
-6,2012,paper,Gradient-Based Self-Organisation Patterns of Anticipative Adaptation,Sara Montagna; Danilo Pianini; Mirko Viroli,Biologically-Inspired Self-Organization (short papers),,saso2012.txt
-6,2012,paper,Modelling Situated Action Based on Affordances and Stigmergy,Zoubida Afoutni; François Guerrin; Rémy Courdier,Biologically-Inspired Self-Organization (short papers),,saso2012.txt
-6,2012,paper,Mutational Analysis-Inspired Algorithms for Cells Self-Organization towards a Dynamic under Viability Constraints,Alexandra Fronville; Abdoulaye Sarr; Pascal Ballet; Vincent Rodin,Biologically-Inspired Self-Organization (short papers),,saso2012.txt
-6,2012,session,Engineering Self-Adaptive Systems (short papers),,,,saso2012.txt
-6,2012,paper,Fast Precise Distributed Control for Energy Demand Management,Jacob Beal; Jeffrey Berliner; Kevin Hunter,Engineering Self-Adaptive Systems (short papers),,saso2012.txt
-6,2012,session,SASO and Software Engineering (short papers),,,,saso2012.txt
-6,2012,paper,Collective Self-Tuning for Complex Product Design,Elsy Kaddoum; Jean-Pierre Georgé,SASO and Software Engineering (short papers),,saso2012.txt
-6,2012,paper,Augmenting the Repertoire of Design Patterns for Self-Organized Software by Reverse Engineering a Bio-Inspired P2P System,Paul L. Snyder; Giuseppe Valetto; Jose Luis Fernandez-Marquez; Giovanna Di Marzo Serugendo,SASO and Software Engineering (short papers),,saso2012.txt
-6,2012,session,Self-Organization in Socio-Economic Systems (short papers),,,,saso2012.txt
-6,2012,paper,Modeling Adaptative Social Behavior in Collective Problem Solving Algorithms,Diego Noble; Luís C. Lamb; Ricardo Matsumura de Araújo,Self-Organization in Socio-Economic Systems (short papers),,saso2012.txt
-6,2012,paper,Collective Attention through Public Displays,Alois Ferscha; Kashif Zia; Benedikt Gollan,Self-Organization in Socio-Economic Systems (short papers),,saso2012.txt
-6,2012,paper,SOCIAL: A Self-Organized Entropy-Based Algorithm for Identifying Communities in Networks,Ben Collingsworth; Ronaldo Menezes,Self-Organization in Socio-Economic Systems (short papers),,saso2012.txt
+6,2012,session,Panel,,,,saso2012.txt
+6,2012,panel,SASO Systems - New Research Directions,Niloy Ganguly (moderator); Maxi San Miguel; Márk Jelasity; Alois Ferscha; Jacob Beal; Howard E. Shrobe,Panel,,saso2012.txt
 6,2012,session,Posters,,,,saso2012.txt
 6,2012,poster,An Adaptive Multi-Agent System for Integrative Multidisciplinary Design Optimization,Tom Jorquera; Jean-Pierre Georgé; Christine Régis,Posters,,saso2012.txt
 6,2012,poster,Animation of Self-Organising Resource Allocation Using Presage2,Sam Macbeth; Jeremy Pitt; Julia Schaumeier; Dídac Busquets,Posters,,saso2012.txt
@@ -412,39 +439,37 @@ edition,year,kind,title,people,session,track,programme
 8,2014,talk,Complex Structures and Collective Dynamics in Networked Systems: Foundations for Self-Adaptation and Self-Organization,Ingo Scholtes; Markus Esch,Tutorials,,saso2014.txt
 8,2014,talk,Predictable Self-Organization with Computational Fields,Jacob Beal; Mirko Viroli,Tutorials,,saso2014.txt
 8,2014,talk,Self-Managing Pervasive Computing,Philippe Lalanda; Julie A. McCann; Ada Diaconescu,Tutorials,,saso2014.txt
-8,2014,session,Resource Allocation I,,,,saso2014.txt
+8,2014,session,Invited talk,,,,saso2014.txt
+8,2014,invited,Scientific Big Data Analytics - Practice and Experience,Morris Riedel,Invited talk,,saso2014.txt
+8,2014,session,Resource Allocation I,Simon Dobson,,,saso2014.txt
 8,2014,paper,The Value of Fairness: Trade-offs in Repeated Dynamic Resource Allocation,Thomas Kohler; Jan-Philipp Steghöfer; Dídac Busquets; Jeremy Pitt,Resource Allocation I,,saso2014.txt
 8,2014,paper,A Hybrid Cross-Entropy Cognitive-Based Algorithm for Resource Allocation in Cloud Environments,Gaetano F. Anastasi; Pietro Cassarà; Patrizio Dazzi; Alberto Gotta; Matteo Mordacchini; Andrea Passarella,Resource Allocation I,,saso2014.txt
 8,2014,paper,Proactive Guidance for Dynamic and Cooperative Resource Allocation under Uncertainties,Gerrit Anders; Florian Siefert; Michael Mair; Wolfgang Reif,Resource Allocation I,,saso2014.txt
 8,2014,paper,Topological Aspects of Greedy Self-Organization,Furqan Ahmed; Olav Tirkkonen,Resource Allocation I,,saso2014.txt
-8,2014,session,Networks,,,,saso2014.txt
+8,2014,session,Invited talk,,,,saso2014.txt
+8,2014,invited,Towards a Rigorous Base for the Design of P2P Systems,Christian Scheideler,Invited talk,,saso2014.txt
+8,2014,session,Networks,Markus Esch,,,saso2014.txt
 8,2014,paper,Artificial Immune System Driven Evolution in Swarm Chemistry,Nicola Capodieci; Emma Hart; Giacomo Cabri,Networks,,saso2014.txt
 8,2014,paper,Growing Self-Organized Design of Efficient and Robust Complex Networks,Yukio Hayashi,Networks,,saso2014.txt
 8,2014,paper,Towards Decentralised Detection of Emergence in Complex Adaptive Systems,Eamonn O'Toole; Vivek Nallur; Siobhán Clarke,Networks,,saso2014.txt
 8,2014,paper,Self-Governance by Transfiguration: From Learning to Prescription Changes,Régis Riveret; Alexander Artikis; Jeremy Pitt; Erivelton G. Nepomuceno,Networks,,saso2014.txt
-8,2014,session,"Assurance, Security, and Anomaly Detection",,,,saso2014.txt
+8,2014,session,Invited talk,Mirko Viroli,,,saso2014.txt
+8,2014,invited,Adaptive Collective Systems (A Perspective from a Computer-Systems Researcher),Maarten van Steen,Invited talk,,saso2014.txt
+8,2014,session,"Assurance, Security, and Anomaly Detection",Ozalp Babaoglu,,,saso2014.txt
 8,2014,paper,A Graph Analysis Approach to Detect Attacks in Multi-agent Systems at Runtime,Jan Kantert; Hannes Scharf; Sarah Edenhofer; Sven Tomforde; Jörg Hähner; Christian Müller-Schloer,"Assurance, Security, and Anomaly Detection",,saso2014.txt
 8,2014,paper,Sybil-Resistant Meta Strategies for the Forwarder's Dilemma,Yunus Durmus; Andreas Loukas; Ertan Onur; Koen Langendoen,"Assurance, Security, and Anomaly Detection",,saso2014.txt
 8,2014,paper,Estimating p-Values for Deviation Detection,Thorsteinn S. Rögnvaldsson; Henrik Norrman; Stefan Byttner; Eric Järpe,"Assurance, Security, and Anomaly Detection",,saso2014.txt
 8,2014,paper,Providing Assurances for Self-Adaptation in a Mobile Digital Storytelling Application Using ActivFORMS,Danny Weyns; Stepan Shevtsov; Sabri Pllana,"Assurance, Security, and Anomaly Detection",,saso2014.txt
-8,2014,session,Mobility,,,,saso2014.txt
-8,2014,paper,Using Set-Based Heading to Improve Mobile Agent Movement,Bryan Prosser; Neal Dawes; Errin W. Fulp; A. David McKinnon; Glenn A. Fink,Mobility,,saso2014.txt
-8,2014,paper,Self-Adaptive Probabilistic Roadmap Generation for Intelligent Virtual Agents,Katrina Samperi; Nelly Bencomo; Peter R. Lewis,Mobility,,saso2014.txt
-8,2014,session,Short papers,,,,saso2014.txt
-8,2014,paper,Destabilising Conventions: Characterising the Cost,James Marchant; Nathan Griffiths; Matthew Leeke,Short papers,,saso2014.txt
-8,2014,paper,Social Capital as a Complexity Reduction Mechanism for Decision Making in Large Scale Open Systems,Patricio E. Petruzzi; Dídac Busquets; Jeremy Pitt,Short papers,,saso2014.txt
-8,2014,paper,Collective Adaptation in Process-Based Systems,Antonio Bucchiarone; Claudio Antares Mezzina; Marco Pistore; Heorhi Raik; Giuseppe Valetto,Short papers,,saso2014.txt
-8,2014,session,Resource Allocation II,,,,saso2014.txt
-8,2014,paper,Runtime Vertical Scaling of Virtualized Applications via Online Model Estimation,Simon Spinner; Samuel Kounev; Xiaoyun Zhu; Lei Lu; Mustafa Uysal; Anne Holler; Rean Griffith,Resource Allocation II,,saso2014.txt
-8,2014,paper,Prosumers as Aggregators in the DEZENT Context of Regenerative Power Production,Ugo Montanari; Alain Tcheukam Siwe,Resource Allocation II,,saso2014.txt
-8,2014,session,Posters,,,,saso2014.txt
+8,2014,session,Invited talk,,,,saso2014.txt
+8,2014,invited,Personal Computing in the Contemporary Digital Ecosystem,Natasa Milic-Frayling,Invited talk,,saso2014.txt
+8,2014,session,Posters,Jean Botev; Maite López-Sánchez; Iva Bojic; Régis Riveret,,,saso2014.txt
 8,2014,poster,A Game-Based Approach for Collective Action in Self-Organising Socio-technical Systems,Aikaterini Bourazeri; Jeremy Pitt,Posters,,saso2014.txt
 8,2014,poster,A Trust- and Load-Based Self-Optimization Algorithm for Organic Computing Systems,Nizar Msadek; Rolf Kiefhaber; Theo Ungerer,Posters,,saso2014.txt
 8,2014,poster,Plug-and-Play Hyper-heuristics: An Extended Formulation,Patricia Ryser-Welch; Julian F. Miller,Posters,,saso2014.txt
 8,2014,poster,Thermodynamics-Based Strategy to Achieve Balance between Robustness and Performance for Self-Organized Network Controls,Takuya Iwai; Daichi Kominami; Masayuki Murata; Tetsuya Yomo,Posters,,saso2014.txt
 8,2014,poster,Fault-Prevention in Smart Environments for Dependable Applications,Ehsan Ullah Warriach; Tanir Ozcelebi; Johan J. Lukkien,Posters,,saso2014.txt
 8,2014,poster,Hints on Quality Evaluation of Self-Systems,Claudia Raibulet,Posters,,saso2014.txt
-8,2014,session,Poster session: Demonstrations,,,,saso2014.txt
+8,2014,session,Poster session: Demonstrations,Jean Botev; Maite López-Sánchez; Iva Bojic; Régis Riveret,,,saso2014.txt
 8,2014,demo,Model-Based Architecture Optimization for Self-Adaptive Networked Signal Processing Systems,Cornelis Jan van Leeuwen; J. M. de Gier; Julio A. de Oliveira Filho; Zoltán Papp,Poster session: Demonstrations,,saso2014.txt
 8,2014,demo,Visualisation of Social Capital,Patricio E. Petruzzi; Dídac Busquets; Jeremy Pitt,Poster session: Demonstrations,,saso2014.txt
 8,2014,demo,Interactive Simulation of an Open Trusted Desktop Grid System with Visualisation in 3D,Jan Kantert; Sebastian Bödelt; Sarah Edenhofer; Sven Tomforde; Jörg Hähner; Christian Müller-Schloer,Poster session: Demonstrations,,saso2014.txt
@@ -454,6 +479,25 @@ edition,year,kind,title,people,session,track,programme
 8,2014,demo,Social Mpower: A Serious Game for Self-Organisation in Socio-technical Systems,Aikaterini Bourazeri; Jeremy Pitt,Poster session: Demonstrations,,saso2014.txt
 8,2014,demo,The ONE-SAPERE Simulator: A Prototyping Tool for Engineering Self-Organisation in Pervasive Environments,Jose Luis Fernandez-Marquez; Francesco L. De Angelis; Giovanna Di Marzo Serugendo; Graeme Stevenson; Gabriella Castelli,Poster session: Demonstrations,,saso2014.txt
 8,2014,demo,Towards Software Evolution for Embedded Systems Based on MAPE Loop Encapsulation,Hiroyuki Nakagawa; Takumitsu Kudo; Yuichi Sei; Yasuyuki Tahara; Akihiko Ohsuga,Poster session: Demonstrations,,saso2014.txt
+8,2014,session,Invited talk,,,,saso2014.txt
+8,2014,invited,"Autonomics, Cyberinfrastructure Federation, and Software-Defined Environments for Science",Manish Parashar,Invited talk,,saso2014.txt
+8,2014,session,Mobility,Jacob Beal,,,saso2014.txt
+8,2014,paper,Using Set-Based Heading to Improve Mobile Agent Movement,Bryan Prosser; Neal Dawes; Errin W. Fulp; A. David McKinnon; Glenn A. Fink,Mobility,,saso2014.txt
+8,2014,paper,Self-Adaptive Probabilistic Roadmap Generation for Intelligent Virtual Agents,Katrina Samperi; Nelly Bencomo; Peter R. Lewis,Mobility,,saso2014.txt
+8,2014,session,Short papers,Ingo Scholtes,,,saso2014.txt
+8,2014,paper,Destabilising Conventions: Characterising the Cost,James Marchant; Nathan Griffiths; Matthew Leeke,Short papers,,saso2014.txt
+8,2014,paper,Social Capital as a Complexity Reduction Mechanism for Decision Making in Large Scale Open Systems,Patricio E. Petruzzi; Dídac Busquets; Jeremy Pitt,Short papers,,saso2014.txt
+8,2014,paper,Collective Adaptation in Process-Based Systems,Antonio Bucchiarone; Claudio Antares Mezzina; Marco Pistore; Heorhi Raik; Giuseppe Valetto,Short papers,,saso2014.txt
+8,2014,session,Invited talk,Ada Diaconescu,,,saso2014.txt
+8,2014,invited,Self of Societies,Andrzej Nowak,Invited talk,,saso2014.txt
+8,2014,session,Panel,,,,saso2014.txt
+8,2014,panel,What Self-* Sees is What Self-* Gets: or Vice-Versa?,Jeremy Pitt (moderator); Simon Dobson; Andrzej Nowak; Jan-Philipp Steghöfer,Panel,,saso2014.txt
+8,2014,session,Resource Allocation II,Peter R. Lewis,,,saso2014.txt
+8,2014,paper,Runtime Vertical Scaling of Virtualized Applications via Online Model Estimation,Simon Spinner; Samuel Kounev; Xiaoyun Zhu; Lei Lu; Mustafa Uysal; Anne Holler; Rean Griffith,Resource Allocation II,,saso2014.txt
+8,2014,paper,Prosumers as Aggregators in the DEZENT Context of Regenerative Power Production,Ugo Montanari; Alain Tcheukam Siwe,Resource Allocation II,,saso2014.txt
+9,2015,session,Tutorials,,,,saso2015.txt
+9,2015,talk,Enabling Software-Defined Federations using CometCloud,Javier Diaz-Montes; Manish Parashar,Tutorials,,saso2015.txt
+9,2015,talk,Fundamentals of Autonomic Cloud Security,Salim Hariri,Tutorials,,saso2015.txt
 9,2015,session,Collective Decision Making,,,,saso2015.txt
 9,2015,paper,An Approach to Robust Resource Allocation in Large-Scale Systems of Systems,Oliver Kosak; Gerrit Anders; Florian Siefert; Wolfgang Reif,Collective Decision Making,,saso2015.txt
 9,2015,paper,Multi-satellite Mission Planning Using a Self-Adaptive Multi-agent System,Jonathan Bonnet; Marie-Pierre Gleizes; Elsy Kaddoum; Serge Rainjonneau; Grégory Flandin,Collective Decision Making,,saso2015.txt
@@ -477,7 +521,7 @@ edition,year,kind,title,people,session,track,programme
 9,2015,paper,Self-Organizational Reciprocal Agents for Conflict Avoidance in Allocation Problems,Yuki Miyashita; Masashi Hayano; Toshiharu Sugawara,Short papers,,saso2015.txt
 9,2015,paper,Value-Sensitive Design of Self-Organisation,Virginia Dignum; Frank Dignum,Short papers,,saso2015.txt
 9,2015,session,Doctoral Symposium,,,,saso2015.txt
-9,2015,keynote,How To Get a PhD in Self-Organizing Systems,Jeremy Pitt,Doctoral Symposium,,saso2015.txt
+9,2015,invited,Now You've Got a PhD in Self-* Systems... What Next?!,Jeremy Pitt,Doctoral Symposium,,saso2015.txt
 9,2015,paper,"Testing Self-Organizing, Adaptive Systems",Benedikt Eberhardinger,Doctoral Symposium,,saso2015.txt
 9,2015,paper,Multi-agent Collaboration in Distributed Self-Adaptive Systems,Fatemeh Golpayegani,Doctoral Symposium,,saso2015.txt
 9,2015,paper,Quality Trade-offs in Self-Protecting System,Dat Tien Le,Doctoral Symposium,,saso2015.txt
@@ -588,33 +632,37 @@ edition,year,kind,title,people,session,track,programme
 12,2018,keynote,Implementation scenarios of Deep Learning in autonomous Avionics Sensors: Research Challenges and Future Directions,Marco Barbina,Keynote,,saso2018.txt
 12,2018,session,Keynote,Alberto Montresor,,,saso2018.txt
 12,2018,keynote,Bio-inspired collective behaviour of autonomous outdoor drone swarms,Gábor Vásárhelyi,Keynote,,saso2018.txt
-12,2018,session,Social Systems,,,,saso2018.txt
+12,2018,session,Social Systems,Ada Diaconescu,,,saso2018.txt
 12,2018,paper,Disobedience as a Mechanism of Change,David Burth Kurka; Jeremy Pitt; Peter R. Lewis; Alina Patelli; Anikó Ekárt,Social Systems,,saso2018.txt
 12,2018,paper,Do Social Norms Emerge? The Evolution of Agents' Decisions with the Awareness of Social Values under Iterated Prisoner's Dilemma,Shuyue Hu; Ho-fung Leung,Social Systems,,saso2018.txt
 12,2018,paper,Democracy by Design: Basic Democracy and the Self-Organisation of Collective Governance,Jeremy Pitt; Josiah Ober,Social Systems,,saso2018.txt
-12,2018,session,Clouds and Communities,,,,saso2018.txt
+12,2018,session,Clouds and Communities,Ozalp Babaoglu,,,saso2018.txt
 12,2018,paper,A Multi-Agent Elasticity Management Based on Multi-Tenant Debt Exchanges,Carlos Joseph Mera-Gómez; Francisco Ramírez; Rami Bahsoon; Rajkumar Buyya,Clouds and Communities,,saso2018.txt
 12,2018,paper,Forecasting Models for Self-Adaptive Cloud Applications: A Comparative Study,Vladimir Podolskiy; Anshul Jindal; Michael Gerndt; Yury Oleynik,Clouds and Communities,,saso2018.txt
 12,2018,paper,This One Simple Trick Disrupts Digital Communities,Philip Feldman; Aaron Dant; Wayne G. Lutters,Clouds and Communities,,saso2018.txt
-12,2018,session,Metrics and Behavior,,,,saso2018.txt
-12,2018,paper,A Macro-Level Order Metric for Self-Organizing Adaptive Systems,David W. King; Gilbert L. Peterson,Metrics and Behavior,,saso2018.txt
-12,2018,paper,A Self-Organized Learning Model for Anomalies Detection: Application to Elderly People,Nicolas Verstaevel; Jean-Pierre Georgé; Carole Bernon; Marie-Pierre Gleizes,Metrics and Behavior,,saso2018.txt
-12,2018,paper,Risk-Based Testing of Self-Adaptive Systems Using Run-Time Predictions,André Reichstaller; Alexander Knapp,Metrics and Behavior,,saso2018.txt
-12,2018,session,Teams and Swarms,,,,saso2018.txt
+12,2018,session,Teams and Swarms,Mirko Viroli,,,saso2018.txt
 12,2018,paper,Goal-Aware Team Affiliation in Collectives of Autonomous Robots,Lukas Esterle,Teams and Swarms,,saso2018.txt
 12,2018,paper,Optimizing Transitions between Abstract ABM Demonstrations,Brian Seipp; Karan Kumar Budhraja; Tim Oates,Teams and Swarms,,saso2018.txt
 12,2018,paper,Self-Organized Resource Allocation for Reconfigurable Robot Ensembles,Julian Hanke; Oliver Kosak; Alexander Schiendorfer; Wolfgang Reif,Teams and Swarms,,saso2018.txt
-12,2018,session,Smart Environments,,,,saso2018.txt
+12,2018,session,Metrics and Behavior,Wolfgang Reif,,,saso2018.txt
+12,2018,paper,A Macro-Level Order Metric for Self-Organizing Adaptive Systems,David W. King; Gilbert L. Peterson,Metrics and Behavior,,saso2018.txt
+12,2018,paper,A Self-Organized Learning Model for Anomalies Detection: Application to Elderly People,Nicolas Verstaevel; Jean-Pierre Georgé; Carole Bernon; Marie-Pierre Gleizes,Metrics and Behavior,,saso2018.txt
+12,2018,paper,Risk-Based Testing of Self-Adaptive Systems Using Run-Time Predictions,André Reichstaller; Alexander Knapp,Metrics and Behavior,,saso2018.txt
+12,2018,session,Smart Environments,Kirstie L. Bellman,,,saso2018.txt
 12,2018,paper,PINCH: Self-Organized Context Neighborhoods for Smart Environments,Chenguang Liu; Christine Julien; Amy Lynn Murphy,Smart Environments,,saso2018.txt
 12,2018,paper,A QoS-Aware Adaptive Mobility Handling Approach for LoRa-Based IoT Systems,Robbe Berrevoets; Danny Weyns,Smart Environments,,saso2018.txt
 12,2018,paper,Reins-MAC: Firefly Inspired Communication Scheduling for Reliable Low-Power Wireless,Matteo Ceriotti; Amy Lynn Murphy,Smart Environments,,saso2018.txt
-12,2018,session,Short papers,,,,saso2018.txt
-12,2018,paper,Adaptive Autonomy in a Search and Rescue Scenario,Mirgita Frasheri; Baran Çürüklü; Mikael Esktröm; Alessandro Vittorio Papadopoulos,Short papers,,saso2018.txt
-12,2018,paper,Towards Generic Adaptive Monitoring,Thomas Brand; Holger Giese,Short papers,,saso2018.txt
-12,2018,paper,Implementing Feedback for Programming by Demonstration,Karan Kumar Budhraja; Tim Oates,Short papers,,saso2018.txt
-12,2018,paper,Mitigating Garbage Collection Interference on Containerized Clouds,Panagiotis Patros; Kenneth B. Kent; Michael Dawson,Short papers,,saso2018.txt
-12,2018,paper,Self-Adaptation of Coordination in Imperfectly Known Task Environments,Friederike Wall,Short papers,,saso2018.txt
-12,2018,paper,Self-Adaptation Strategies to Maintain Security Assurance Cases,Sharmin Jahan; Allen Marshall; Rose F. Gamble,Short papers,,saso2018.txt
+12,2018,session,Panel,,,,saso2018.txt
+12,2018,panel,The Future of Autonomic Computing and Self-* Systems,Ozalp Babaoglu (moderator); Samuel Kounev (moderator); Naveen Sharma (moderator); Kirstie L. Bellman; Ada Diaconescu; Simon Dobson; Xiaohui Gu; Arif Merchant; Danny Weyns,Panel,,saso2018.txt
+12,2018,session,"Short papers: Cloud, Containers and Security",Christian Krupitzer,,,saso2018.txt
+12,2018,paper,Mitigating Garbage Collection Interference on Containerized Clouds,Panagiotis Patros; Kenneth B. Kent; Michael Dawson,"Short papers: Cloud, Containers and Security",,saso2018.txt
+12,2018,paper,Self-Adaptation Strategies to Maintain Security Assurance Cases,Sharmin Jahan; Allen Marshall; Rose F. Gamble,"Short papers: Cloud, Containers and Security",,saso2018.txt
+12,2018,session,Short papers: Models and Learning for Adaptation,Christine Julien,,,saso2018.txt
+12,2018,paper,Towards Generic Adaptive Monitoring,Thomas Brand; Holger Giese,Short papers: Models and Learning for Adaptation,,saso2018.txt
+12,2018,paper,Implementing Feedback for Programming by Demonstration,Karan Kumar Budhraja; Tim Oates,Short papers: Models and Learning for Adaptation,,saso2018.txt
+12,2018,session,Short papers: Runtime Self-adaptation,Dario Pompili,,,saso2018.txt
+12,2018,paper,Adaptive Autonomy in a Search and Rescue Scenario,Mirgita Frasheri; Baran Çürüklü; Mikael Esktröm; Alessandro Vittorio Papadopoulos,Short papers: Runtime Self-adaptation,,saso2018.txt
+12,2018,paper,Self-Adaptation of Coordination in Imperfectly Known Task Environments,Friederike Wall,Short papers: Runtime Self-adaptation,,saso2018.txt
 12,2018,session,Doctoral Symposium,,,,saso2018.txt
 12,2018,paper,Reactive and Adaptive Security Monitoring in Cloud Computing,Clément Elbaz; Louis Rilling; Christine Morin,Doctoral Symposium,,saso2018.txt
 12,2018,paper,"Towards a Pragmatic Approach to Engineer Cognitive, Agent-Oriented, Distributed Applications",Michael Burkhardt,Doctoral Symposium,,saso2018.txt

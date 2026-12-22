@@ -1,9 +1,30 @@
 {
  "year": 2015,
- "source": "http://saso2015.mit.edu/accepted-papers",
+ "source": "http://saso2015.mit.edu/accepted-papers (copy of 2015-09-16 on https://web.archive.org/)",
  "read": "2026-12-22",
- "note": "Keynote speakers without titles, so not in: Albert-László Barabási, Yang-Yu Liu, Azer Bestavros, Ozalp Babaoglu.",
+ "note": "The schedule names no session chairs. Keynote speakers without titles, so not in: Albert-László Barabási, Yang-Yu Liu, Azer Bestavros, Ozalp Babaoglu, Johan Pouwelse. The doctoral symposium from http://saso2015.mit.edu/news/fas-doctoral-symposium-program-and-panel",
  "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Enabling Software-Defined Federations using CometCloud",
+     "authors": [
+      "Javier Diaz-Montes {Javier Diaz Montes Dblpchxbadd}",
+      "Manish Parashar {Manish Parashar Dblppxmanishparashar}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Fundamentals of Autonomic Cloud Security",
+     "authors": [
+      "Salim Hariri {Salim Hariri Dblpdixccic}"
+     ]
+    }
+   ]
+  },
   {
    "title": "Collective Decision Making",
    "chairs": [],
@@ -124,8 +145,8 @@
    "chairs": [],
    "items": [
     {
-     "kind": "keynote",
-     "title": "How To Get a PhD in Self-Organizing Systems",
+     "kind": "invited",
+     "title": "Now You've Got a PhD in Self-* Systems... What Next?!",
      "authors": [
       "Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}"
      ]
@@ -169,6 +190,9 @@
   }
  ],
  "dblp": {
-  "Dblppxjeremyvpitt": "p/JeremyVPitt"
+  "Dblpchxbadd": "27/1033",
+  "Dblpdixccic": "38/2282",
+  "Dblppxjeremyvpitt": "p/JeremyVPitt",
+  "Dblppxmanishparashar": "p/ManishParashar"
  }
 }

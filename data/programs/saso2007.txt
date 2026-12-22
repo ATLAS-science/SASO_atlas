@@ -7,7 +7,7 @@
 #   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 53 papers of the proceedings placed in their sessions, 7 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
 #   The programme does not name the session chairs; the speakers of two panels were not announced.
 @session Tutorials | 
-@talk Global-to-Local Programming: Design and Analysis for Amorphous Computers | Radhika Nagpal {Radhika Nagpal Dblpiexfgdh}; Daniel Yamins
+@talk Global-to-Local Programming: Design and Analysis for Amorphous Computers | Radhika Nagpal {Radhika Nagpal Dblpiexfgdh}; Daniel Yamins {Daniel Yamins Dblpegxdcgg}
 @talk Introduction to Complex Systems and Applications to Engineering | Yaneer Bar-Yam {Yaneer Bar-Yam Dblpdfxgigi}
 @talk Engineering Self-Organizing Applications | Sven A. Brueckner {Sven A. Brueckner Dblpbxsvenbrueckner}; H. Van Dyke Parunak {H. Van Dyke Parunak Dblppxhvdparunak}
 @talk Peer-to-Peer Systems and Gossip Algorithms | Mark Jelasity {Márk Jelasity Dblpjjxgbi}
@@ -27,7 +27,7 @@ Firefly-inspired Heartbeat Synchronization in Overlay Networks | Özalp Babaoglu
 Desynchronization: The Theory of Self-Organizing Algorithms for Round-Robin Scheduling | Ankit Patel {Ankit Patel Dblpjjxgeg}; Julius Degesys {Julius Degesys Dblpbbxdhdf}; Radhika Nagpal {Radhika Nagpal Dblpiexfgdh}
 Clustering Distributed Energy Resources for Large-Scale Demand Management | Elth Ogston {Elth Ogston Dblpefxiih}; Astrid Zeman {Astrid Zeman Dblpiaxfccc}; Mikhail Prokopenko {Mikhail Prokopenko Dblpcdxffdg}; Geoff James {Geoff James Dblpeixdiid}
 @session Panel | 
-@panel An Industrial Perspective on Self-Adaptive and Self-Organizing Systems | Robert Laddaga {Robert Laddaga Dblpbbxdhig} [moderator]; Bruno Klauser; Ashvin Sanghvi; Fabrice Saffre {Fabrice Saffre Dblpdixgjig}; Mark Berman; Gregory T. Sullivan; Scott Alexander {Scott Alexander Dblphgxeegc}
+@panel An Industrial Perspective on Self-Adaptive and Self-Organizing Systems | Robert Laddaga {Robert Laddaga Dblpbbxdhig} [moderator]; Bruno Klauser {Bruno Klauser Dblphexefjb}; Ashvin Sanghvi; Fabrice Saffre {Fabrice Saffre Dblpdixgjig}; Mark Berman; Gregory T. Sullivan {Gregory T. Sullivan Dblpcaxgeie}; Scott Alexander {Scott Alexander Dblphgxeegc}
 @session Keynote | 
 @keynote Designing for Applications Unanticipated by the Designer | Gerald Jay Sussman {Gerald Jay Sussman Dblpsxgeraldjsussman}
 @session P2P Systems | 

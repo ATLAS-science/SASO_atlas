@@ -12,14 +12,14 @@
      "kind": "keynote",
      "title": "The Simplicity and Unity Underlying the Complexity of Life",
      "authors": [
-      "Geoffrey West"
+      "Geoffrey West {Geoffrey B. West Dblpbcaxhfef}"
      ]
     },
     {
      "kind": "keynote",
      "title": "Industrial Immune Response to Cyberattacks - Is this even possible?",
      "authors": [
-      "Lalit K. Mestha"
+      "Lalit K. Mestha {Lalit K. Mestha Dblpjhxibaf}"
      ]
     },
     {
@@ -149,7 +149,7 @@
      "kind": "panel",
      "title": "Human Roles & Interactions with(in) SASO Systems",
      "authors": [
-      "Seth Frey",
+      "Seth Frey {Seth Frey Dblpbejxdjgb}",
       "Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}",
       "Jerzy W. Rozenblit {Jerzy W. Rozenblit Dblpdgxcbej}"
      ]
@@ -211,12 +211,15 @@
  ],
  "dblp": {
   "Dblpabxccab": "01/2201",
+  "Dblpbcaxhfef": "120/7545",
+  "Dblpbejxdjgb": "149/3961",
   "Dblpbgxhbch": "16/7127",
   "Dblpcfxcbjd": "25/2193",
   "Dblpdgxcbej": "36/2149",
   "Dblpdxsimonadobson": "d/SimonADobson",
   "Dblpecxbjfd": "42/1953",
   "Dblpfdxdcjf": "53/3295",
-  "Dblphixgbg": "78/616"
+  "Dblphixgbg": "78/616",
+  "Dblpjhxibaf": "97/8105"
  }
 }

@@ -2,8 +2,46 @@
  "year": 2008,
  "source": "https://www.proceedings.com/content/004/004184webtoc.pdf",
  "read": "2026-12-22",
- "note": "Sessions from the table of contents of the proceedings; the session chairs are not named there.",
+ "note": "Sessions from the table of contents of the proceedings; the session chairs are not named there; the tutorials are from http://polaris.ing.unimo.it/saso2008/tutorials.html (copy of 2010-04-28 on https://web.archive.org/).",
  "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Consensus-based Design of Self-Organizing Multi-Agent Systems",
+     "authors": [
+      "Reza Olfati-Saber"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Autonomic Grid Computing: Self-Adapting and Self-Organizing Approaches and Applications",
+     "authors": [
+      "Manish Parashar {Manish Parashar Dblppxmanishparashar}",
+      "Omer F. Rana {Omer F. Rana Dblprxomerfrana}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Self-Organizing Applications with Polyagents",
+     "authors": [
+      "Sven A. Brueckner {Sven A. Brueckner Dblpbxsvenbrueckner}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Spatial Approaches to Pervasive Computing",
+     "authors": [
+      "Jonathan Bachrach {Jonathan Bachrach Dblpjcxcaij}",
+      "Jacob Beal {Jacob Beal Dblpecxbjfd}",
+      "Cristian Borcea {Cristian Borcea Dblpgjxih}",
+      "Marco Mamei {Marco Mamei Dblpjaxgfdc}"
+     ]
+    }
+   ]
+  },
   {
    "title": "Invited talks",
    "chairs": [],
@@ -303,5 +341,13 @@
    ]
   }
  ],
- "dblp": {}
+ "dblp": {
+  "Dblpbxsvenbrueckner": "b/SvenBrueckner",
+  "Dblpecxbjfd": "42/1953",
+  "Dblpgjxih": "69/87",
+  "Dblpjaxgfdc": "90/6532",
+  "Dblpjcxcaij": "92/2089",
+  "Dblppxmanishparashar": "p/ManishParashar",
+  "Dblprxomerfrana": "r/OmerFRana"
+ }
 }
