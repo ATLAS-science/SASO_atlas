@@ -1,5 +1,5 @@
-edition,year,kind,title,people,session,programme
-1,2015,paper,Toward Predicting Distributed Systems Dynamics,Amy Kumar; Jacob Beal; Soura Dasgupta; Raghu Mudumbai,,scopes2015.txt
-1,2015,paper,Exploring Spatio-temporal Properties of Bike-Sharing Systems,Vincenzo Ciancia; Diego Latella; Mieke Massink; Rytis Paskauskas,,scopes2015.txt
-1,2015,paper,Computational Fields Meet Augmented Reality: Perspectives and Challenges,Danilo Pianini; Angelo Croatti; Alessandro Ricci; Mirko Viroli,,scopes2015.txt
-1,2015,paper,A Logic Language for Run Time Assessment of Spatial Properties in Self-Organizing Systems,Francesco Luca De Angelis; Giovanna Di Marzo Serugendo,,scopes2015.txt
+edition,year,kind,title,people,session,track,programme
+1,2015,paper,Toward Predicting Distributed Systems Dynamics,Amy Kumar; Jacob Beal; Soura Dasgupta; Raghu Mudumbai,,,scopes2015.txt
+1,2015,paper,Exploring Spatio-temporal Properties of Bike-Sharing Systems,Vincenzo Ciancia; Diego Latella; Mieke Massink; Rytis Paskauskas,,,scopes2015.txt
+1,2015,paper,Computational Fields Meet Augmented Reality: Perspectives and Challenges,Danilo Pianini; Angelo Croatti; Alessandro Ricci; Mirko Viroli,,,scopes2015.txt
+1,2015,paper,A Logic Language for Run Time Assessment of Spatial Properties in Self-Organizing Systems,Francesco Luca De Angelis; Giovanna Di Marzo Serugendo,,,scopes2015.txt

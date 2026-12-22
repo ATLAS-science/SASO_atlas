@@ -1,34 +1,34 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:christian-muller-schloer-dblpdfxihd,Christian Müller-Schloer,,3,0,0,0,2010,2011,2010 2011,7,0,high,one spelling of the name
-name:jorg-hahner-dblpejxefid,Jörg Hähner,,3,0,0,0,2010,2011,2010 2011,7,0,high,one spelling of the name
-name:lukas-klejnowski-dblpbhxhjcd,Lukas Klejnowski,,3,0,0,0,2010,2011,2010 2011,7,0,high,one spelling of the name
-name:yvonne-bernard-dblpfaxhjcd,Yvonne Bernard,,3,0,0,0,2010,2011,2010 2011,7,0,high,one spelling of the name
-name:graeme-smith-dblpghxcfjf,Graeme Smith,,2,0,0,0,2010,2010,2010,2,4,high,one spelling of the name
-name:jan-philipp-steghofer-dblpbgxhbch,Jan-Philipp Steghöfer,,2,0,0,0,2010,2011,2010 2011,8,0,high,one spelling of the name
-name:julia-schmitt-dblpijxjgej,Julia Schmitt,,2,0,0,0,2010,2011,2010 2011,8,1,high,one spelling of the name
-name:michael-roth-dblpgdxhgfyc,Michael Roth,,2,0,0,0,2010,2011,2010 2011,8,1,high,one spelling of the name
-name:rolf-kiefhaber-dblpiaxihcf,Rolf Kiefhaber,,2,0,0,0,2010,2011,2010 2011,8,1,high,one spelling of the name
-name:theo-ungerer-dblpuxtheoungerer,Theo Ungerer,,2,0,0,0,2010,2011,2010 2011,8,1,high,one spelling of the name
-name:wolfgang-reif-dblprxwolfgangreif,Wolfgang Reif,,2,0,0,0,2010,2011,2010 2011,8,0,high,one spelling of the name
-name:alessandra-de-paola-dblpdcxgfed,Alessandra De Paola,,1,0,0,0,2010,2010,2010,3,3,high,one spelling of the name
-name:benjamin-satzger-dblpchxbfcj,Benjamin Satzger,,1,0,0,0,2010,2010,2010,4,1,high,one spelling of the name
-name:benjamin-savs-dblpbcexidgj,Benjamin Savs,,1,0,0,0,2011,2011,2011,7,1,high,one spelling of the name
-name:calogero-crapanzano-dblpbhxjibf,Calogero Crapanzano,,1,0,0,0,2010,2010,2010,3,3,high,one spelling of the name
-name:elisabeth-andre-dblpaxeandre,Elisabeth André,,1,0,0,0,2011,2011,2011,7,1,high,one spelling of the name
-name:emre-cakar-dblpfbxgde,Emre Çakar,,1,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
-name:fabrizio-milazzo-dblpebxjibf,Fabrizio Milazzo,,1,0,0,0,2010,2010,2010,3,3,high,one spelling of the name
-name:florian-kluge-dblpecxedai,Florian Kluge,,1,0,0,0,2011,2011,2011,7,1,high,one spelling of the name
-name:florian-nafz-dblpejxdjag,Florian Nafz,,1,0,0,0,2010,2010,2010,6,0,high,one spelling of the name
-name:florian-siefert-dblpbbhxgada,Florian Siefert,,1,0,0,0,2011,2011,2011,3,0,high,one spelling of the name
-name:gerrit-anders-dblpebxbajec,Gerrit Anders,,1,0,0,0,2011,2011,2011,3,0,high,one spelling of the name
-name:giuseppe-lo-re-dblpcexgbha,Giuseppe Lo Re,,1,0,0,0,2010,2010,2010,3,3,high,one spelling of the name
-name:jaideep-srivastava-dblpsxjaideepsrivastava,Jaideep Srivastava,,1,0,0,0,2011,2011,2011,4,2,high,one spelling of the name
-name:jeff-w-sanders-dblpsxjeffwsanders,Jeff W. Sanders,,1,0,0,0,2010,2010,2010,1,4,high,one spelling of the name
-name:karen-zita-haigh-dblphxkarenzitahaigh,Karen Zita Haigh,,1,0,0,0,2011,2011,2011,4,2,high,one spelling of the name
-name:muhammad-aurangzeb-ahmad-dblpbgxhfga,Muhammad Aurangzeb Ahmad,,1,0,0,0,2011,2011,2011,4,2,high,one spelling of the name
-name:sebastian-eder-dblpgaxjibf,Sebastian Eder,,1,0,0,0,2010,2010,2010,1,4,high,one spelling of the name
-name:stephan-hammer-dblpeixdhhc,Stephan Hammer,,1,0,0,0,2011,2011,2011,7,1,high,one spelling of the name
-name:zhen-wen-dblpfdxfiii,Zhen Wen,,1,0,0,0,2011,2011,2011,4,2,high,one spelling of the name
-name:zoheb-borbora-dblpedxjace,Zoheb Borbora,,1,0,0,0,2011,2011,2011,4,2,high,one spelling of the name
-name:audun-josang-dblpjxaudunjosang,Audun Jøsang,,0,0,1,0,2010,2010,2010,0,-1,medium,"speaker or session chair only, known by name"
-name:steve-marsh-dblpecxfhgf,Steve Marsh,,0,0,1,0,2011,2011,2011,0,-1,medium,"speaker or session chair only, known by name"
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:christian-muller-schloer-dblpdfxihd,Christian Müller-Schloer,,3,0,0,0,0,0,0,2010,2011,2010 2011,7,0,high,one spelling of the name
+name:jorg-hahner-dblpejxefid,Jörg Hähner,,3,0,0,0,0,0,0,2010,2011,2010 2011,7,0,high,one spelling of the name
+name:lukas-klejnowski-dblpbhxhjcd,Lukas Klejnowski,,3,0,0,0,0,0,0,2010,2011,2010 2011,7,0,high,one spelling of the name
+name:yvonne-bernard-dblpfaxhjcd,Yvonne Bernard,,3,0,0,0,0,0,0,2010,2011,2010 2011,7,0,high,one spelling of the name
+name:graeme-smith-dblpghxcfjf,Graeme Smith,,2,0,0,0,0,0,0,2010,2010,2010,2,4,high,one spelling of the name
+name:jan-philipp-steghofer-dblpbgxhbch,Jan-Philipp Steghöfer,,2,0,0,0,0,0,0,2010,2011,2010 2011,8,0,high,one spelling of the name
+name:julia-schmitt-dblpijxjgej,Julia Schmitt,,2,0,0,0,0,0,0,2010,2011,2010 2011,8,1,high,one spelling of the name
+name:michael-roth-dblpgdxhgfyc,Michael Roth,,2,0,0,0,0,0,0,2010,2011,2010 2011,8,1,high,one spelling of the name
+name:rolf-kiefhaber-dblpiaxihcf,Rolf Kiefhaber,,2,0,0,0,0,0,0,2010,2011,2010 2011,8,1,high,one spelling of the name
+name:theo-ungerer-dblpuxtheoungerer,Theo Ungerer,,2,0,0,0,0,0,0,2010,2011,2010 2011,8,1,high,one spelling of the name
+name:wolfgang-reif-dblprxwolfgangreif,Wolfgang Reif,,2,0,0,0,0,0,0,2010,2011,2010 2011,8,0,high,one spelling of the name
+name:alessandra-de-paola-dblpdcxgfed,Alessandra De Paola,,1,0,0,0,0,0,0,2010,2010,2010,3,3,high,one spelling of the name
+name:benjamin-satzger-dblpchxbfcj,Benjamin Satzger,,1,0,0,0,0,0,0,2010,2010,2010,4,1,high,one spelling of the name
+name:benjamin-savs-dblpbcexidgj,Benjamin Savs,,1,0,0,0,0,0,0,2011,2011,2011,7,1,high,one spelling of the name
+name:calogero-crapanzano-dblpbhxjibf,Calogero Crapanzano,,1,0,0,0,0,0,0,2010,2010,2010,3,3,high,one spelling of the name
+name:elisabeth-andre-dblpaxeandre,Elisabeth André,,1,0,0,0,0,0,0,2011,2011,2011,7,1,high,one spelling of the name
+name:emre-cakar-dblpfbxgde,Emre Çakar,,1,0,0,0,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
+name:fabrizio-milazzo-dblpebxjibf,Fabrizio Milazzo,,1,0,0,0,0,0,0,2010,2010,2010,3,3,high,one spelling of the name
+name:florian-kluge-dblpecxedai,Florian Kluge,,1,0,0,0,0,0,0,2011,2011,2011,7,1,high,one spelling of the name
+name:florian-nafz-dblpejxdjag,Florian Nafz,,1,0,0,0,0,0,0,2010,2010,2010,6,0,high,one spelling of the name
+name:florian-siefert-dblpbbhxgada,Florian Siefert,,1,0,0,0,0,0,0,2011,2011,2011,3,0,high,one spelling of the name
+name:gerrit-anders-dblpebxbajec,Gerrit Anders,,1,0,0,0,0,0,0,2011,2011,2011,3,0,high,one spelling of the name
+name:giuseppe-lo-re-dblpcexgbha,Giuseppe Lo Re,,1,0,0,0,0,0,0,2010,2010,2010,3,3,high,one spelling of the name
+name:jaideep-srivastava-dblpsxjaideepsrivastava,Jaideep Srivastava,,1,0,0,0,0,0,0,2011,2011,2011,4,2,high,one spelling of the name
+name:jeff-w-sanders-dblpsxjeffwsanders,Jeff W. Sanders,,1,0,0,0,0,0,0,2010,2010,2010,1,4,high,one spelling of the name
+name:karen-zita-haigh-dblphxkarenzitahaigh,Karen Zita Haigh,,1,0,0,0,0,0,0,2011,2011,2011,4,2,high,one spelling of the name
+name:muhammad-aurangzeb-ahmad-dblpbgxhfga,Muhammad Aurangzeb Ahmad,,1,0,0,0,0,0,0,2011,2011,2011,4,2,high,one spelling of the name
+name:sebastian-eder-dblpgaxjibf,Sebastian Eder,,1,0,0,0,0,0,0,2010,2010,2010,1,4,high,one spelling of the name
+name:stephan-hammer-dblpeixdhhc,Stephan Hammer,,1,0,0,0,0,0,0,2011,2011,2011,7,1,high,one spelling of the name
+name:zhen-wen-dblpfdxfiii,Zhen Wen,,1,0,0,0,0,0,0,2011,2011,2011,4,2,high,one spelling of the name
+name:zoheb-borbora-dblpedxjace,Zoheb Borbora,,1,0,0,0,0,0,0,2011,2011,2011,4,2,high,one spelling of the name
+name:audun-josang-dblpjxaudunjosang,Audun Jøsang,,0,0,0,0,0,1,0,2010,2010,2010,0,-1,medium,"speaker or session chair only, known by name"
+name:steve-marsh-dblpecxfhgf,Steve Marsh,,0,0,0,0,0,1,0,2011,2011,2011,0,-1,medium,"speaker or session chair only, known by name"

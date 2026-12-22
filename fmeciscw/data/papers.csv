@@ -1,8 +1,8 @@
-edition,year,kind,title,people,session,programme
-1,2016,paper,CloudAware: A Context-Adaptive Middleware for Mobile Edge and Cloud Computing Applications,Gabriel Orsini; Dirk Bade; Winfried Lamersdorf,,fmeciscw2016.txt
-1,2016,paper,How Beneficial Are Intermediate Layer Data Centers in Mobile Edge Networks?,Amardeep Mehta; William Tärneberg; Cristian Klein; Johan Tordsson; Maria Kihl; Erik Elmroth,,fmeciscw2016.txt
-1,2016,paper,Application Orchestration in Mobile Edge Cloud: Placing of IoT Applications to the Edge,Attila Hegyi; Hannu Flinck; István Ketykó; Pekka Kuure; Csaba Nemes; Lajos Pinter,,fmeciscw2016.txt
-1,2016,paper,Towards Programmable Fog Nodes in Smart Factories,Mathias Santos de Brito; Saiful Hoque; Ronald Steinke; Alexander Willner,,fmeciscw2016.txt
-1,2016,paper,IoT Security Framework for Smart Cyber Infrastructures,Jesus Pacheco; Salim Hariri,,fmeciscw2016.txt
-1,2016,paper,Enabling Low Latency Services on LTE Networks,Cesar A. García-Pérez; Pedro Merino,,fmeciscw2016.txt
-1,2016,paper,A Fog Computing Based System for Selective Forwarding Detection in Mobile Wireless Sensor Networks,Qussai Yaseen; Firas AlBalas; Yaser Jararweh; Mahmoud Al-Ayyoub,,fmeciscw2016.txt
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,CloudAware: A Context-Adaptive Middleware for Mobile Edge and Cloud Computing Applications,Gabriel Orsini; Dirk Bade; Winfried Lamersdorf,,,fmeciscw2016.txt
+1,2016,paper,How Beneficial Are Intermediate Layer Data Centers in Mobile Edge Networks?,Amardeep Mehta; William Tärneberg; Cristian Klein; Johan Tordsson; Maria Kihl; Erik Elmroth,,,fmeciscw2016.txt
+1,2016,paper,Application Orchestration in Mobile Edge Cloud: Placing of IoT Applications to the Edge,Attila Hegyi; Hannu Flinck; István Ketykó; Pekka Kuure; Csaba Nemes; Lajos Pinter,,,fmeciscw2016.txt
+1,2016,paper,Towards Programmable Fog Nodes in Smart Factories,Mathias Santos de Brito; Saiful Hoque; Ronald Steinke; Alexander Willner,,,fmeciscw2016.txt
+1,2016,paper,IoT Security Framework for Smart Cyber Infrastructures,Jesus Pacheco; Salim Hariri,,,fmeciscw2016.txt
+1,2016,paper,Enabling Low Latency Services on LTE Networks,Cesar A. García-Pérez; Pedro Merino,,,fmeciscw2016.txt
+1,2016,paper,A Fog Computing Based System for Selective Forwarding Detection in Mobile Wireless Sensor Networks,Qussai Yaseen; Firas AlBalas; Yaser Jararweh; Mahmoud Al-Ayyoub,,,fmeciscw2016.txt

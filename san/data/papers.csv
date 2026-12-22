@@ -1,7 +1,7 @@
-edition,year,kind,title,people,session,programme
-1,2010,paper,Distributed and Centralized Task Allocation: When and Where to Use Them,Johannes van der Horst; Jason Noble,,san2010.txt
-1,2010,paper,Self-Adaptation Applied to Peer-Set Maintenance in Chord via a Generic Autonomic Management Framework,Markus Tauber; Graham N. C. Kirby; Alan Dearle,,san2010.txt
-1,2010,paper,Self-configuration of Wireless Access Points Based on Mechanisms of Biological Development and Evolution,Kei Ohnishi; Kazuya Tsukamoto; Shigeru Kashihara; Yuji Oie,,san2010.txt
-1,2010,paper,A Generic Architecture for Restricted On-line Learning of Network Protocol Parameters,Björn Hurling; Sven Tomforde; Jörg Hähner,,san2010.txt
-1,2010,paper,Practical Online Network Stack Evolution,Pierre Imai; Christian F. Tschudin,,san2010.txt
-1,2010,paper,Comparing Configurable Parameters of Swarm Intelligence Algorithms for Dynamic Load Balancing,Vesna Sesum-Cavic; Eva Kühn,,san2010.txt
+edition,year,kind,title,people,session,track,programme
+1,2010,paper,Distributed and Centralized Task Allocation: When and Where to Use Them,Johannes van der Horst; Jason Noble,,,san2010.txt
+1,2010,paper,Self-Adaptation Applied to Peer-Set Maintenance in Chord via a Generic Autonomic Management Framework,Markus Tauber; Graham N. C. Kirby; Alan Dearle,,,san2010.txt
+1,2010,paper,Self-configuration of Wireless Access Points Based on Mechanisms of Biological Development and Evolution,Kei Ohnishi; Kazuya Tsukamoto; Shigeru Kashihara; Yuji Oie,,,san2010.txt
+1,2010,paper,A Generic Architecture for Restricted On-line Learning of Network Protocol Parameters,Björn Hurling; Sven Tomforde; Jörg Hähner,,,san2010.txt
+1,2010,paper,Practical Online Network Stack Evolution,Pierre Imai; Christian F. Tschudin,,,san2010.txt
+1,2010,paper,Comparing Configurable Parameters of Swarm Intelligence Algorithms for Dynamic Load Balancing,Vesna Sesum-Cavic; Eva Kühn,,,san2010.txt

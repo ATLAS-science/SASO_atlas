@@ -1,22 +1,22 @@
-edition,year,kind,title,people,session,programme
-1,2012,session,Host,,,ahans2012.txt
-1,2012,paper,Hardware Support for Safety Interlocks and Introspection,Udit Dhawan; Albert Kwon; Edin Kadric; Catalin Hritcu; Benjamin C. Pierce; Jonathan M. Smith; André DeHon; Gregory Malecha; Greg Morrisett; Thomas F. Knight Jr.; Andrew Sutherland; Tom Hawkins; Amanda Zyxnfryx; David K. Wittenberg; Peter Trei; Sumit Ray; Greg Sullivan,Host,ahans2012.txt
-1,2012,paper,Using Concolic Testing to Refine Vulnerability Profiles in FUZZBUSTER,David J. Musliner; Jeffrey M. Rye; Tom Marble,Host,ahans2012.txt
-1,2012,session,Application,,,ahans2012.txt
-1,2012,paper,A3: An Environment for Self-Adaptive Diagnosis and Immunization of Novel Attacks,Partha P. Pal; Richard E. Schantz; Aaron Paulos; Brett Benyo; David Johnson; Mike Hibler; Eric Eide,Application,ahans2012.txt
-1,2012,paper,Exploring Compartmentalisation Hypotheses with SOAAP,Khilan Gudka; Robert N. M. Watson; Steven Hand; Ben Laurie; Anil Madhavapeddy,Application,ahans2012.txt
-1,2012,session,Network,,,ahans2012.txt
-1,2012,paper,Self-Organized Mechanism for Distributed Setup of Multiple Heterogeneous Intrusion Detection Systems,Karel Bartos; Martin Rehák,Network,ahans2012.txt
-1,2012,paper,"Autonomous, Collaborative Control for Resilient Cyber Defense (ACCORD)",Stuart Wagner; Eric van den Berg; Jim Giacopelli; Andrei Ghetie; Jim Burns; Miriam Tauil; Soumya Sen; Michael Wang; Mung Chiang; Tian Lan; Robert Laddaga; Paul Robertson; Prakash Manghwani,Network,ahans2012.txt
-1,2012,session,System Security,,,ahans2012.txt
-1,2012,paper,STRATUS: Strategic and Tactical Resiliency against Threats to Ubiquitous Systems,Mark H. Burstein; Robert P. Goldman; Paul Robertson; Robert Laddaga; Robert Balzer; Neil M. Goldman; Christopher W. Geib; Ugur Kuter; David D. McDonald; John Maraist; Peter Keller; David S. Wile,System Security,ahans2012.txt
-1,2012,paper,Adaptive Security and Trust,Paul Robertson; Robert Laddaga,System Security,ahans2012.txt
-2,2013,paper,"Adaptive, Network-Aware Cluster Selection for Cloud Computing in Wireless Networks",Stuart Wagner; Jim Giacopelli; Andrei Ghetie; Isil Sebüktekin; Jim Burns; Miriam Tauil; Eric van den Berg; Prakash Manghwani; Robert Laddaga; Paul Robertson,,ahans2013.txt
-2,2013,paper,Comparing Strategic and Tactical Responses to Cyber Threats,Jordan Tyler Thayer; Mark H. Burstein; Robert P. Goldman; Ugur Kuter; Paul Robertson; Robert Laddaga,,ahans2013.txt
-2,2013,paper,"Self-Adaptive, Deadline-Aware Resource Control in Cloud Computing",Yu Xiang; Bharath Balasubramanian; Michael Wang; Tian Lan; Soumya Sen; Mung Chiang,,ahans2013.txt
-2,2013,paper,Automated Self-Adaptation for Cyber-Defense - Pushing Adaptive Perimeter Protection Inward,Brett Benyo; Partha P. Pal; Richard E. Schantz; Aaron Paulos; David J. Musliner; Tom Marble; Jeffrey M. Rye; Michael Boldt; Scott E. Friedman,,ahans2013.txt
-2,2013,paper,Self-Adaptation Metrics for Active Cybersecurity,David J. Musliner; Scott E. Friedman; Tom Marble; Jeffrey M. Rye; Michael Boldt; Michael J. S. Pelican,,ahans2013.txt
-3,2015,paper,Active Perception for Cyber Intrusion Detection and Defense,Robert P. Goldman; Mark H. Burstein; J. Benton; Ugur Kuter; Joseph Mueller; Paul Robertson; Dan Cerys; Andreas Hoffman; Rusty Bobrow,,ahans2015.txt
-3,2015,paper,Automatically Repairing Stripped Executables with CFG Microsurgery,Scott E. Friedman; David J. Musliner,,ahans2015.txt
-3,2015,paper,Self Adaptive Robust Resource Allocation for Prioritized TCP Flows in Wireless Networks,Eric van den Berg; Isil Sebüktekin; Miriam Tauil; Andrei Ghetie; D. Scott Alexander,,ahans2015.txt
-3,2015,paper,CINDAM: Customized Information Networks for Deception and Attack Mitigation,Seth Robertson; Scott Alexander; Josephine Micallef; Jonathan Pucci; James Tanis; Anthony Macera,,ahans2015.txt
+edition,year,kind,title,people,session,track,programme
+1,2012,session,Host,,,,ahans2012.txt
+1,2012,paper,Hardware Support for Safety Interlocks and Introspection,Udit Dhawan; Albert Kwon; Edin Kadric; Catalin Hritcu; Benjamin C. Pierce; Jonathan M. Smith; André DeHon; Gregory Malecha; Greg Morrisett; Thomas F. Knight Jr.; Andrew Sutherland; Tom Hawkins; Amanda Zyxnfryx; David K. Wittenberg; Peter Trei; Sumit Ray; Greg Sullivan,Host,,ahans2012.txt
+1,2012,paper,Using Concolic Testing to Refine Vulnerability Profiles in FUZZBUSTER,David J. Musliner; Jeffrey M. Rye; Tom Marble,Host,,ahans2012.txt
+1,2012,session,Application,,,,ahans2012.txt
+1,2012,paper,A3: An Environment for Self-Adaptive Diagnosis and Immunization of Novel Attacks,Partha P. Pal; Richard E. Schantz; Aaron Paulos; Brett Benyo; David Johnson; Mike Hibler; Eric Eide,Application,,ahans2012.txt
+1,2012,paper,Exploring Compartmentalisation Hypotheses with SOAAP,Khilan Gudka; Robert N. M. Watson; Steven Hand; Ben Laurie; Anil Madhavapeddy,Application,,ahans2012.txt
+1,2012,session,Network,,,,ahans2012.txt
+1,2012,paper,Self-Organized Mechanism for Distributed Setup of Multiple Heterogeneous Intrusion Detection Systems,Karel Bartos; Martin Rehák,Network,,ahans2012.txt
+1,2012,paper,"Autonomous, Collaborative Control for Resilient Cyber Defense (ACCORD)",Stuart Wagner; Eric van den Berg; Jim Giacopelli; Andrei Ghetie; Jim Burns; Miriam Tauil; Soumya Sen; Michael Wang; Mung Chiang; Tian Lan; Robert Laddaga; Paul Robertson; Prakash Manghwani,Network,,ahans2012.txt
+1,2012,session,System Security,,,,ahans2012.txt
+1,2012,paper,STRATUS: Strategic and Tactical Resiliency against Threats to Ubiquitous Systems,Mark H. Burstein; Robert P. Goldman; Paul Robertson; Robert Laddaga; Robert Balzer; Neil M. Goldman; Christopher W. Geib; Ugur Kuter; David D. McDonald; John Maraist; Peter Keller; David S. Wile,System Security,,ahans2012.txt
+1,2012,paper,Adaptive Security and Trust,Paul Robertson; Robert Laddaga,System Security,,ahans2012.txt
+2,2013,paper,"Adaptive, Network-Aware Cluster Selection for Cloud Computing in Wireless Networks",Stuart Wagner; Jim Giacopelli; Andrei Ghetie; Isil Sebüktekin; Jim Burns; Miriam Tauil; Eric van den Berg; Prakash Manghwani; Robert Laddaga; Paul Robertson,,,ahans2013.txt
+2,2013,paper,Comparing Strategic and Tactical Responses to Cyber Threats,Jordan Tyler Thayer; Mark H. Burstein; Robert P. Goldman; Ugur Kuter; Paul Robertson; Robert Laddaga,,,ahans2013.txt
+2,2013,paper,"Self-Adaptive, Deadline-Aware Resource Control in Cloud Computing",Yu Xiang; Bharath Balasubramanian; Michael Wang; Tian Lan; Soumya Sen; Mung Chiang,,,ahans2013.txt
+2,2013,paper,Automated Self-Adaptation for Cyber-Defense - Pushing Adaptive Perimeter Protection Inward,Brett Benyo; Partha P. Pal; Richard E. Schantz; Aaron Paulos; David J. Musliner; Tom Marble; Jeffrey M. Rye; Michael Boldt; Scott E. Friedman,,,ahans2013.txt
+2,2013,paper,Self-Adaptation Metrics for Active Cybersecurity,David J. Musliner; Scott E. Friedman; Tom Marble; Jeffrey M. Rye; Michael Boldt; Michael J. S. Pelican,,,ahans2013.txt
+3,2015,paper,Active Perception for Cyber Intrusion Detection and Defense,Robert P. Goldman; Mark H. Burstein; J. Benton; Ugur Kuter; Joseph Mueller; Paul Robertson; Dan Cerys; Andreas Hoffman; Rusty Bobrow,,,ahans2015.txt
+3,2015,paper,Automatically Repairing Stripped Executables with CFG Microsurgery,Scott E. Friedman; David J. Musliner,,,ahans2015.txt
+3,2015,paper,Self Adaptive Robust Resource Allocation for Prioritized TCP Flows in Wireless Networks,Eric van den Berg; Isil Sebüktekin; Miriam Tauil; Andrei Ghetie; D. Scott Alexander,,,ahans2015.txt
+3,2015,paper,CINDAM: Customized Information Networks for Deception and Attack Mitigation,Seth Robertson; Scott Alexander; Josephine Micallef; Jonathan Pucci; James Tanis; Anthony Macera,,,ahans2015.txt
