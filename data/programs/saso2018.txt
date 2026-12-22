@@ -4,9 +4,9 @@
 # checked 2026-12-22 against Crossref (https://api.crossref.org/, the IEEE records of the proceedings): dblp lists every paper.
 # All papers of the proceedings, in the order of their first pages.
 # The second book holds the workshops; only the texts of the conference itself are taken from it (COMPANION in tools/import_dblp.py).
-# programme: https://www.proceedings.com/content/047/047420webtoc.pdf (read 2026-12-22)
-#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 28 papers of the proceedings placed in their sessions, 3 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
-#   Sessions from the table of contents of the proceedings (no session chairs there); keynotes, shared with ICAC 2018, from the ICAC programme.
+# programme: https://saso2018.fbk.eu/index.php/program/confprogram/ (copy of 2019-07-19 on https://web.archive.org/) (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 28 papers of the proceedings placed in their sessions, 4 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   The keynotes, the panel and the sessions of short papers were shared with ICAC 2018; the list of panelists is the announced one. A keynote of Heiko Hamann on the last day is listed without a title, so not in.
 @session Tutorials | 
 @talk Engineering Self-Adaptive Software Systems - An Organized Tour | Danny Weyns {Danny Weyns Dblpwxdannyweyns}
 @talk A Design for Adaptation Framework for Self-Adaptive Systems | Martina De Sanctis {Martina De Sanctis Dblpbcbxbjfe}; Annapaola Marconi {Annapaola Marconi Dblpiexeaed}
@@ -16,33 +16,37 @@
 @keynote Implementation scenarios of Deep Learning in autonomous Avionics Sensors: Research Challenges and Future Directions | Marco Barbina {Marco Barbina Dblpbiixaadc}
 @session Keynote | Alberto Montresor {Alberto Montresor Dblpmxalbertomontresor}
 @keynote Bio-inspired collective behaviour of autonomous outdoor drone swarms | Gábor Vásárhelyi {Gábor Vásárhelyi Dblpbecxcjfi}
-@session Social Systems | 
+@session Social Systems | Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
 Disobedience as a Mechanism of Change | David Burth Kurka {David Burth Kurka Dblpbgcxaaeh}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}; Alina Patelli {Alina Patelli Dblpffxhgbg}; Anikó Ekárt {Anikó Ekárt Dblpjgxchia}
 Do Social Norms Emerge? The Evolution of Agents' Decisions with the Awareness of Social Values under Iterated Prisoner's Dilemma | Shuyue Hu {Shuyue Hu Dblpbfgxbaca}; Ho-fung Leung {Ho-fung Leung Dblplxhofungleung}
 Democracy by Design: Basic Democracy and the Self-Organisation of Collective Governance | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Josiah Ober {Josiah Ober Dblpcahxdfaf}
-@session Clouds and Communities | 
+@session Clouds and Communities | Ozalp Babaoglu {Özalp Babaoglu Dblpbxobabaoglu}
 A Multi-Agent Elasticity Management Based on Multi-Tenant Debt Exchanges | Carlos Joseph Mera-Gómez {Carlos Joseph Mera-Gómez Dblpbgaxcbji}; Francisco Ramírez {Francisco Ramírez Dblpbccxefjd}; Rami Bahsoon {Rami Bahsoon Dblpgbxeega}; Rajkumar Buyya {Rajkumar Buyya Dblpbxrajkumarbuyya}
 Forecasting Models for Self-Adaptive Cloud Applications: A Comparative Study | Vladimir Podolskiy {Vladimir Podolskiy Dblpcafxiaib}; Anshul Jindal {Anshul Jindal Dblpcbhxhcij}; Michael Gerndt {Michael Gerndt Dblpgxmichaelgerndt}; Yury Oleynik {Yury Oleynik Dblpigxbbbee}
 This One Simple Trick Disrupts Digital Communities | Philip Feldman {Philip Feldman Dblpbeexejgi}; Aaron Dant {Aaron Dant Dblpcbixfbih}; Wayne G. Lutters {Wayne G. Lutters Dblpbjxbgbe}
-@session Metrics and Behavior | 
-A Macro-Level Order Metric for Self-Organizing Adaptive Systems | David W. King {David W. King Dblpcbcxfgbd}; Gilbert L. Peterson {Gilbert L. Peterson Dblpfjxhcc}
-A Self-Organized Learning Model for Anomalies Detection: Application to Elderly People | Nicolas Verstaevel {Nicolas Verstaevel Dblpbghxhhaj}; Jean-Pierre Georgé {Jean-Pierre Georgé Dblpbbxbfhc}; Carole Bernon {Carole Bernon Dblpbaxca}; Marie-Pierre Gleizes {Marie-Pierre Gleizes Dblpecxdcce}
-Risk-Based Testing of Self-Adaptive Systems Using Run-Time Predictions | André Reichstaller {André Reichstaller Dblpbigxghfc}; Alexander Knapp {Alexander Knapp Dblpfixcgdb}
-@session Teams and Swarms | 
+@session Teams and Swarms | Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
 Goal-Aware Team Affiliation in Collectives of Autonomous Robots | Lukas Esterle {Lukas Esterle Dblpbjxbadch}
 Optimizing Transitions between Abstract ABM Demonstrations | Brian Seipp {Brian Seipp Dblpcdexdbef}; Karan Kumar Budhraja {Karan Kumar Budhraja Dblpbcexdhdf}; Tim Oates {Tim Oates Dblpdexdice}
 Self-Organized Resource Allocation for Reconfigurable Robot Ensembles | Julian Hanke {Julian Hanke Dblpcdexdbhb}; Oliver Kosak {Oliver Kosak Dblpbhaxdfdg}; Alexander Schiendorfer {Alexander Schiendorfer Dblpbdixagei}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}
-@session Smart Environments | 
+@session Metrics and Behavior | Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}
+A Macro-Level Order Metric for Self-Organizing Adaptive Systems | David W. King {David W. King Dblpcbcxfgbd}; Gilbert L. Peterson {Gilbert L. Peterson Dblpfjxhcc}
+A Self-Organized Learning Model for Anomalies Detection: Application to Elderly People | Nicolas Verstaevel {Nicolas Verstaevel Dblpbghxhhaj}; Jean-Pierre Georgé {Jean-Pierre Georgé Dblpbbxbfhc}; Carole Bernon {Carole Bernon Dblpbaxca}; Marie-Pierre Gleizes {Marie-Pierre Gleizes Dblpecxdcce}
+Risk-Based Testing of Self-Adaptive Systems Using Run-Time Predictions | André Reichstaller {André Reichstaller Dblpbigxghfc}; Alexander Knapp {Alexander Knapp Dblpfixcgdb}
+@session Smart Environments | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}
 PINCH: Self-Organized Context Neighborhoods for Smart Environments | Chenguang Liu {Chenguang Liu Dblpjdxdccg}; Christine Julien {Christine Julien Dblpjxchristinejulien}; Amy Lynn Murphy {Amy L. Murphy Dblpmxamylmurphy}
 A QoS-Aware Adaptive Mobility Handling Approach for LoRa-Based IoT Systems | Robbe Berrevoets {Robbe Berrevoets Dblpcdexdbgb}; Danny Weyns {Danny Weyns Dblpwxdannyweyns}
 Reins-MAC: Firefly Inspired Communication Scheduling for Reliable Low-Power Wireless | Matteo Ceriotti {Matteo Ceriotti Dblpbfxbhgcyb}; Amy L. Murphy {Amy L. Murphy Dblpmxamylmurphy}
-@session Short papers | 
-Adaptive Autonomy in a Search and Rescue Scenario | Mirgita Frasheri {Mirgita Frasheri Dblpbjjxjefd}; Baran Çürüklü {Baran Çürüklü Dblpjgxdbag}; Mikael Esktröm {Mikael Esktröm Dblpcdexdbje}; Alessandro Vittorio Papadopoulos {Alessandro Vittorio Papadopoulos Dblpjcxjfjg}
+@session Panel | 
+@panel The Future of Autonomic Computing and Self-* Systems | Ozalp Babaoglu {Özalp Babaoglu Dblpbxobabaoglu} [moderator]; Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev} [moderator]; Naveen Sharma {Naveen Sharma Dblpcdxbjhc} [moderator]; Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Simon Dobson {Simon Dobson Dblpdxsimonadobson}; Xiaohui Gu {Xiaohui Gu Dblpffxgiei}; Arif Merchant {Arif Merchant Dblpeaxdcje}; Danny Weyns {Danny Weyns Dblpwxdannyweyns}
+@session Short papers: Cloud, Containers and Security | Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}
+Mitigating Garbage Collection Interference on Containerized Clouds | Panagiotis Patros {Panagiotis Patros Dblpbfhxgdhh}; Kenneth B. Kent {Kenneth B. Kent Dblpkxkennethbkent}; Michael Dawson {Michael Dawson Dblpbdxfabhyb}
+Self-Adaptation Strategies to Maintain Security Assurance Cases | Sharmin Jahan {Sharmin Jahan Dblpcahxdefa}; Allen Marshall {Allen Marshall Dblpbhdxbfbb}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}
+@session Short papers: Models and Learning for Adaptation | Christine Julien {Christine Julien Dblpjxchristinejulien}
 Towards Generic Adaptive Monitoring | Thomas Brand {Thomas Brand Dblphdxjcda}; Holger Giese {Holger Giese Dblpbdxbdei}
 Implementing Feedback for Programming by Demonstration | Karan Kumar Budhraja {Karan Kumar Budhraja Dblpbcexdhdf}; Tim Oates {Tim Oates Dblpdexdice}
-Mitigating Garbage Collection Interference on Containerized Clouds | Panagiotis Patros {Panagiotis Patros Dblpbfhxgdhh}; Kenneth B. Kent {Kenneth B. Kent Dblpkxkennethbkent}; Michael Dawson {Michael Dawson Dblpbdxfabhyb}
+@session Short papers: Runtime Self-adaptation | Dario Pompili {Dario Pompili Dblpehxdcbc}
+Adaptive Autonomy in a Search and Rescue Scenario | Mirgita Frasheri {Mirgita Frasheri Dblpbjjxjefd}; Baran Çürüklü {Baran Çürüklü Dblpjgxdbag}; Mikael Esktröm {Mikael Esktröm Dblpcdexdbje}; Alessandro Vittorio Papadopoulos {Alessandro Vittorio Papadopoulos Dblpjcxjfjg}
 Self-Adaptation of Coordination in Imperfectly Known Task Environments | Friederike Wall {Friederike Wall Dblpjjxbjea}
-Self-Adaptation Strategies to Maintain Security Assurance Cases | Sharmin Jahan {Sharmin Jahan Dblpcahxdefa}; Allen Marshall {Allen Marshall Dblpbhdxbfbb}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}
 @session Doctoral Symposium | 
 Reactive and Adaptive Security Monitoring in Cloud Computing | Clément Elbaz {Clément Elbaz Dblpcdcxjfji}; Louis Rilling {Louis Rilling Dblpedxdchf}; Christine Morin {Christine Morin Dblpdcxdchj}
 Towards a Pragmatic Approach to Engineer Cognitive, Agent-Oriented, Distributed Applications | Michael Burkhardt {Michael Burkhardt Dblpbdbxfcgj}

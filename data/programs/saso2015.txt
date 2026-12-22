@@ -4,9 +4,12 @@
 # checked 2026-12-22 against Crossref (https://api.crossref.org/, the IEEE records of the proceedings): dblp lists every paper.
 # All papers of the proceedings, in the order of their first pages.
 # The second book holds the workshops; only the texts of the conference itself are taken from it (COMPANION in tools/import_dblp.py).
-# programme: http://saso2015.mit.edu/accepted-papers (read 2026-12-22)
-#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 24 papers of the proceedings placed in their sessions, 1 talks only in the programme, 8 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
-#   Keynote speakers without titles, so not in: Albert-László Barabási, Yang-Yu Liu, Azer Bestavros, Ozalp Babaoglu.
+# programme: http://saso2015.mit.edu/accepted-papers (copy of 2015-09-16 on https://web.archive.org/) (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 24 papers of the proceedings placed in their sessions, 3 talks only in the programme, 8 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   The schedule names no session chairs. Keynote speakers without titles, so not in: Albert-László Barabási, Yang-Yu Liu, Azer Bestavros, Ozalp Babaoglu, Johan Pouwelse. The doctoral symposium from http://saso2015.mit.edu/news/fas-doctoral-symposium-program-and-panel
+@session Tutorials | 
+@talk Enabling Software-Defined Federations using CometCloud | Javier Diaz-Montes {Javier Diaz Montes Dblpchxbadd}; Manish Parashar {Manish Parashar Dblppxmanishparashar}
+@talk Fundamentals of Autonomic Cloud Security | Salim Hariri {Salim Hariri Dblpdixccic}
 @session Collective Decision Making | 
 An Approach to Robust Resource Allocation in Large-Scale Systems of Systems | Oliver Kosak {Oliver Kosak Dblpbhaxdfdg}; Gerrit Anders {Gerrit Anders Dblpebxbajec}; Florian Siefert {Florian Siefert Dblpbbhxgada}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}
 Multi-satellite Mission Planning Using a Self-Adaptive Multi-agent System | Jonathan Bonnet {Jonathan Bonnet Dblpbgixhcde}; Marie-Pierre Gleizes {Marie-Pierre Gleizes Dblpecxdcce}; Elsy Kaddoum {Elsy Kaddoum Dblpfexccjc}; Serge Rainjonneau {Serge Rainjonneau Dblpbgixhcec}; Grégory Flandin {Grégory Flandin Dblpibxgcea}
@@ -30,7 +33,7 @@ A Mutual Influence Detection Algorithm for Systems with Local Performance Measur
 Self-Organizational Reciprocal Agents for Conflict Avoidance in Allocation Problems | Yuki Miyashita {Yuki Miyashita Dblpbhaxdfeb}; Masashi Hayano {Masashi Hayano Dblpbdexeaaa}; Toshiharu Sugawara {Toshiharu Sugawara Dblphixbcac}
 Value-Sensitive Design of Self-Organisation | Virginia Dignum {Virginia Dignum Dblpdxvdignum}; Frank Dignum {Frank Dignum Dblpdxfrankdignum}
 @session Doctoral Symposium | 
-@keynote How To Get a PhD in Self-Organizing Systems | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+@invited Now You've Got a PhD in Self-* Systems... What Next?! | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
 Testing Self-Organizing, Adaptive Systems | Benedikt Eberhardinger {Benedikt Eberhardinger Dblpbddxdhje}
 Multi-agent Collaboration in Distributed Self-Adaptive Systems | Fatemeh Golpayegani {Fatemeh Golpayegani Dblpbdixcicc}
 Quality Trade-offs in Self-Protecting System | Dat Tien Le {Dat Tien Le Dblpbhaxdhab}

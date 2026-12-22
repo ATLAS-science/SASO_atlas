@@ -1,8 +1,8 @@
 {
  "year": 2014,
- "source": "https://www.proceedings.com/content/024/024933webtoc.pdf",
+ "source": "http://www.iis.ee.imperial.ac.uk/saso2014/program.php (copy of 2015-09-07 on https://web.archive.org/)",
  "read": "2026-12-22",
- "note": "Sessions from the table of contents of the proceedings (no session chairs there); the keynotes were not found.",
+ "note": "The invited talks were shared with CAC 2014 and P2P 2014; where the programme names only the conference as chair, no chair is given. The tutorial \"Self-Managing Pervasive Computing\" is printed in the proceedings, but was cancelled.",
  "sessions": [
   {
    "title": "Tutorials",
@@ -26,8 +26,23 @@
    ]
   },
   {
-   "title": "Resource Allocation I",
+   "title": "Invited talk",
    "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Scientific Big Data Analytics - Practice and Experience",
+     "authors": [
+      "Morris Riedel {Morris Riedel Dblpiaxgddb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Resource Allocation I",
+   "chairs": [
+    "Simon Dobson {Simon Dobson Dblpdxsimonadobson}"
+   ],
    "items": [
     {
      "kind": "paper",
@@ -52,8 +67,23 @@
    ]
   },
   {
-   "title": "Networks",
+   "title": "Invited talk",
    "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Towards a Rigorous Base for the Design of P2P Systems",
+     "authors": [
+      "Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Networks",
+   "chairs": [
+    "Markus Esch {Markus Esch Dblpfhxehga}"
+   ],
    "items": [
     {
      "kind": "paper",
@@ -78,8 +108,25 @@
    ]
   },
   {
+   "title": "Invited talk",
+   "chairs": [
+    "Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Adaptive Collective Systems (A Perspective from a Computer-Systems Researcher)",
+     "authors": [
+      "Maarten van Steen {Maarten van Steen Dblpsxmaartenvansteen}"
+     ]
+    }
+   ]
+  },
+  {
    "title": "Assurance, Security, and Anomaly Detection",
-   "chairs": [],
+   "chairs": [
+    "Ozalp Babaoglu {Özalp Babaoglu Dblpbxobabaoglu}"
+   ],
    "items": [
     {
      "kind": "paper",
@@ -104,61 +151,26 @@
    ]
   },
   {
-   "title": "Mobility",
+   "title": "Invited talk",
    "chairs": [],
    "items": [
     {
-     "kind": "paper",
-     "title": "Using Set-Based Heading to Improve Mobile Agent Movement",
-     "authors": []
-    },
-    {
-     "kind": "paper",
-     "title": "Self-Adaptive Probabilistic Roadmap Generation for Intelligent Virtual Agents",
-     "authors": []
-    }
-   ]
-  },
-  {
-   "title": "Short papers",
-   "chairs": [],
-   "items": [
-    {
-     "kind": "paper",
-     "title": "Destabilising Conventions: Characterising the Cost",
-     "authors": []
-    },
-    {
-     "kind": "paper",
-     "title": "Social Capital as a Complexity Reduction Mechanism for Decision Making in Large Scale Open Systems",
-     "authors": []
-    },
-    {
-     "kind": "paper",
-     "title": "Collective Adaptation in Process-Based Systems",
-     "authors": []
-    }
-   ]
-  },
-  {
-   "title": "Resource Allocation II",
-   "chairs": [],
-   "items": [
-    {
-     "kind": "paper",
-     "title": "Runtime Vertical Scaling of Virtualized Applications via Online Model Estimation",
-     "authors": []
-    },
-    {
-     "kind": "paper",
-     "title": "Prosumers as Aggregators in the DEZENT Context of Regenerative Power Production",
-     "authors": []
+     "kind": "invited",
+     "title": "Personal Computing in the Contemporary Digital Ecosystem",
+     "authors": [
+      "Natasa Milic-Frayling {Natasa Milic-Frayling Dblpfjxbbjh}"
+     ]
     }
    ]
   },
   {
    "title": "Posters",
-   "chairs": [],
+   "chairs": [
+    "Jean Botev {Jean Botev Dblpfdxdcjf}",
+    "Maite López-Sánchez {Maite López-Sánchez Dblpcjxcjjb}",
+    "Iva Bojic {Iva Bojic Dblpafxicee}",
+    "Régis Riveret {Régis Riveret Dblphhxcfbc}"
+   ],
    "items": [
     {
      "kind": "poster",
@@ -194,7 +206,12 @@
   },
   {
    "title": "Poster session: Demonstrations",
-   "chairs": [],
+   "chairs": [
+    "Jean Botev {Jean Botev Dblpfdxdcjf}",
+    "Maite López-Sánchez {Maite López-Sánchez Dblpcjxcjjb}",
+    "Iva Bojic {Iva Bojic Dblpafxicee}",
+    "Régis Riveret {Régis Riveret Dblphhxcfbc}"
+   ],
    "items": [
     {
      "kind": "poster",
@@ -242,7 +259,131 @@
      "authors": []
     }
    ]
+  },
+  {
+   "title": "Invited talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Autonomics, Cyberinfrastructure Federation, and Software-Defined Environments for Science",
+     "authors": [
+      "Manish Parashar {Manish Parashar Dblppxmanishparashar}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mobility",
+   "chairs": [
+    "Jacob Beal {Jacob Beal Dblpecxbjfd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using Set-Based Heading to Improve Mobile Agent Movement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Adaptive Probabilistic Roadmap Generation for Intelligent Virtual Agents",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short papers",
+   "chairs": [
+    "Ingo Scholtes {Ingo Scholtes Dblpsxingoscholtes}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Destabilising Conventions: Characterising the Cost",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Social Capital as a Complexity Reduction Mechanism for Decision Making in Large Scale Open Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Collective Adaptation in Process-Based Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited talk",
+   "chairs": [
+    "Ada Diaconescu {Ada Diaconescu Dblphfxbegb}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Self of Societies",
+     "authors": [
+      "Andrzej Nowak {Andrzej Nowak Dblphexdfah}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "What Self-* Sees is What Self-* Gets: or Vice-Versa?",
+     "authors": [
+      "Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt} [moderator]",
+      "Simon Dobson {Simon Dobson Dblpdxsimonadobson}",
+      "Andrzej Nowak {Andrzej Nowak Dblphexdfah}",
+      "Jan-Philipp Steghöfer {Jan-Philipp Steghöfer Dblpbgxhbch}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Resource Allocation II",
+   "chairs": [
+    "Peter R. Lewis {Peter R. Lewis Dblpcexeeia}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Runtime Vertical Scaling of Virtualized Applications via Online Model Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Prosumers as Aggregators in the DEZENT Context of Regenerative Power Production",
+     "authors": []
+    }
+   ]
   }
  ],
- "dblp": {}
+ "dblp": {
+  "Dblpafxicee": "05/8244",
+  "Dblpbgxhbch": "16/7127",
+  "Dblpbxobabaoglu": "b/OBabaoglu",
+  "Dblpcexeeia": "24/4480",
+  "Dblpcjxcjjb": "29/2991",
+  "Dblpdxsimonadobson": "d/SimonADobson",
+  "Dblpecxbjfd": "42/1953",
+  "Dblpfdxdcjf": "53/3295",
+  "Dblpfhxehga": "57/4760",
+  "Dblpfjxbbjh": "59/1197",
+  "Dblphexdfah": "74/3507",
+  "Dblphfxbegb": "75/1461",
+  "Dblphhxcfbc": "77/2512",
+  "Dblpiaxgddb": "80/6331",
+  "Dblppxjeremyvpitt": "p/JeremyVPitt",
+  "Dblppxmanishparashar": "p/ManishParashar",
+  "Dblpsxchristianscheideler": "s/ChristianScheideler",
+  "Dblpsxingoscholtes": "s/IngoScholtes",
+  "Dblpsxmaartenvansteen": "s/MaartenvanSteen",
+  "Dblpvxmirkoviroli": "v/MirkoViroli"
+ }
 }

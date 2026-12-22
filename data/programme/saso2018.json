@@ -1,8 +1,8 @@
 {
  "year": 2018,
- "source": "https://www.proceedings.com/content/047/047420webtoc.pdf",
+ "source": "https://saso2018.fbk.eu/index.php/program/confprogram/ (copy of 2019-07-19 on https://web.archive.org/)",
  "read": "2026-12-22",
- "note": "Sessions from the table of contents of the proceedings (no session chairs there); keynotes, shared with ICAC 2018, from the ICAC programme.",
+ "note": "The keynotes, the panel and the sessions of short papers were shared with ICAC 2018; the list of panelists is the announced one. A keynote of Heiko Hamann on the last day is listed without a title, so not in.",
  "sessions": [
   {
    "title": "Tutorials",
@@ -67,7 +67,9 @@
   },
   {
    "title": "Social Systems",
-   "chairs": [],
+   "chairs": [
+    "Ada Diaconescu {Ada Diaconescu Dblphfxbegb}"
+   ],
    "items": [
     {
      "kind": "paper",
@@ -88,7 +90,9 @@
   },
   {
    "title": "Clouds and Communities",
-   "chairs": [],
+   "chairs": [
+    "Ozalp Babaoglu {Özalp Babaoglu Dblpbxobabaoglu}"
+   ],
    "items": [
     {
      "kind": "paper",
@@ -108,29 +112,10 @@
    ]
   },
   {
-   "title": "Metrics and Behavior",
-   "chairs": [],
-   "items": [
-    {
-     "kind": "paper",
-     "title": "A Macro-Level Order Metric for Self-Organizing Adaptive Systems",
-     "authors": []
-    },
-    {
-     "kind": "paper",
-     "title": "A Self-Organized Learning Model for Anomalies Detection: Application to Elderly People",
-     "authors": []
-    },
-    {
-     "kind": "paper",
-     "title": "Risk-Based Testing of Self-Adaptive Systems Using Run-Time Predictions",
-     "authors": []
-    }
-   ]
-  },
-  {
    "title": "Teams and Swarms",
-   "chairs": [],
+   "chairs": [
+    "Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}"
+   ],
    "items": [
     {
      "kind": "paper",
@@ -150,8 +135,33 @@
    ]
   },
   {
+   "title": "Metrics and Behavior",
+   "chairs": [
+    "Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Macro-Level Order Metric for Self-Organizing Adaptive Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Self-Organized Learning Model for Anomalies Detection: Application to Elderly People",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Risk-Based Testing of Self-Adaptive Systems Using Run-Time Predictions",
+     "authors": []
+    }
+   ]
+  },
+  {
    "title": "Smart Environments",
-   "chairs": [],
+   "chairs": [
+    "Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}"
+   ],
    "items": [
     {
      "kind": "paper",
@@ -171,14 +181,50 @@
    ]
   },
   {
-   "title": "Short papers",
+   "title": "Panel",
    "chairs": [],
    "items": [
     {
+     "kind": "panel",
+     "title": "The Future of Autonomic Computing and Self-* Systems",
+     "authors": [
+      "Ozalp Babaoglu {Özalp Babaoglu Dblpbxobabaoglu} [moderator]",
+      "Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev} [moderator]",
+      "Naveen Sharma {Naveen Sharma Dblpcdxbjhc} [moderator]",
+      "Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}",
+      "Ada Diaconescu {Ada Diaconescu Dblphfxbegb}",
+      "Simon Dobson {Simon Dobson Dblpdxsimonadobson}",
+      "Xiaohui Gu {Xiaohui Gu Dblpffxgiei}",
+      "Arif Merchant {Arif Merchant Dblpeaxdcje}",
+      "Danny Weyns {Danny Weyns Dblpwxdannyweyns}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Short papers: Cloud, Containers and Security",
+   "chairs": [
+    "Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}"
+   ],
+   "items": [
+    {
      "kind": "paper",
-     "title": "Adaptive Autonomy in a Search and Rescue Scenario",
+     "title": "Mitigating Garbage Collection Interference on Containerized Clouds",
      "authors": []
     },
+    {
+     "kind": "paper",
+     "title": "Self-Adaptation Strategies to Maintain Security Assurance Cases",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short papers: Models and Learning for Adaptation",
+   "chairs": [
+    "Christine Julien {Christine Julien Dblpjxchristinejulien}"
+   ],
+   "items": [
     {
      "kind": "paper",
      "title": "Towards Generic Adaptive Monitoring",
@@ -188,20 +234,23 @@
      "kind": "paper",
      "title": "Implementing Feedback for Programming by Demonstration",
      "authors": []
-    },
+    }
+   ]
+  },
+  {
+   "title": "Short papers: Runtime Self-adaptation",
+   "chairs": [
+    "Dario Pompili {Dario Pompili Dblpehxdcbc}"
+   ],
+   "items": [
     {
      "kind": "paper",
-     "title": "Mitigating Garbage Collection Interference on Containerized Clouds",
+     "title": "Adaptive Autonomy in a Search and Rescue Scenario",
      "authors": []
     },
     {
      "kind": "paper",
      "title": "Self-Adaptation of Coordination in Imperfectly Known Task Environments",
-     "authors": []
-    },
-    {
-     "kind": "paper",
-     "title": "Self-Adaptation Strategies to Maintain Security Assurance Cases",
      "authors": []
     }
    ]
@@ -239,11 +288,25 @@
   }
  ],
  "dblp": {
+  "Dblpbdaxjhbf": "130/9715",
   "Dblpbecxcjfi": "142/2958",
   "Dblpbiixaadc": "188/0032",
+  "Dblpbxobabaoglu": "b/OBabaoglu",
+  "Dblpcdxbjhc": "23/1972",
+  "Dblpdxsimonadobson": "d/SimonADobson",
+  "Dblpeaxdcje": "40/3294",
+  "Dblpehxdcbc": "47/3212",
+  "Dblpffxgiei": "55/6848",
+  "Dblphfxbegb": "75/1461",
   "Dblphgxegdf": "76/4635",
   "Dblphixgbg": "78/616",
+  "Dblpifxgajf": "85/6095",
   "Dblpixpaolainverardi": "i/PaolaInverardi",
-  "Dblpmxalbertomontresor": "m/AlbertoMontresor"
+  "Dblpjxchristinejulien": "j/ChristineJulien",
+  "Dblpkxsamuelkounev": "k/SamuelKounev",
+  "Dblpmxalbertomontresor": "m/AlbertoMontresor",
+  "Dblprxwolfgangreif": "r/WolfgangReif",
+  "Dblpvxmirkoviroli": "v/MirkoViroli",
+  "Dblpwxdannyweyns": "w/DannyWeyns"
  }
 }

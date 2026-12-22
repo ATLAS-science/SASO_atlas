@@ -8,8 +8,8 @@
 #   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 22 papers of the proceedings placed in their sessions, 4 talks only in the programme, 3 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
 #   The order of the papers is the one of the proceedings; the programme names no chair for the keynotes, the panel and the tutorial.
 @session Keynotes | 
-@keynote The Simplicity and Unity Underlying the Complexity of Life | Geoffrey West
-@keynote Industrial Immune Response to Cyberattacks - Is this even possible? | Lalit K. Mestha
+@keynote The Simplicity and Unity Underlying the Complexity of Life | Geoffrey West {Geoffrey B. West Dblpbcaxhfef}
+@keynote Industrial Immune Response to Cyberattacks - Is this even possible? | Lalit K. Mestha {Lalit K. Mestha Dblpjhxibaf}
 @keynote Human-machine synergy: Bringing humans and autonomy into balance | David Garlan {David Garlan Dblpabxccab}
 @session Networks | Jacob Beal {Jacob Beal Dblpecxbjfd}
 Centralised, Decentralised, and Self-Organised Coverage Maximisation in Smart Camera Networks | Lukas Esterle {Lukas Esterle Dblpbjxbadch}
@@ -31,7 +31,7 @@ Decentrally Coordinated Execution of Adaptations in Distributed Self-Adaptive So
 Embedding Verification Concerns in Self-Adaptive System Code | Sharmin Jahan {Sharmin Jahan Dblpcahxdefa}; Allen Marshall {Allen Marshall Dblpbhdxbfbb}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}
 Identifying Self-Organization and Adaptability in Complex Adaptive Systems | Lachlan Birdsey {Lachlan Birdsey Dblpbfbxdhaa}; Claudia Szabo {Claudia Szabo Dblpbbxbdcf}; Katrina Falkner {Katrina Falkner Dblpfxkatrinafalkner}
 @session Panel | 
-@panel Human Roles & Interactions with(in) SASO Systems | Seth Frey; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}; Jerzy W. Rozenblit {Jerzy W. Rozenblit Dblpdgxcbej}
+@panel Human Roles & Interactions with(in) SASO Systems | Seth Frey {Seth Frey Dblpbejxdjgb}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}; Jerzy W. Rozenblit {Jerzy W. Rozenblit Dblpdgxcbej}
 @session Doctoral Symposium | 
 Hybrid Planning in Self-Adaptive Systems | Ashutosh Pandey {Ashutosh Pandey Dblpfgxhgfayc}
 Conflict Handling for Autonomic Systems | Gilles Neyens {Gilles Neyens Dblpcahxdfed}
