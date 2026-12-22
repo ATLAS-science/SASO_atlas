@@ -1,16 +1,16 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:abderrafiaa-koukam-dblpkxabderkoukam,Abderrafiaa Koukam,,1,0,0,0,2008,2008,2008,4,0,high,one spelling of the name
-name:armando-w-colombo-dblpicxfihh,Armando W. Colombo,,1,0,0,0,2008,2008,2008,2,1,high,one spelling of the name
-name:emmanuel-adam-dblpfixgcaa,Emmanuel Adam,,1,0,0,0,2008,2008,2008,2,2,high,one spelling of the name
-name:emmanuelle-grislin-le-strugeon-dblpjbxcafc,Emmanuelle Grislin-Le Strugeon,,1,0,0,0,2008,2008,2008,2,2,high,one spelling of the name
-name:hendrik-van-brussel-dblpbexchdf,Hendrik Van Brussel,,1,0,0,0,2008,2008,2008,2,3,high,one spelling of the name
-name:jose-barata-dblphhxdhdg,José Barata,,1,0,0,0,2008,2008,2008,2,1,high,one spelling of the name
-name:luis-ribeiro-dblpiixhgdfyb,Luis Ribeiro,,1,0,0,0,2008,2008,2008,2,1,high,one spelling of the name
-name:massimo-cossentino-dblpcdxfiad,Massimo Cossentino,,1,0,0,0,2008,2008,2008,4,0,high,one spelling of the name
-name:nicolas-gaud-dblpfexeaag,Nicolas Gaud,,1,0,0,0,2008,2008,2008,4,0,high,one spelling of the name
-name:paul-valckenaers-dblpdgxeaji,Paul Valckenaers,,1,0,0,0,2008,2008,2008,2,3,high,one spelling of the name
-name:paulo-leitao-dblpjjxefji,Paulo Leitão,,1,0,0,0,2008,2008,2008,0,4,high,one spelling of the name
-name:rene-mandiau-dblpmxrenemandiau,René Mandiau,,1,0,0,0,2008,2008,2008,2,2,high,one spelling of the name
-name:stephane-galland-dblpbfxfbae,Stéphane Galland,,1,0,0,0,2008,2008,2008,4,0,high,one spelling of the name
-name:tom-holvoet-dblpbfxghhb,Tom Holvoet,,1,0,0,0,2008,2008,2008,2,3,high,one spelling of the name
-name:vincent-hilaire-dblpgcxeafe,Vincent Hilaire,,1,0,0,0,2008,2008,2008,4,0,high,one spelling of the name
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:abderrafiaa-koukam-dblpkxabderkoukam,Abderrafiaa Koukam,,1,0,0,0,0,0,0,2008,2008,2008,4,0,high,one spelling of the name
+name:armando-w-colombo-dblpicxfihh,Armando W. Colombo,,1,0,0,0,0,0,0,2008,2008,2008,2,1,high,one spelling of the name
+name:emmanuel-adam-dblpfixgcaa,Emmanuel Adam,,1,0,0,0,0,0,0,2008,2008,2008,2,2,high,one spelling of the name
+name:emmanuelle-grislin-le-strugeon-dblpjbxcafc,Emmanuelle Grislin-Le Strugeon,,1,0,0,0,0,0,0,2008,2008,2008,2,2,high,one spelling of the name
+name:hendrik-van-brussel-dblpbexchdf,Hendrik Van Brussel,,1,0,0,0,0,0,0,2008,2008,2008,2,3,high,one spelling of the name
+name:jose-barata-dblphhxdhdg,José Barata,,1,0,0,0,0,0,0,2008,2008,2008,2,1,high,one spelling of the name
+name:luis-ribeiro-dblpiixhgdfyb,Luis Ribeiro,,1,0,0,0,0,0,0,2008,2008,2008,2,1,high,one spelling of the name
+name:massimo-cossentino-dblpcdxfiad,Massimo Cossentino,,1,0,0,0,0,0,0,2008,2008,2008,4,0,high,one spelling of the name
+name:nicolas-gaud-dblpfexeaag,Nicolas Gaud,,1,0,0,0,0,0,0,2008,2008,2008,4,0,high,one spelling of the name
+name:paul-valckenaers-dblpdgxeaji,Paul Valckenaers,,1,0,0,0,0,0,0,2008,2008,2008,2,3,high,one spelling of the name
+name:paulo-leitao-dblpjjxefji,Paulo Leitão,,1,0,0,0,0,0,0,2008,2008,2008,0,4,high,one spelling of the name
+name:rene-mandiau-dblpmxrenemandiau,René Mandiau,,1,0,0,0,0,0,0,2008,2008,2008,2,2,high,one spelling of the name
+name:stephane-galland-dblpbfxfbae,Stéphane Galland,,1,0,0,0,0,0,0,2008,2008,2008,4,0,high,one spelling of the name
+name:tom-holvoet-dblpbfxghhb,Tom Holvoet,,1,0,0,0,0,0,0,2008,2008,2008,2,3,high,one spelling of the name
+name:vincent-hilaire-dblpgcxeafe,Vincent Hilaire,,1,0,0,0,0,0,0,2008,2008,2008,4,0,high,one spelling of the name

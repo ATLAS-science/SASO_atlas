@@ -1,9 +1,9 @@
-edition,year,kind,title,people,session,programme
-1,2017,paper,FID: A Faster Image Distribution System for Docker Platform,Kangjin Wang; Yong Yang; Ying Li; Hanmei Luo; Lin Ma,,amlcs2017.txt
-1,2017,paper,In Search of the Ideal Storage Configuration for Docker Containers,Vasily Tarasov; Lukas Rupprecht; Dimitris Skourtis; Amit Warke; Dean Hildebrand; Mohamed Mohamed; NagaPramod Mandagere; Wenji Li; Raju Rangaswami; Ming Zhao,,amlcs2017.txt
-1,2017,paper,Auto-Scaling of Containers: The Impact of Relative and Absolute Metrics,Emiliano Casalicchio; Vanessa Perciballi,,amlcs2017.txt
-1,2017,paper,Quality of Service Models for Microservices and Their Integration into the SWITCH IDE,Polona Stefanic; Matej Cigale; Andrew Jones; Vlado Stankovski,,amlcs2017.txt
-1,2017,paper,SWITCH-ing from Multi-Tenant to Event-Driven Videoconferencing Services,Jernej Trnkoczy; Uros Pascinski; Sandi Gec; Vlado Stankovski,,amlcs2017.txt
-1,2017,invited,Securing Docker's Supply Chain with TUF,Justin Cappos,,amlcs2017.txt
-1,2017,invited,Emulation of Automated Control of Large Data Centers At Scale Using Containers,Alan Sill,,amlcs2017.txt
-1,2017,invited,Distributed Performance Management for Large-Scale Enterprise Systems: A Model-based Approach,Sherif Abdelwahed,,amlcs2017.txt
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,FID: A Faster Image Distribution System for Docker Platform,Kangjin Wang; Yong Yang; Ying Li; Hanmei Luo; Lin Ma,,,amlcs2017.txt
+1,2017,paper,In Search of the Ideal Storage Configuration for Docker Containers,Vasily Tarasov; Lukas Rupprecht; Dimitris Skourtis; Amit Warke; Dean Hildebrand; Mohamed Mohamed; NagaPramod Mandagere; Wenji Li; Raju Rangaswami; Ming Zhao,,,amlcs2017.txt
+1,2017,paper,Auto-Scaling of Containers: The Impact of Relative and Absolute Metrics,Emiliano Casalicchio; Vanessa Perciballi,,,amlcs2017.txt
+1,2017,paper,Quality of Service Models for Microservices and Their Integration into the SWITCH IDE,Polona Stefanic; Matej Cigale; Andrew Jones; Vlado Stankovski,,,amlcs2017.txt
+1,2017,paper,SWITCH-ing from Multi-Tenant to Event-Driven Videoconferencing Services,Jernej Trnkoczy; Uros Pascinski; Sandi Gec; Vlado Stankovski,,,amlcs2017.txt
+1,2017,invited,Securing Docker's Supply Chain with TUF,Justin Cappos,,,amlcs2017.txt
+1,2017,invited,Emulation of Automated Control of Large Data Centers At Scale Using Containers,Alan Sill,,,amlcs2017.txt
+1,2017,invited,Distributed Performance Management for Large-Scale Enterprise Systems: A Model-based Approach,Sherif Abdelwahed,,,amlcs2017.txt

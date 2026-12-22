@@ -1,29 +1,29 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:andrea-bonomi-dblpchxgfag,Andrea Bonomi,,1,0,0,0,2008,2008,2008,6,0,high,one spelling of the name
-name:andrew-yinger-dblpfgxhgdg,Andrew Yinger,,1,0,0,0,2008,2008,2008,3,2,high,one spelling of the name
-name:antonio-manzalini-dblpfixdbj,Antonio Manzalini,,1,0,0,0,2008,2008,2008,2,3,high,one spelling of the name
-name:brian-quanz-dblpiexdjgd,Brian Quanz,,1,0,0,0,2008,2008,2008,1,5,high,one spelling of the name
-name:costas-tsatsoulis-dblpdgxjef,Costas Tsatsoulis,,1,0,0,0,2008,2008,2008,1,5,high,one spelling of the name
-name:danny-weyns-dblpwxdannyweyns,Danny Weyns,,1,0,0,0,2008,2008,2008,4,1,high,one spelling of the name
-name:edzard-hofig-dblpbjxfbjg,Edzard Höfig,,1,0,0,0,2008,2008,2008,2,3,high,one spelling of the name
-name:elizabeth-downs-dblpahxhbbe,Elizabeth Downs,,1,0,0,0,2008,2008,2008,3,2,high,one spelling of the name
-name:emil-vassev-dblpvxemilvassev,Emil Vassev,,1,0,0,0,2008,2008,2008,1,6,high,one spelling of the name
-name:fatma-mili-dblpjgxbfhg,Fatma Mili,,1,0,0,0,2008,2008,2008,1,7,high,one spelling of the name
-name:giuseppe-vizzari-dblpbjxbgfa,Giuseppe Vizzari,,1,0,0,0,2008,2008,2008,6,0,high,one spelling of the name
-name:james-clar-dblpgixdfid,James Clar,,1,0,0,0,2008,2008,2008,6,0,high,one spelling of the name
-name:john-meyer-dblpggxfji,John Meyer,,1,0,0,0,2008,2008,2008,1,7,high,one spelling of the name
-name:jono-podborseck-dblpadxdadc,Jono Podborseck,,1,0,0,0,2008,2008,2008,6,0,high,one spelling of the name
-name:mike-hinchey-dblphxmichaelghinchey,Mike Hinchey,,1,0,0,0,2008,2008,2008,1,6,high,one spelling of the name
-name:nathan-degraaf-dblpccxdghj,Nathan DeGraaf,,1,0,0,0,2008,2008,2008,6,0,high,one spelling of the name
-name:paul-valckenaers-dblpdgxeaji,Paul Valckenaers,,1,0,0,0,2008,2008,2008,4,1,high,one spelling of the name
-name:peter-h-deussen-dblpgdxggce,Peter H. Deussen,,1,0,0,0,2008,2008,2008,2,3,high,one spelling of the name
-name:rainer-hilscher-dblpbbxeaff,Rainer Hilscher,,1,0,0,0,2008,2008,2008,3,2,high,one spelling of the name
-name:renee-steiner-dblphexdgeh,Renee Steiner,,1,0,0,0,2008,2008,2008,2,4,high,one spelling of the name
-name:robrecht-haesevoets-dblpjixejbg,Robrecht Haesevoets,,1,0,0,0,2008,2008,2008,4,1,high,one spelling of the name
-name:rym-zalila-wenkstern-dblpgfxejaf,Rym Zalila-Wenkstern,,1,0,0,0,2008,2008,2008,2,4,high,one spelling of the name
-name:s-arunachalam-dblpefxbfbg,S. Arunachalam,,1,0,0,0,2008,2008,2008,2,4,high,one spelling of the name
-name:stefania-bandini-dblpbdxfcba,Stefania Bandini,,1,0,0,0,2008,2008,2008,6,0,high,one spelling of the name
-name:sven-a-brueckner-dblpbxsvenbrueckner,Sven A. Brueckner,,1,0,0,0,2008,2008,2008,3,2,high,one spelling of the name
-name:tom-holvoet-dblpbfxghhb,Tom Holvoet,,1,0,0,0,2008,2008,2008,4,1,high,one spelling of the name
-name:vito-acconci-dblpigxcaei,Vito Acconci,,1,0,0,0,2008,2008,2008,6,0,high,one spelling of the name
-name:wouter-joosen-dblpbdxig,Wouter Joosen,,1,0,0,0,2008,2008,2008,4,1,high,one spelling of the name
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:andrea-bonomi-dblpchxgfag,Andrea Bonomi,,1,0,0,0,0,0,0,2008,2008,2008,6,0,high,one spelling of the name
+name:andrew-yinger-dblpfgxhgdg,Andrew Yinger,,1,0,0,0,0,0,0,2008,2008,2008,3,2,high,one spelling of the name
+name:antonio-manzalini-dblpfixdbj,Antonio Manzalini,,1,0,0,0,0,0,0,2008,2008,2008,2,3,high,one spelling of the name
+name:brian-quanz-dblpiexdjgd,Brian Quanz,,1,0,0,0,0,0,0,2008,2008,2008,1,5,high,one spelling of the name
+name:costas-tsatsoulis-dblpdgxjef,Costas Tsatsoulis,,1,0,0,0,0,0,0,2008,2008,2008,1,5,high,one spelling of the name
+name:danny-weyns-dblpwxdannyweyns,Danny Weyns,,1,0,0,0,0,0,0,2008,2008,2008,4,1,high,one spelling of the name
+name:edzard-hofig-dblpbjxfbjg,Edzard Höfig,,1,0,0,0,0,0,0,2008,2008,2008,2,3,high,one spelling of the name
+name:elizabeth-downs-dblpahxhbbe,Elizabeth Downs,,1,0,0,0,0,0,0,2008,2008,2008,3,2,high,one spelling of the name
+name:emil-vassev-dblpvxemilvassev,Emil Vassev,,1,0,0,0,0,0,0,2008,2008,2008,1,6,high,one spelling of the name
+name:fatma-mili-dblpjgxbfhg,Fatma Mili,,1,0,0,0,0,0,0,2008,2008,2008,1,7,high,one spelling of the name
+name:giuseppe-vizzari-dblpbjxbgfa,Giuseppe Vizzari,,1,0,0,0,0,0,0,2008,2008,2008,6,0,high,one spelling of the name
+name:james-clar-dblpgixdfid,James Clar,,1,0,0,0,0,0,0,2008,2008,2008,6,0,high,one spelling of the name
+name:john-meyer-dblpggxfji,John Meyer,,1,0,0,0,0,0,0,2008,2008,2008,1,7,high,one spelling of the name
+name:jono-podborseck-dblpadxdadc,Jono Podborseck,,1,0,0,0,0,0,0,2008,2008,2008,6,0,high,one spelling of the name
+name:mike-hinchey-dblphxmichaelghinchey,Mike Hinchey,,1,0,0,0,0,0,0,2008,2008,2008,1,6,high,one spelling of the name
+name:nathan-degraaf-dblpccxdghj,Nathan DeGraaf,,1,0,0,0,0,0,0,2008,2008,2008,6,0,high,one spelling of the name
+name:paul-valckenaers-dblpdgxeaji,Paul Valckenaers,,1,0,0,0,0,0,0,2008,2008,2008,4,1,high,one spelling of the name
+name:peter-h-deussen-dblpgdxggce,Peter H. Deussen,,1,0,0,0,0,0,0,2008,2008,2008,2,3,high,one spelling of the name
+name:rainer-hilscher-dblpbbxeaff,Rainer Hilscher,,1,0,0,0,0,0,0,2008,2008,2008,3,2,high,one spelling of the name
+name:renee-steiner-dblphexdgeh,Renee Steiner,,1,0,0,0,0,0,0,2008,2008,2008,2,4,high,one spelling of the name
+name:robrecht-haesevoets-dblpjixejbg,Robrecht Haesevoets,,1,0,0,0,0,0,0,2008,2008,2008,4,1,high,one spelling of the name
+name:rym-zalila-wenkstern-dblpgfxejaf,Rym Zalila-Wenkstern,,1,0,0,0,0,0,0,2008,2008,2008,2,4,high,one spelling of the name
+name:s-arunachalam-dblpefxbfbg,S. Arunachalam,,1,0,0,0,0,0,0,2008,2008,2008,2,4,high,one spelling of the name
+name:stefania-bandini-dblpbdxfcba,Stefania Bandini,,1,0,0,0,0,0,0,2008,2008,2008,6,0,high,one spelling of the name
+name:sven-a-brueckner-dblpbxsvenbrueckner,Sven A. Brueckner,,1,0,0,0,0,0,0,2008,2008,2008,3,2,high,one spelling of the name
+name:tom-holvoet-dblpbfxghhb,Tom Holvoet,,1,0,0,0,0,0,0,2008,2008,2008,4,1,high,one spelling of the name
+name:vito-acconci-dblpigxcaei,Vito Acconci,,1,0,0,0,0,0,0,2008,2008,2008,6,0,high,one spelling of the name
+name:wouter-joosen-dblpbdxig,Wouter Joosen,,1,0,0,0,0,0,0,2008,2008,2008,4,1,high,one spelling of the name

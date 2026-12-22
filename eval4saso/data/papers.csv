@@ -1,7 +1,7 @@
-edition,year,kind,title,people,session,programme
-1,2012,paper,A Dimensionless Graceful Degradation Metric for Quantifying Resilience,Jacob Beal,,eval4saso2012.txt
-1,2012,paper,Changeloads: A Fundamental Piece on the SASO Systems Benchmarking Puzzle,Raquel Almeida; Marco Vieira,,eval4saso2012.txt
-1,2012,paper,Discovering Bounds of Performance of Self-Organizing Content Delivery Systems,Tibor Szkaliczki; Anita Sobe; László Böszörményi,,eval4saso2012.txt
-1,2012,paper,FREVO: A Tool for Evolving and Evaluating Self-Organizing Systems,Anita Sobe; István Fehérvári; Wilfried Elmenreich,,eval4saso2012.txt
-1,2012,paper,Multi-Staged Quality Assurance for Self-Adaptive Systems,Markus Luckey; Christian Thanos; Christian Gerth; Gregor Engels,,eval4saso2012.txt
-1,2012,paper,Mesoscopic Stochastic Models for Validating Self-Organizing Multi-Agent Systems,Wolfgang Renz; Thomas Preisler; Jan Sudeikat,,eval4saso2012.txt
+edition,year,kind,title,people,session,track,programme
+1,2012,paper,A Dimensionless Graceful Degradation Metric for Quantifying Resilience,Jacob Beal,,,eval4saso2012.txt
+1,2012,paper,Changeloads: A Fundamental Piece on the SASO Systems Benchmarking Puzzle,Raquel Almeida; Marco Vieira,,,eval4saso2012.txt
+1,2012,paper,Discovering Bounds of Performance of Self-Organizing Content Delivery Systems,Tibor Szkaliczki; Anita Sobe; László Böszörményi,,,eval4saso2012.txt
+1,2012,paper,FREVO: A Tool for Evolving and Evaluating Self-Organizing Systems,Anita Sobe; István Fehérvári; Wilfried Elmenreich,,,eval4saso2012.txt
+1,2012,paper,Multi-Staged Quality Assurance for Self-Adaptive Systems,Markus Luckey; Christian Thanos; Christian Gerth; Gregor Engels,,,eval4saso2012.txt
+1,2012,paper,Mesoscopic Stochastic Models for Validating Self-Organizing Multi-Agent Systems,Wolfgang Renz; Thomas Preisler; Jan Sudeikat,,,eval4saso2012.txt

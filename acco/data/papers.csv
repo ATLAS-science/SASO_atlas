@@ -1,9 +1,9 @@
-edition,year,kind,title,people,session,programme
-1,2017,paper,Workflow Automation for Partially Hosted Cloud Services,Hanin B. Abubaker; Khaled Salah,,acco2017.txt
-1,2017,paper,BDLaaS: Big Data Lab as a Service for Experimenting Big Data Solution,Yehia Taher; Rafiqul Haque; Mohand-Said Hacid,,acco2017.txt
-1,2017,paper,Autonomic Cross-Layer Management of Cloud Systems,Cihan Tunc; Farah Fargo; Youssif B. Al-Nashif; Salim Hariri,,acco2017.txt
-1,2017,paper,Autonomic Fall Detection System,Ahmet Turan Özdemir; Cihan Tunc; Salim Hariri,,acco2017.txt
-1,2017,paper,Enabling Multi-Level Data Fault Tolerance on Software-Defined Storage System,Shuo-Han Chen; Yung-Chun Chang; Tseng-Yi Chen; Min-Hong Shen; Hsin-Wen Wei; Tsan-sheng Hsu; Wei-Kuan Shih,,acco2017.txt
-1,2017,paper,Into the Storm: Descrying Optimal Configurations Using Genetic Algorithms and Bayesian Optimization,Michael Trotter; Guyue Liu; Timothy Wood,,acco2017.txt
-1,2017,paper,A Host-Independent Supervised Machine Learning Approach to Automated Overload Detection in Virtual Machine Workloads,Eli M. Dow; Jeanna N. Matthews,,acco2017.txt
-1,2017,paper,An Incremental Approach to Data Integration in Presence of Access Control Policies,Mokhtar Sellami; Mohand-Said Hacid; Mohamed Mohsen Gammoudi,,acco2017.txt
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Workflow Automation for Partially Hosted Cloud Services,Hanin B. Abubaker; Khaled Salah,,,acco2017.txt
+1,2017,paper,BDLaaS: Big Data Lab as a Service for Experimenting Big Data Solution,Yehia Taher; Rafiqul Haque; Mohand-Said Hacid,,,acco2017.txt
+1,2017,paper,Autonomic Cross-Layer Management of Cloud Systems,Cihan Tunc; Farah Fargo; Youssif B. Al-Nashif; Salim Hariri,,,acco2017.txt
+1,2017,paper,Autonomic Fall Detection System,Ahmet Turan Özdemir; Cihan Tunc; Salim Hariri,,,acco2017.txt
+1,2017,paper,Enabling Multi-Level Data Fault Tolerance on Software-Defined Storage System,Shuo-Han Chen; Yung-Chun Chang; Tseng-Yi Chen; Min-Hong Shen; Hsin-Wen Wei; Tsan-sheng Hsu; Wei-Kuan Shih,,,acco2017.txt
+1,2017,paper,Into the Storm: Descrying Optimal Configurations Using Genetic Algorithms and Bayesian Optimization,Michael Trotter; Guyue Liu; Timothy Wood,,,acco2017.txt
+1,2017,paper,A Host-Independent Supervised Machine Learning Approach to Automated Overload Detection in Virtual Machine Workloads,Eli M. Dow; Jeanna N. Matthews,,,acco2017.txt
+1,2017,paper,An Incremental Approach to Data Integration in Presence of Access Control Policies,Mokhtar Sellami; Mohand-Said Hacid; Mohamed Mohsen Gammoudi,,,acco2017.txt

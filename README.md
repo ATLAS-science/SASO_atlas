@@ -27,7 +27,8 @@ The exact numbers of the current build are in [`data/stats.json`](data/stats.jso
 
 - **Papers**: the papers of the proceedings, also the short papers, the work-in-progress papers of 2007 and the
   papers of the doctoral symposium (printed in the books of the workshops).
-- **Posters**: the short texts of the poster and demo sessions are counted as **posters**, apart from the papers.
+- **Posters and demonstrations**: the short texts of the poster and demo sessions are counted apart from the papers;
+  where one session held both, they are counted as posters.
 - **Talks**: keynotes, invited talks, tutorials and panels are shown with a label and counted apart from the papers.
   In 2018 and 2019 the keynotes were shared with ICAC.
 - **Workshops**: they had their own organizers and programme committees, so they are not counted here; see below.

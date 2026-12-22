@@ -1,4 +1,4 @@
-edition,year,kind,title,people,session,programme
-1,2017,paper,Integrating Short History for Improving Clustering Based Network Traffic Anomaly Detection,Juliette Dromard; Philippe Owezarski,,asbda2017.txt
-1,2017,paper,Tracing Distributed Data Stream Processing Systems,Zoltan Zvara; Péter G. N. Szabó; Gábor Hermann; András A. Benczúr,,asbda2017.txt
-1,2017,paper,Fraud Analysis Approaches in the Age of Big Data - A Review of State of the Art,Sara Makki; Rafiqul Haque; Yehia Taher; Zainab Assaghir; Gregory Ditzler; Mohand-Said Hacid; Hassan Zeineddine,,asbda2017.txt
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Integrating Short History for Improving Clustering Based Network Traffic Anomaly Detection,Juliette Dromard; Philippe Owezarski,,,asbda2017.txt
+1,2017,paper,Tracing Distributed Data Stream Processing Systems,Zoltan Zvara; Péter G. N. Szabó; Gábor Hermann; András A. Benczúr,,,asbda2017.txt
+1,2017,paper,Fraud Analysis Approaches in the Age of Big Data - A Review of State of the Art,Sara Makki; Rafiqul Haque; Yehia Taher; Zainab Assaghir; Gregory Ditzler; Mohand-Said Hacid; Hassan Zeineddine,,,asbda2017.txt
