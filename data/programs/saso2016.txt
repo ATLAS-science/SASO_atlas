@@ -1,0 +1,55 @@
+# SASO 2016
+# source: https://dblp.org/ (conf/saso/2016, conf/saso/2016fasw)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-22 against Crossref (https://api.crossref.org/, the IEEE records of the proceedings): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# The second book holds the workshops; only the texts of the conference itself are taken from it (COMPANION in tools/import_dblp.py).
+# programme: https://saso2016.informatik.uni-augsburg.de/program.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 30 papers of the proceedings placed in their sessions, 5 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   Session chairs from the companion document of the conference. For the keynote on the generation of robotic natives the programme page names Rainer Bischoff, the companion document Dominik Bösl.
+@session Keynote | 
+@keynote Collective Decision Making: The Best-of-n Problem in Robot Swarms | Marco Dorigo {Marco Dorigo Dblpdxmarcodorigo}
+@session Swarm Robotics | Salima Hassas {Salima Hassas Dblpdixchej}
+Controlling Swarms by Visual Demonstration | Karan K. Budhraja {Karan Kumar Budhraja Dblpbcexdhdf}; Tim Oates {Tim Oates Dblpdexdice}
+Online Hyper-evolution of Controllers in Multirobot Systems | Fernando Silva {Fernando Silva Dblphixdahbyd}; Luís Correia {Luís Correia Dblpgfxgbfg}; Anders Lyhne Christensen {Anders Lyhne Christensen Dblpjdxdggb}
+An Evolutionary Robotics Approach to the Control of Plant Growth and Motion: Modeling Plants and Crossing the Reality Gap | Mostafa Wahby {Mostafa Wahby Dblpbgaxbhda}; Daniel Nicolas Hofstadler {Daniel Nicolas Hofstadler Dblpbiaxdefc}; Mary Katherine Heinrich {Mary Katherine Heinrich Dblpbjbxdche}; Payam Zahadat {Payam Zahadat Dblphaxiffg}; Heiko Hamann {Heiko Hamann Dblpcgxebee}
+@session Agents and Learning | Jacob Beal {Jacob Beal Dblpecxbjfd}
+Flexible Load Shedding Using Gossip Communication in a Multi-agents System | Victor Lequay {Victor Lequay Dblpbhbxcbch}; Mathieu Lefort {Mathieu Lefort Dblpjhxjhdg}; Saber Mansour {Saber Mansour Dblpjdxbaigg}; Salima Hassas {Salima Hassas Dblpdixchej}
+Losing Control: The Case for Emergent Software Systems Using Autonomous Assembly, Perception, and Learning | Barry Porter {Barry Porter Dblpfjxebga}; Roberto Rodrigues Filho {Roberto Rodrigues Filho Dblpbghxiaad}
+Learning in Open Adaptive Networks | Guoli Yang {Guoli Yang Dblpjexhidj}; Vincent Danos {Vincent Danos Dblpdbxgfjj}
+@session Spatial Computing | Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
+Self-Adaptation to Device Distribution Changes | Jacob Beal {Jacob Beal Dblpecxbjfd}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}; Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Ferruccio Damiani {Ferruccio Damiani Dblpbjxehec}
+On the Importance of Spatial Perception for the Design of Adaptive User Interfaces | Tilman Deuschel {Tilman Deuschel Dblpbfdxfbef}; Ted Scully {Ted Scully Dblphcxeei}
+@session Keynote | 
+@keynote Using Data Science and Cloud to Scale and Personalize Services | Manish Gupta
+@session Institutions and Organizations | Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
+Distributed Distributive Justice | David Burth Kurka {David Burth Kurka Dblpbgcxaaeh}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+Inter-institutional Social Capital for Self-Organising 'Nested Enterprises' | Patricio E. Petruzzi {Patricio E. Petruzzi Dblpbfbxdfda}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Dídac Busquets {Dídac Busquets Dblpjhxcfhf}
+Goal-Oriented Holonics for Complex System (Self-)Integration: Concepts and Case Studies | Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Sylvain Frey {Sylvain Frey Dblpdcxjaie}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+@session Keynote | 
+@keynote Future of Robotics - Paving the Way for a Generation 'R' of Robotic Natives in the Age of Digitalization | Rainer Bischoff
+@session Resource Management | Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+Self-Optimising Decentralised Service Placement in Heterogeneous Cloud Federation | Emanuele Carlini {Emanuele Carlini Dblpjgxicic}; Massimo Coppola {Massimo Coppola Dblpbexhaca}; Patrizio Dazzi {Patrizio Dazzi Dblpdxpatriziodazzi}; Matteo Mordacchini {Matteo Mordacchini Dblphbxgebg}; Andrea Passarella {Andrea Passarella Dblpabxgiad}
+Self-Organized Graph-Based Resource Allocation | Gerrit Anders {Gerrit Anders Dblpebxbajec}; Patrick Lehner {Patrick Lehner Dblpbfhxdahg}
+Hybrid Planning for Decision Making in Self-Adaptive Systems | Ashutosh Pandey {Ashutosh Pandey Dblpfgxhgfayc}; Gabriel A. Moreno {Gabriel A. Moreno Dblpbaxefid}; Javier Cámara {Javier Cámara Dblpbdxcihc}; David Garlan {David Garlan Dblpabxccab}
+@session Short papers | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+Evaluating Connection Resilience for Self-Organizing Cyber-Physical Systems | Henner Heck {Henner Heck Dblpbiaxfijg}; Olga Kieselmann {Olga Kieselmann Dblpbcixfffd}; Arno Wacker {Arno Wacker Dblpcjxcjii}
+Towards Linking Adaptation Rules to the Utility Function for Dynamic Architectures | Sona Ghahremani {Sona Ghahremani Dblpbjbxdbhb}; Holger Giese {Holger Giese Dblpbdxbdei}; Thomas Vogel {Thomas Vogel Dblpgdxffigyb}
+One Swarm per Queen: A Particle Swarm Learning for Stochastic Games | Alain Tcheukam Siwe {Alain Tcheukam Siwe Dblpbddxdiei}; Hamidou Tembine {Hamidou Tembine Dblpidxfbfd}
+Decentralized Cluster Detection in Distributed Systems Based on Self-Organized Synchronization | Vikramjit Singh {Vikramjit Singh Dblpbjbxdcae}; Markus Esch {Markus Esch Dblpfhxehga}; Ingo Scholtes {Ingo Scholtes Dblpsxingoscholtes}
+Interaction-Awareness for Self-Adaptive Volunteer Computing | Abdessalam Elhabbash {Abdessalam Elhabbash Dblpbgaxcddi}; Rami Bahsoon {Rami Bahsoon Dblpgbxeega}; Peter Tiño {Peter Tiño Dblptxpetertino}
+Ensemble Time Series Forecasting with XCSF | Matthias Sommer {Matthias Sommer Dblpbcixjecf}; Anthony Stein {Anthony Stein Dblpbegxficf}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+@session Doctoral Symposium | 
+@invited Surviving Life as a Researcher | Jacob Beal {Jacob Beal Dblpecxbjfd}
+A Framework for Adaptive and Goal-Driven Behaviour Control of Multi-robot Systems | Christopher-Eyk Hrabia {Christopher-Eyk Hrabia Dblpbchxjbfj}
+Evolutionary Online Machine Learning from Imbalanced Data | Anthony Stein {Anthony Stein Dblpbegxficf}
+Unsupervised In-Silico Modeling of Complex Biological Systems | John Kalantari {John Kalantari Dblpbjjxdijb}
+A Self-Adaptive Middleware for Attaining Semantic Self-Interoperation Property | Kamaleddin Yaghoobirafi {Kamaleddin Yaghoobirafi Dblpbjjxdige}; Eslam Nazemi {Eslam Nazemi Dblpejxbjjc}
+@session Posters and demonstrations | 
+Smart Manufacturing and Reconfigurable Technologies: Towards an Integrated Environment for Evolvable Assembly Systems | David Sanderson {David Sanderson Dblpdaxbahbf}; Jack C. Chaplin {Jack C. Chaplin Dblpbbgxfdah}; Lavindra de Silva {Lavindra de Silva Dblpjgxehhe}; Paul Holmes {Paul Holmes Dblpafxjjdf}; Svetan M. Ratchev {Svetan M. Ratchev Dblpiaxdd}
+A Dynamic Verification Mechanism for Real-Time Self-Adaptive Systems | Hiroki Tsuda {Hiroki Tsuda Dblpgexgbge}; Hiroyuki Nakagawa {Hiroyuki Nakagawa Dblphfxgief}; Tatsuhiro Tsuchiya {Tatsuhiro Tsuchiya Dblpdexgiie}
+ACE-JADE: Autonomic Computing Enabled JADE | Ali Farahani {Ali Farahani Dblpbaxehif}; Eslam Nazemi {Eslam Nazemi Dblpejxbjjc}; Giacomo Cabri {Giacomo Cabri Dblpfbxfjga}
+A Binary Time Series Model of LTE Scheduling for Machine Learning Prediction | Jonathan Ah Sue {Jonathan Ah Sue Dblpbjjxdijg}; Ralph Hasholzner {Ralph Hasholzner Dblphgxbaefj}; Johannes Brendel {Johannes Brendel Dblpbfaxfhaa}; Martin Kleinsteuber {Martin Kleinsteuber Dblpdbxghh}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Decentralized Coordination of Heterogeneous Ensembles Using Jadex | Oliver Kosak {Oliver Kosak Dblpbhaxdfdg}; Constantin Wanninger {Constantin Wanninger Dblpbjjxdjdf}; Andreas Angerer {Andreas Angerer Dblpjgxcji}; Alwin Hoffmann {Alwin Hoffmann Dblpfcxgdie}; Andreas Schierl {Andreas Schierl Dblpgaxhfah}; Hella Seebach {Hella Seebach Dblpcccxaeea}
+Vascular Morphogenesis Controller: A Distributed Controller for Growing Artificial Structures | Payam Zahadat {Payam Zahadat Dblphaxiffg}; Daniel Nicolas Hofstadler {Daniel Nicolas Hofstadler Dblpbiaxdefc}; Thomas Schmickl {Thomas Schmickl Dblpgaxddbd}
+Principle and Evaluation of a Self-Adaptive Multi-Agent System for State Estimation of Electrical Distribution Networks | Alexandre Perles {Alexandre Perles Dblpbhbxggbd}; Guy Camilleri; Olivier Chilard; Dominique Croteau; Marie-Pierre Gleizes {Marie-Pierre Gleizes Dblpecxdcce}

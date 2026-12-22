@@ -1,0 +1,9 @@
+# FMEC/ISCW 2016 (workshop no. 1), held with SASO 2016
+# source: https://dblp.org/ (conf/saso/2016fasw; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+CloudAware: A Context-Adaptive Middleware for Mobile Edge and Cloud Computing Applications | Gabriel Orsini {Gabriel Orsini Dblpbgexiafh}; Dirk Bade {Dirk Bade Dblphfxffgi}; Winfried Lamersdorf {Winfried Lamersdorf Dblplxwlamersdorf}
+How Beneficial Are Intermediate Layer Data Centers in Mobile Edge Networks? | Amardeep Mehta {Amardeep Mehta Dblpbfbxfadi}; William Tärneberg {William Tärneberg Dblpbfixjjah}; Cristian Klein {Cristian Klein Dblpcexhbbf}; Johan Tordsson {Johan Tordsson Dblpadxcfec}; Maria Kihl {Maria Kihl Dblpgcxbabc}; Erik Elmroth {Erik Elmroth Dblpdgxcgja}
+Application Orchestration in Mobile Edge Cloud: Placing of IoT Applications to the Edge | Attila Hegyi {Attila Hegyi Dblpbjjxdiif}; Hannu Flinck {Hannu Flinck Dblpcexgiec}; István Ketykó {István Ketykó Dblpedxiahc}; Pekka Kuure {Pekka Kuure Dblpbijxecfd}; Csaba Nemes {Csaba Nemes Dblpabxbadfb}; Lajos Pinter {Lajos Pinter Dblpbjjxdjed}
+Towards Programmable Fog Nodes in Smart Factories | Mathias Santos de Brito {Mathias Santos de Brito Dblpgfxfbbd}; Saiful Hoque {Saiful Hoque Dblpbjjxdjhf}; Ronald Steinke {Ronald Steinke Dblpbeexiddi}; Alexander Willner {Alexander Willner Dblphexcbii}
+IoT Security Framework for Smart Cyber Infrastructures | Jesus Pacheco {Jesus Pacheco Dblpbcexfhjh}; Salim Hariri {Salim Hariri Dblpdixccic}
+Enabling Low Latency Services on LTE Networks | Cesar A. García-Pérez {Cesar A. García-Pérez Dblpbghxbgca}; Pedro Merino {Pedro Merino Dblpjfxbiif}
+A Fog Computing Based System for Selective Forwarding Detection in Mobile Wireless Sensor Networks | Qussai Yaseen {Qussai Yaseen Dblpfaxhfgb}; Firas AlBalas {Firas AlBalas Dblpbjjxdihj}; Yaser Jararweh {Yaser Jararweh Dblpfdxecde}; Mahmoud Al-Ayyoub {Mahmoud Al-Ayyoub Dblpbaxhjjc}

@@ -1,0 +1,249 @@
+{
+ "year": 2018,
+ "source": "https://www.proceedings.com/content/047/047420webtoc.pdf",
+ "read": "2026-12-22",
+ "note": "Sessions from the table of contents of the proceedings (no session chairs there); keynotes, shared with ICAC 2018, from the ICAC programme.",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Engineering Self-Adaptive Software Systems - An Organized Tour",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "A Design for Adaptation Framework for Self-Adaptive Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Antonio Bucchiarone {Antonio Bucchiarone Dblphixgbg}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "On the scope of self: privacy and ethics, who is the self?",
+     "authors": [
+      "Paola Inverardi {Paola Inverardi Dblpixpaolainverardi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Elisabetta Di Nitto {Elisabetta Di Nitto Dblphgxegdf}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Implementation scenarios of Deep Learning in autonomous Avionics Sensors: Research Challenges and Future Directions",
+     "authors": [
+      "Marco Barbina {Marco Barbina Dblpbiixaadc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Alberto Montresor {Alberto Montresor Dblpmxalbertomontresor}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Bio-inspired collective behaviour of autonomous outdoor drone swarms",
+     "authors": [
+      "Gábor Vásárhelyi {Gábor Vásárhelyi Dblpbecxcjfi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Social Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Disobedience as a Mechanism of Change",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Do Social Norms Emerge? The Evolution of Agents' Decisions with the Awareness of Social Values under Iterated Prisoner's Dilemma",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Democracy by Design: Basic Democracy and the Self-Organisation of Collective Governance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Clouds and Communities",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Multi-Agent Elasticity Management Based on Multi-Tenant Debt Exchanges",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Forecasting Models for Self-Adaptive Cloud Applications: A Comparative Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "This One Simple Trick Disrupts Digital Communities",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Metrics and Behavior",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Macro-Level Order Metric for Self-Organizing Adaptive Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Self-Organized Learning Model for Anomalies Detection: Application to Elderly People",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Risk-Based Testing of Self-Adaptive Systems Using Run-Time Predictions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Teams and Swarms",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Goal-Aware Team Affiliation in Collectives of Autonomous Robots",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing Transitions between Abstract ABM Demonstrations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Organized Resource Allocation for Reconfigurable Robot Ensembles",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Smart Environments",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PINCH: Self-Organized Context Neighborhoods for Smart Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A QoS-Aware Adaptive Mobility Handling Approach for LoRa-Based IoT Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reins-MAC: Firefly Inspired Communication Scheduling for Reliable Low-Power Wireless",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short papers",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adaptive Autonomy in a Search and Rescue Scenario",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Generic Adaptive Monitoring",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implementing Feedback for Programming by Demonstration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mitigating Garbage Collection Interference on Containerized Clouds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Adaptation of Coordination in Imperfectly Known Task Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Adaptation Strategies to Maintain Security Assurance Cases",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Doctoral Symposium",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reactive and Adaptive Security Monitoring in Cloud Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards a Pragmatic Approach to Engineer Cognitive, Agent-Oriented, Distributed Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Legally Relevant Socio-Technical Language Development for Smart Contracts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Self-Adaptive Systems with Hierarchical Decentralised Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Self-Aware Contract for Decentralized Peer-to-Peer (P2P) Commerce",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbecxcjfi": "142/2958",
+  "Dblpbiixaadc": "188/0032",
+  "Dblphgxegdf": "76/4635",
+  "Dblphixgbg": "78/616",
+  "Dblpixpaolainverardi": "i/PaolaInverardi",
+  "Dblpmxalbertomontresor": "m/AlbertoMontresor"
+ }
+}

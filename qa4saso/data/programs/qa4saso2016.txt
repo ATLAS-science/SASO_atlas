@@ -1,0 +1,9 @@
+# QA4SASO 2016 (workshop no. 3), held with SASO 2016
+# source: https://dblp.org/ (conf/saso/2016fasw; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Five Object-Oriented Design Principles to Improve the Quality of Self-Adaptivity Using MAPE Loops | Claudia Raibulet {Claudia Raibulet Dblpgjxdged}
+Towards Autonomous Self-Tests at Runtime | Henner Heck {Henner Heck Dblpbiaxfijg}; Stefan Rudolph {Stefan Rudolph Dblpdfxbahib}; Christian Gruhl {Christian Gruhl Dblpbgaxajgc}; Arno Wacker {Arno Wacker Dblpcjxcjii}; Jörg Hähner {Jörg Hähner Dblpejxefid}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Design Quality Assessment and Resolution in Software Intensive Systems | Daniel Schall {Daniel Schall Dblpbbxbbcd}
+Formal Models for Analysing Dynamic Adaptation Behaviour in Real-Time Systems | Verena Klös {Verena Klös Dblpbdbxgdai}; Thomas Göthel {Thomas Göthel Dblpijxhefa}; Sabine Glesner {Sabine Glesner Dblpbexdgea}
+Verification and Validation of Decentralized, Self-Organizing Cyber-Physical Production Systems: A Blueprint Process for Testing Cyber-Physical Production Systems with Self-Properties | Ivan Tritchkov {Ivan Tritchkov Dblpbjjxdjdj}; Helmut Goetz {Helmut Goetz Dblpjdxdbid}
+QoS-Aware Multi-armed Bandits | Lenz Belzner {Lenz Belzner Dblpbdgxbeif}; Thomas Gabor {Thomas Gabor Dblpbggxfiag}
+Optimising Runtime Safety Analysis Efficiency for Self-Organising Systems | Dominik Klumpp {Dominik Klumpp Dblpbjjxdiij}; Axel Habermaier {Axel Habermaier Dblpjexbbbaj}; Benedikt Eberhardinger {Benedikt Eberhardinger Dblpbddxdhje}; Hella Seebach {Hella Seebach Dblpcccxaeea}

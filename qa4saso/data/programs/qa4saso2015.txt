@@ -1,0 +1,6 @@
+# QA4SASO 2015 (workshop no. 2), held with SASO 2015
+# source: https://dblp.org/ (conf/saso/2015w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+An Ecosystem Approach for Testing Self-Organizing, Adaptive Systems | Georgi A. Markov {Georgi A. Markov Dblpbcxjdfj}; Joachim Fröhlich {Joachim Fröhlich Dblpbiexjjjb}
+A Research Overview and Evaluation of Performance Metrics for Self-Organization Algorithms | Benedikt Eberhardinger {Benedikt Eberhardinger Dblpbddxdhje}; Gerrit Anders {Gerrit Anders Dblpebxbajec}; Hella Seebach {Hella Seebach Dblpcccxaeea}; Florian Siefert {Florian Siefert Dblpbbhxgada}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}
+Runtime Model-Based Safety Analysis of Self-Organizing Systems with S# | Axel Habermaier {Axel Habermaier Dblpjexbbbaj}; Benedikt Eberhardinger {Benedikt Eberhardinger Dblpbddxdhje}; Hella Seebach {Hella Seebach Dblpcccxaeea}; Johannes Leupolz {Johannes Leupolz Dblpbhaxdgba}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}
+A Testing Scheme for Self-Adaptive Software Systems with Architectural Runtime Models | Joachim Hänsel {Joachim Hänsel Dblpaixfdhd}; Thomas Vogel {Thomas Vogel Dblpgdxffigyb}; Holger Giese {Holger Giese Dblpbdxbdei}

@@ -1,0 +1,286 @@
+{
+ "year": 2016,
+ "source": "https://saso2016.informatik.uni-augsburg.de/program.html",
+ "read": "2026-12-22",
+ "note": "Session chairs from the companion document of the conference. For the keynote on the generation of robotic natives the programme page names Rainer Bischoff, the companion document Dominik Bösl.",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Collective Decision Making: The Best-of-n Problem in Robot Swarms",
+     "authors": [
+      "Marco Dorigo {Marco Dorigo Dblpdxmarcodorigo}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Swarm Robotics",
+   "chairs": [
+    "Salima Hassas {Salima Hassas Dblpdixchej}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Controlling Swarms by Visual Demonstration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Hyper-evolution of Controllers in Multirobot Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Evolutionary Robotics Approach to the Control of Plant Growth and Motion: Modeling Plants and Crossing the Reality Gap",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Agents and Learning",
+   "chairs": [
+    "Jacob Beal {Jacob Beal Dblpecxbjfd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Flexible Load Shedding Using Gossip Communication in a Multi-agents System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Losing Control: The Case for Emergent Software Systems Using Autonomous Assembly, Perception, and Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning in Open Adaptive Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Spatial Computing",
+   "chairs": [
+    "Ada Diaconescu {Ada Diaconescu Dblphfxbegb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Self-Adaptation to Device Distribution Changes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Importance of Spatial Perception for the Design of Adaptive User Interfaces",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Using Data Science and Cloud to Scale and Personalize Services",
+     "authors": [
+      "Manish Gupta"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Institutions and Organizations",
+   "chairs": [
+    "Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed Distributive Justice",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inter-institutional Social Capital for Self-Organising 'Nested Enterprises'",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Goal-Oriented Holonics for Complex System (Self-)Integration: Concepts and Case Studies",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Future of Robotics - Paving the Way for a Generation 'R' of Robotic Natives in the Age of Digitalization",
+     "authors": [
+      "Rainer Bischoff"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Resource Management",
+   "chairs": [
+    "Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Self-Optimising Decentralised Service Placement in Heterogeneous Cloud Federation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Organized Graph-Based Resource Allocation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hybrid Planning for Decision Making in Self-Adaptive Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short papers",
+   "chairs": [
+    "Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Evaluating Connection Resilience for Self-Organizing Cyber-Physical Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Linking Adaptation Rules to the Utility Function for Dynamic Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "One Swarm per Queen: A Particle Swarm Learning for Stochastic Games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Decentralized Cluster Detection in Distributed Systems Based on Self-Organized Synchronization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interaction-Awareness for Self-Adaptive Volunteer Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ensemble Time Series Forecasting with XCSF",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Doctoral Symposium",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Surviving Life as a Researcher",
+     "authors": [
+      "Jacob Beal {Jacob Beal Dblpecxbjfd}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Framework for Adaptive and Goal-Driven Behaviour Control of Multi-robot Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evolutionary Online Machine Learning from Imbalanced Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised In-Silico Modeling of Complex Biological Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Self-Adaptive Middleware for Attaining Semantic Self-Interoperation Property",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Posters and demonstrations",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Smart Manufacturing and Reconfigurable Technologies: Towards an Integrated Environment for Evolvable Assembly Systems",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "A Dynamic Verification Mechanism for Real-Time Self-Adaptive Systems",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "ACE-JADE: Autonomic Computing Enabled JADE",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "A Binary Time Series Model of LTE Scheduling for Machine Learning Prediction",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Decentralized Coordination of Heterogeneous Ensembles Using Jadex",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Vascular Morphogenesis Controller: A Distributed Controller for Growing Artificial Structures",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Principle and Evaluation of a Self-Adaptive Multi-Agent System for State Estimation of Electrical Distribution Networks",
+     "authors": [
+      "Alexandre Perles {Alexandre Perles Dblpbhbxggbd}",
+      "Guy Camilleri",
+      "Olivier Chilard",
+      "Dominique Croteau",
+      "Marie-Pierre Gleizes {Marie-Pierre Gleizes Dblpecxdcce}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbhbxggbd": "171/6613",
+  "Dblpdfxihd": "35/873",
+  "Dblpdixchej": "38/2749",
+  "Dblpdxmarcodorigo": "d/MarcoDorigo",
+  "Dblpecxbjfd": "42/1953",
+  "Dblpecxdcce": "42/3224",
+  "Dblphfxbegb": "75/1461",
+  "Dblppxjeremyvpitt": "p/JeremyVPitt",
+  "Dblpvxmirkoviroli": "v/MirkoViroli"
+ }
+}

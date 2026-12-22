@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,programme
+1,2010,invited,Robustness of Trust and Reputation Systems,Audun Jøsang,,tsos2010.txt
+1,2010,paper,Reputation Management for Distributed Service-Oriented Architectures,Calogero Crapanzano; Fabrizio Milazzo; Alessandra De Paola; Giuseppe Lo Re,,tsos2010.txt
+1,2010,paper,An Approach to Formal Verification of Free-Flight Separation,Sebastian Eder; Graeme Smith,,tsos2010.txt
+1,2010,paper,Assuring Adaptive Behaviour in Self-Organising Systems,Jeff W. Sanders; Graeme Smith,,tsos2010.txt
+1,2010,paper,An Architecture for Trust-Adaptive Agents,Lukas Klejnowski; Yvonne Bernard; Jörg Hähner; Christian Müller-Schloer,,tsos2010.txt
+1,2010,paper,The Delayed Ack Method to Measure Trust in Organic Computing Systems,Rolf Kiefhaber; Benjamin Satzger; Julia Schmitt; Michael Roth; Theo Ungerer,,tsos2010.txt
+1,2010,paper,Formal Specification and Analysis of Trusted Communities,Jan-Philipp Steghöfer; Florian Nafz; Wolfgang Reif; Yvonne Bernard; Lukas Klejnowski; Jörg Hähner; Christian Müller-Schloer,,tsos2010.txt
+2,2011,keynote,On Trust in the Foreground: Keynote Talk at the 2nd Workshop on Trustworthy Self-Organizing Systems (TSOS 2011),Steve Marsh,,tsos2011.txt
+2,2011,paper,Efficiency and Robustness Using Trusted Communities in a Trusted Desktop Grid,Yvonne Bernard; Lukas Klejnowski; Emre Çakar; Jörg Hähner; Christian Müller-Schloer,,tsos2011.txt
+2,2011,paper,Exploration of Robust Features of Trust Across Multiple Social Networks,Zoheb Borbora; Muhammad Aurangzeb Ahmad; Karen Zita Haigh; Jaideep Srivastava; Zhen Wen,,tsos2011.txt
+2,2011,paper,Patterns to Measure and Utilize Trust in Multi-agent Systems,Gerrit Anders; Jan-Philipp Steghöfer; Florian Siefert; Wolfgang Reif,,tsos2011.txt
+2,2011,paper,The Neighbor-Trust Metric to Measure Reputation in Organic Computing Systems,Rolf Kiefhaber; Stephan Hammer; Benjamin Savs; Julia Schmitt; Michael Roth; Florian Kluge; Elisabeth André; Theo Ungerer,,tsos2011.txt

@@ -1,0 +1,60 @@
+# SASO 2019
+# source: https://dblp.org/ (conf/saso/2019, conf/saso/2019fasw)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-22 against Crossref (https://api.crossref.org/, the IEEE records of the proceedings): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# The second book holds the workshops; only the texts of the conference itself are taken from it (COMPANION in tools/import_dblp.py).
+# programme: https://icac2019.cs.umu.se/program/conference-program/ (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 27 papers of the proceedings placed in their sessions, 5 talks only in the programme, 6 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   Keynotes, industry talk and panel were shared with ICAC 2019.
+@session Tutorials | 
+@talk Blockchain Technology: Practical P2P Computing (Tutorial) | Leila Bahri {Leila Bahri Dblpbfaxgece}; Sarunas Girdzijauskas {Sarunas Girdzijauskas Dblpecxdjje}
+@talk Probabilistic Graphical Models and Their Inferences (Tutorial) | Priyantha Wijayatunga {Priyantha Wijayatunga Dblpbgxdegd}
+@talk How to Build Emergent Software Systems (Tutorial) | Roberto Rodrigues Filho {Roberto Rodrigues Filho Dblpbghxiaad}; Barry Porter {Barry Porter Dblpfjxebga}
+@talk Best Practices for Time Series Forecasting (Tutorial) | André Bauer {André Bauer Dblpbhxdbhi}; Marwin Züfle {Marwin Züfle Dblpcegxjfej}; Nikolas Herbst {Nikolas Herbst Dblpbdaxeaie}; Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}
+@talk Performance Benchmarking of Infrastructure-as-a-Service (IaaS) Clouds with Cloud WorkBench (Tutorial) | Joel Scheuner {Joel Scheuner Dblpbfaxgcah}; Philipp Leitner {Philipp Leitner Dblpadxfcgi}
+@talk Resource Constrained Self-Aware Cyber-Physical Systems (Tutorial) | Nima Taherinejad {Nima Taherinejad Dblpedxhcjb}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}; Axel Jantsch {Axel Jantsch Dblpdixfhee}; Amir M. Rahmani {Amir M. Rahmani Dblpebxjcd}; Lukas Esterle {Lukas Esterle Dblpbjxbadch}
+@session Keynote | Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}
+@keynote Capacity Efficiency in the Cloud | Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}
+@session Runtime Modelling | Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Planning as Optimization: Dynamically Discovering Optimal Configurations for Runtime Situations | Erik M. Fredericks {Erik M. Fredericks Dblpbbixgeeh}; Ilias Gerostathopoulos {Ilias Gerostathopoulos Dblpbdaxejfj}; Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}; Thomas Vogel {Thomas Vogel Dblpgdxffigyb}
+Knowledge Base K Models to Support Trade-Offs for Self-Adaptation using Markov Processes | Luis Hernán García Paucar {Luis Hernán García Paucar Dblpbggxceid}; Nelly Bencomo {Nelly Bencomo Dblpjgxggih}
+Generic Adaptive Monitoring Based on Executed Architecture Runtime Model Queries and Events | Thomas Brand {Thomas Brand Dblphdxjcda}; Holger Giese {Holger Giese Dblpbdxbdei}
+@session Sensing, Learning, and Adaptation | David W. King {David W. King Dblpcbcxfgbd}
+Adaptive Fault Detection Exploiting Redundancy with Uncertainties in Space and Time | Denise Ratasich {Denise Ratasich Dblpbfjxbhff}; Michael Platzer {Michael Platzer Dblpbeaxefah}; Radu Grosu {Radu Grosu Dblpjexfecb}; Ezio Bartocci {Ezio Bartocci Dblpbxeziobartocci}
+Distributed Self-Monitoring Sensor Networks Via Markov Switching Dynamic Linear Models | Lei Fang {Lei Fang Dblpggxfbgiyb}; Juan Ye {Juan Ye Dblphfxdfdd}; Simon Dobson {Simon Dobson Dblpdxsimonadobson}
+Autonomous Management of Energy-Harvesting IoT Nodes Using Deep Reinforcement Learning | Abdulmajid Murad {Abdulmajid Murad Dblpcbaxbgie}; Frank Alexander Kraemer {Frank Alexander Kraemer Dblpfhxdhhe}; Kerstin Bach {Kerstin Bach Dblpadxgcbe}; Gavin Taylor {Gavin Taylor Dblpdhxbec}
+Constructivist Approach to State Space Adaptation in Reinforcement Learning | Maxime Guériau {Maxime Guériau Dblpbgaxjjif}; Nicolás Cardozo {Nicolás Cardozo Dblpfhxjbha}; Ivana Dusparic {Ivana Dusparic Dblphhxhcd}
+@session Keynote | Simon Dobson {Simon Dobson Dblpdxsimonadobson}
+@keynote The Future of Technology Will Not Be Technological | Indranil Gupta {Indranil Gupta Dblpacxgbdf}
+@session Cloud-based Adaptation | Christopher Stewart {Christopher Stewart Dblpjjxbhji}
+Ops-Scale: Scalable and Elastic Cloud Operations by a Functional Abstraction and Feedback Loops | Kamal Hakimzadeh {Kamal Hakimzadeh Dblpbefxhbhe}; Jim Dowling {Jim Dowling Dblpdxjimdowling}
+Maintaining SLOs of Cloud-Native Applications Via Self-Adaptive Resource Sharing | Vladimir Podolskiy {Vladimir Podolskiy Dblpcafxiaib}; Michael Mayo {Michael Mayo Dblpigxbbdh}; Abigail M. Y. Koay {Abigail M. Y. Koay Dblpdbhxdeag}; Michael Gerndt {Michael Gerndt Dblpgxmichaelgerndt}; Panos Patros {Panos Patros Dblpcegxdcci}
+Towards Self-Organizing Cloud Polyglot Database Systems | Bartosz Zurkowski {Bartosz Zurkowski Dblpcegxdcec}; Krzysztof Zielinski {Krzysztof Zielinski Dblpgdxhge}
+@session Doctoral Symposium | Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
+Collaboration as an Emergent Property of Self-Organizing Software Systems | Michael Pernpeintner {Michael Pernpeintner Dblpbfdxbjdb}
+Learning Approach for Smart Self-Adaptive Cyber-Physical Systems | Ana Petrovska {Ana Petrovska Dblpbidxiegb}; Alexander Pretschner {Alexander Pretschner Dblpjixfdbj}
+Adaptive Routing for Challenging Networks | José Irigon de Irigon {José Irigon de Irigon Dblpigxcabe}
+Emergent Scheduling of Distributed Execution Frameworks | Paul Dean {Paul Dean Dblphhxddcb}
+Towards an Autonomic and Distributed Device Management for the Internet of Things | Neil Ayeb {Neil Ayeb Dblpbigxjgha}; Éric Rutten {Éric Rutten Dblpjhxbcdg}; Sébastien Bolle {Sébastien Bolle Dblpffxbajca}; Thierry Coupaye {Thierry Coupaye Dblpcxtcoupaye}; Marc Douet {Marc Douet Dblpcegxjfec}
+@session Industry talk | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}
+@invited End-to-end orchestration automation in distributed cloud | Robert Szabo
+@session Industry Panel | 
+@panel Towards the era of Autonomous Systems | Alessandro V. Papadopoulos {Alessandro Vittorio Papadopoulos Dblpjcxjfjg} [moderator]; Azimeh Sefidcon {Azimeh Sefidcon Dblpbbfxeged}; Johan Tordsson {Johan Tordsson Dblpadxcfec}; Robert Birke {Robert Birke Dblpajxceji}; K. R. Jayaram {K. R. Jayaram Dblpcbxcjid}; Christian Grante {Christian Grante Dblpfcxdjdb}
+@session Agents and Coordination | Simon Dobson {Simon Dobson Dblpdxsimonadobson}
+Beyond Sync: Distributed Temporal Coordination and Its Implementation in a Multi-Robot System | Agata Barcis {Agata Barcis Dblpcegxdcef}; Christian Bettstetter {Christian Bettstetter Dblpgfxfaid}
+Social Action in Socially Situated Agents | Chloe M. Barnes {Chloe M. Barnes Dblpcegxdceg}; Anikó Ekárt {Anikó Ekárt Dblpjgxchia}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}
+The Emergence of Division of Labor in Multi-Agent Systems | David W. King {David W. King Dblpcbcxfgbd}; Gilbert L. Peterson {Gilbert L. Peterson Dblpfjxhcc}
+@session Keynote | José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}
+@keynote Software Engineering for ML/AI | Patrizio Pelliccione {Patrizio Pelliccione Dblppxpatriziopelliccione}
+@session Learning and Coordination | Peter R. Lewis {Peter R. Lewis Dblpcexeeia}
+Genet: A Quickly Scalable Fat-Tree Overlay for Personal Volunteer Computing using WebRTC | Erick Lavoie {Erick Lavoie Dblpadxbbceh}; Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren}; Frédéric Desprez {Frederic Desprez Dblpdxfredericdesprez}; Miguel Correia {Miguel Correia Dblpgexchgiyb}
+Distributed Emergent Software: Assembling, Perceiving and Learning Systems at Scale | Barry Porter {Barry Porter Dblpfjxebga}; Roberto Rodrigues Filho {Roberto Rodrigues Filho Dblpbghxiaad}
+Multi-Scale Feedbacks for Large-Scale Coordination in Self-Systems | Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Louisa Jane Di Felice {Louisa Jane Di Felice Dblpcegxdcca}; Patricia Mellodge {Patricia Mellodge Dblpbdbxgbcd}
+@session Posters |
+Self-Adaptation and Self-Healing Behaviors Via a Dynamic Distribution Process | Payam Zahadat {Payam Zahadat Dblphaxiffg}
+TeaStore - A Micro-Service Reference Application | Simon Eismann {Simon Eismann Dblpbhixebhc}; Jóakim von Kistowski {Jóakim von Kistowski Dblpbedxehde}; Johannes Grohmann {Johannes Grohmann Dblpcaexdidf}; André Bauer {André Bauer Dblpbhxdbhi}; Norbert Schmitt {Norbert Schmitt Dblpcexddhd}; Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}
+Democratizing Data Analytics: Crowd-Sourcing Decentralized Collective Measurements | Evangelos Pournaras {Evangelos Pournaras Dblpdcxdhff}; Edward Gaere {Edward Gaere Dblpbjexeiea}; Renato Kunz {Renato Kunz Dblpcegxjfdd}; Atif Nabi Ghulam {Atif Nabi Ghulam Dblpcegxjfcc}
+Nefele: Simplifying Application Development for the Cloud | Pontus Sköldström {Pontus Sköldström Dblpdixbajcd}; Daniel Turull {Daniel Turull Dblpbccxejbd}; Mina Sedaghat {Mina Sedaghat Dblpeixjiib}; Madhubala Ganesan {Madhubala Ganesan Dblpcegxjfeg}; Vinay Yadhav {Vinay Yadhav Dblpcbbxjacb}; Amardeep Mehta {Amardeep Mehta Dblpbfbxfadi}; Joacim Halén {Joacim Halén Dblpbghxbbic}; Wolfgang John {Wolfgang John Dblpedxfbei}
+Leaders and Followers: A Design Pattern for Second-Order Emergence | Mohammad Parhizkar {Mohammad Parhizkar Dblpbhaxdggi}; Giovanna Di Marzo Serugendo {Giovanna Di Marzo Serugendo Dblpsxgdmserugendo}; Salima Hassas {Salima Hassas Dblpdixchej}
+Efficient Adaptive Resource Provisioning for Cloud Applications using Reinforcement Learning | Indu John {Indu John Dblpcddxibee}; Aiswarya Sreekantan {Aiswarya Sreekantan Dblpcegxjfcb}; Shalabh Bhatnagar {Shalabh Bhatnagar Dblphbxcfec}

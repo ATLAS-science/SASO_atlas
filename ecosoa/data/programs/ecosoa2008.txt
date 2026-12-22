@@ -1,0 +1,14 @@
+# ECOSOA 2008, held with SASO 2008
+# source: https://dblp.org/ (conf/saso/2008w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# source: data/sources/workshop-papers.tsv (programme pages and tables of contents, read 2026-12-22)
+@session Self-Organization | 
+A CA-Based Approach to Self-Organized Adaptive Environments: The Case of an Illumination Facility | Stefania Bandini {Stefania Bandini Dblpbdxfcba}; Andrea Bonomi {Andrea Bonomi Dblpchxgfag}; Giuseppe Vizzari {Giuseppe Vizzari Dblpbjxbgfa}; Vito Acconci {Vito Acconci Dblpigxcaei}; Nathan DeGraaf {Nathan DeGraaf Dblpccxdghj}; Jono Podborseck {Jono Podborseck Dblpadxdadc}; James Clar {James Clar Dblpgixdfid}
+Self-Organizing Integration of Competing Reasoners for Information Matching | Sven A. Brueckner {Sven A. Brueckner Dblpbxsvenbrueckner}; Elizabeth Downs {Elizabeth Downs Dblpahxhbbe}; Rainer Hilscher {Rainer Hilscher Dblpbbxeaff}; Andrew Yinger {Andrew Yinger Dblpfgxhgdg}
+@session Self-Adaptation | 
+ASSL Specification of Emergent Self-Adapting Behavior for NASA Swarm-Based Exploration Missions | Emil Vassev {Emil Vassev Dblpvxemilvassev}; Mike Hinchey {Mike Hinchey Dblphxmichaelghinchey}
+Self-Adaptive Selective Sensor Network Querying | John Meyer {John Meyer Dblpggxfji}; Fatma Mili {Fatma Mili Dblpjgxbfhg}
+Determining Object Safety Using a Multiagent, Collaborative System | Brian Quanz {Brian Quanz Dblpiexdjgd}; Costas Tsatsoulis {Costas Tsatsoulis Dblpdgxjef}
+@session Environment-Mediated Interaction | 
+Hierarchical Organizations and a Supporting Software Architecture for Floating Car Data | Robrecht Haesevoets {Robrecht Haesevoets Dblpjixejbg}; Danny Weyns {Danny Weyns Dblpwxdannyweyns}; Tom Holvoet {Tom Holvoet Dblpbfxghhb}; Wouter Joosen {Wouter Joosen Dblpbdxig}; Paul Valckenaers {Paul Valckenaers Dblpdgxeaji}
+An Ecological Perspective on Future Service Environments | Peter H. Deussen {Peter H. Deussen Dblpgdxggce}; Edzard Höfig {Edzard Höfig Dblpbjxfbjg}; Antonio Manzalini {Antonio Manzalini Dblpfixdbj}
+Environment Mediated Multi Agent Simulation Tools  | S. Arunachalam {S. Arunachalam Dblpefxbfbg}; Rym Zalila-Wenkstern {Rym Zalila-Wenkstern Dblpgfxejaf}; Renee Steiner {Renee Steiner Dblphexdgeh}

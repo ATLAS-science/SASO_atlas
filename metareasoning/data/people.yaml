@@ -1,0 +1,37 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ahmed-kamara-dblpdhxjibf, dblp: "37/9815"}
+  - {id: name:ashok-k-goel-dblpgxashokkgoel, dblp: "g/AshokKGoel"}
+  - {id: name:bette-j-donahue-dblpbhxjdce, dblp: "17/9324"}
+  - {id: name:bo-morgan-dblpjexbgga, dblp: "94/1660"}
+  - {id: name:brian-mclaughlan-dblphixdgci, dblp: "78/3628"}
+  - {id: name:chinomnso-maduka-dblpagxjibf, dblp: "06/9815"}
+  - {id: name:cindy-mason-dblpbexjibf, dblp: "14/9815"}
+  - {id: name:darsana-p-josyula-dblpiaxfbb, dblp: "80/511"}
+  - {id: name:david-j-musliner-dblpmxdavidjmusliner, dblp: "m/DavidJMusliner"}
+  - {id: name:fassil-molla-dblpahxjibf, dblp: "07/9815"}
+  - {id: name:franklin-c-hughes-dblphbxjdcb, dblp: "71/9321"}
+  - {id: name:h-van-dyke-parunak-dblppxhvdparunak, dblp: "p/HVDParunak"}
+  - {id: name:harish-vadali-dblpehxbbif, dblp: "47/1185"}
+  - {id: name:henry-hexmoor-dblpaexfia, dblp: "04/580"}
+  - {id: name:jalissa-miles-dblpaexjibf, dblp: "04/9815"}
+  - {id: name:james-eilbert-dblpigxcedh, dblp: "86/2437"}
+  - {id: name:joshua-jones-dblpbaxcdda, dblp: "10/2330"}
+  - {id: name:mark-h-burstein-dblpbcxhdh, dblp: "12/737"}
+  - {id: name:michelle-snowden-dblpgbxjibf, dblp: "61/9815"}
+  - {id: name:paul-robertson-dblpegxefehyb, dblp: "46/4547-1"}
+  - {id: name:robert-j-bobrow-dblpijxchgg, dblp: "89/2766"}
+  - {id: name:robert-laddaga-dblpbbxdhig, dblp: "11/3786"}
+  - {id: name:robert-p-goldman-dblpjdxcecd, dblp: "93/2423"}
+  - {id: name:sven-a-brueckner-dblpbxsvenbrueckner, dblp: "b/SvenBrueckner"}
+  - {id: name:william-ferguson-dblpgexcjhf, dblp: "64/2975"}

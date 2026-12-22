@@ -1,0 +1,45 @@
+# SASO 2017
+# source: https://dblp.org/ (conf/saso/2017, conf/saso/2017fasw)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-22 against Crossref (https://api.crossref.org/, the IEEE records of the proceedings): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# The second book holds the workshops; only the texts of the conference itself are taken from it (COMPANION in tools/import_dblp.py).
+# programme: https://www.proceedings.com/content/036/036496webtoc.pdf (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 22 papers of the proceedings placed in their sessions, 2 talks only in the programme, 3 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   Sessions from the table of contents of the proceedings (no session chairs there); keynotes from the conference site.
+@session Keynotes | 
+@keynote The Simplicity and Unity Underlying the Complexity of Life | Geoffrey West
+@keynote Human-machine synergy: Bringing humans and autonomy into balance | David Garlan {David Garlan Dblpabxccab}
+@session Networks | 
+Centralised, Decentralised, and Self-Organised Coverage Maximisation in Smart Camera Networks | Lukas Esterle {Lukas Esterle Dblpbjxbadch}
+Self-Stabilising Target Counting in Wireless Sensor Networks Using Euler Integration | Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Simon Dobson {Simon Dobson Dblpdxsimonadobson}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
+PacketSkip: Skip Graph for Multidimensional Search in Structured Peer-to-Peer Systems | Andreas Disterhöft {Andreas Disterhöft Dblpbggxhhba}; Andreas Funke {Andreas Funke Dblphgxcggc}; Kalman Graffi {Kalman Graffi Dblpgbxfgbe}
+@session Organizations and Institutions | 
+Interactional Justice and Self-Governance of Open Self-Organising Systems | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+A Requirements Model for Adaptive Multi-Organizational Systems | Mahmut Tamersoy {Mahmut Tamersoy Dblpcahxdejg}; Erdem Eser Ekinci {Erdem Eser Ekinci Dblpcjxcdhg}; Riza Cenk Erdur {Riza Cenk Erdur Dblpjhxfcbc}; Oguz Dikenelli {Oguz Dikenelli Dblpgixggbd}
+@session Resource and Network Management | 
+Xor-Overlay Topology Management beyond Kademlia | Erick Lavoie {Erick Lavoie Dblpadxbbceh}; Miguel Correia {Miguel Correia Dblpgexchgiyb}; Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren}
+Resource Adaptation via Test-Based Software Minimization | Arpit Christi {Arpit Christi Dblpbefxhggi}; Alex Groce {Alex Groce Dblpgxalexgroce}; Rahul Gopinath {Rahul Gopinath Dblpjdxbbbaj}
+Self Adaptive Safe Provisioning of Wireless Power Using DCOPs | Cornelis Jan van Leeuwen {Cornelis Jan van Leeuwen Dblpbjfxibec}; Kasim Sinan Yildirim {Kasim Sinan Yildirim Dblpbcixfddj}; Przemyslaw Pawelczak {Przemyslaw Pawelczak Dblpcjxbfie}
+@session Fundamentals of Self-Organization | 
+Edge Detection in Static and Dynamic Environments using Robot Swarms | Yara Khaluf {Yara Khaluf Dblpgbxibca}
+Compositional Blocks for Optimal Self-Healing Gradients | Giorgio Audrito {Giorgio Audrito Dblpbdfxgdag}; Roberto Casadei {Roberto Casadei Dblpbidxfbfj}; Ferruccio Damiani {Ferruccio Damiani Dblpbjxehec}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
+Multi-Level Control Mechanisms for Non-Structured and Structured 2-Dimensional Self-Assembling | Ciprian Ionut Paduraru {Ciprian Ionut Paduraru Dblpbcixfgjd}; Radu Stefan Mincu {Radu Stefan Mincu Dblpcahxdeij}; Gheorghe Stefanescu {Gheorghe Stefanescu Dblpjbxfiac}
+@session Fundamentals of Self-Adaptation | 
+Decentrally Coordinated Execution of Adaptations in Distributed Self-Adaptive Software Systems | Martin Weißbach {Martin Weißbach Dblpbgjxehcg}; Philipp Chrszon {Philipp Chrszon Dblpbhhxcfae}; Thomas Springer {Thomas Springer Dblpebxffie}; Alexander Schill {Alexander Schill Dblpfbxdjej}
+Embedding Verification Concerns in Self-Adaptive System Code | Sharmin Jahan {Sharmin Jahan Dblpcahxdefa}; Allen Marshall {Allen Marshall Dblpbhdxbfbb}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}
+Identifying Self-Organization and Adaptability in Complex Adaptive Systems | Lachlan Birdsey {Lachlan Birdsey Dblpbfbxdhaa}; Claudia Szabo {Claudia Szabo Dblpbbxbdcf}; Katrina Falkner {Katrina Falkner Dblpfxkatrinafalkner}
+@session Doctoral Symposium | 
+Hybrid Planning in Self-Adaptive Systems | Ashutosh Pandey {Ashutosh Pandey Dblpfgxhgfayc}
+Conflict Handling for Autonomic Systems | Gilles Neyens {Gilles Neyens Dblpcahxdfed}
+Facilitating Planning by Using Self-Organization | Oliver Kosak {Oliver Kosak Dblpbhaxdfdg}
+An Intelligent Security Assistant for Cyber Security Operations | Carla Maria Sayan {Carla Maria Sayan Dblpcahxdejf}
+Anomaly Based Wi-Fi Intrusion Detection System | Pratik Satam {Pratik Satam Dblpbghxdfbf}
+Framework for Malicious HTML File Detection | Samuel Hess {Samuel Hess Dblpcahxdefi}
+Real-Time Automatic Framework for IRC Threat Information Detection | Sicong Shao {Sicong Shao Dblpcahxdfeb}
+@session Tutorial | 
+@talk Practical Aggregate Programming with Protelis | Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Jacob Beal {Jacob Beal Dblpecxbjfd}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
+@session Posters |
+CAStlE: A Tool for Collective Adaptive Systems Engineering | Antonio Bucchiarone {Antonio Bucchiarone Dblphixgbg}; Antonio Cicchetti {Antonio Cicchetti Dblpcixceff}; Martina De Sanctis {Martina De Sanctis Dblpbcbxbjfe}
+Pando: A Volunteer Computing Platform for the Web | Erick Lavoie {Erick Lavoie Dblpadxbbceh}; Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren}; Frederic Desprez {Frederic Desprez Dblpdxfredericdesprez}
+Visualizing Self-Adaptive Plan Simulations Given Embedded Verification Concerns | Sharmin Jahan {Sharmin Jahan Dblpcahxdefa}; Allen Marshall {Allen Marshall Dblpbhdxbfbb}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}

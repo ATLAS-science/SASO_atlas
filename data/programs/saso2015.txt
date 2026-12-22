@@ -1,0 +1,49 @@
+# SASO 2015
+# source: https://dblp.org/ (conf/saso/2015, conf/saso/2015w)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-22 against Crossref (https://api.crossref.org/, the IEEE records of the proceedings): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# The second book holds the workshops; only the texts of the conference itself are taken from it (COMPANION in tools/import_dblp.py).
+# programme: http://saso2015.mit.edu/accepted-papers (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 24 papers of the proceedings placed in their sessions, 1 talks only in the programme, 8 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   Keynote speakers without titles, so not in: Albert-László Barabási, Yang-Yu Liu, Azer Bestavros, Ozalp Babaoglu.
+@session Collective Decision Making | 
+An Approach to Robust Resource Allocation in Large-Scale Systems of Systems | Oliver Kosak {Oliver Kosak Dblpbhaxdfdg}; Gerrit Anders {Gerrit Anders Dblpebxbajec}; Florian Siefert {Florian Siefert Dblpbbhxgada}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}
+Multi-satellite Mission Planning Using a Self-Adaptive Multi-agent System | Jonathan Bonnet {Jonathan Bonnet Dblpbgixhcde}; Marie-Pierre Gleizes {Marie-Pierre Gleizes Dblpecxdcce}; Elsy Kaddoum {Elsy Kaddoum Dblpfexccjc}; Serge Rainjonneau {Serge Rainjonneau Dblpbgixhcec}; Grégory Flandin {Grégory Flandin Dblpibxgcea}
+A Generic Social Capital Framework for Optimising Self-Organised Collective Action | Patricio E. Petruzzi {Patricio E. Petruzzi Dblpbfbxdfda}; Dídac Busquets {Dídac Busquets Dblpjhxcfhf}; Jeremy V. Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+Peer Matcher: Decentralized Partnership Formation | Nicolae Vladimir Bozdog {Nicolae Vladimir Bozdog Dblpbhaxdgfe}; Spyros Voulgaris {Spyros Voulgaris Dblpbfxfjcb}; Henri E. Bal {Henri E. Bal Dblpbxhenriebal}; Aart van Halteren {Aart van Halteren Dblpffxegca}
+@session Machine Learning | 
+Self-Organising Zooms for Decentralised Redundancy Management in Visual Sensor Networks | Lukas Esterle {Lukas Esterle Dblpbjxbadch}; Bernhard Rinner {Bernhard Rinner Dblpbixdcig}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}
+Active Learning for Efficient Sampling of Control Models of Collectives | Alexander Schiendorfer {Alexander Schiendorfer Dblpbdixagei}; Christoph Lassner {Christoph Lassner Dblpbeexdcac}; Gerrit Anders {Gerrit Anders Dblpebxbajec}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}; Rainer Lienhart {Rainer Lienhart Dblplxrainerlienhart}
+Towards Data-centric Control of Sensor Networks through Bayesian Dynamic Linear Modelling | Lei Fang {Lei Fang Dblpggxfbgiyb}; Simon Dobson {Simon Dobson Dblpdxsimonadobson}
+Distributed Current Flow Betweenness Centrality | Alessandro Lulli {Alessandro Lulli Dblpbffxejfc}; Laura Ricci {Laura Ricci Dblpiexbe}; Emanuele Carlini {Emanuele Carlini Dblpjgxicic}; Patrizio Dazzi {Patrizio Dazzi Dblpdxpatriziodazzi}
+@session Engineering and Analysing SASO Systems | 
+Efficient Engineering of Complex Self-Organising Systems by Self-Stabilising Fields | Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}; Jacob Beal {Jacob Beal Dblpecxbjfd}; Ferruccio Damiani {Ferruccio Damiani Dblpbjxehec}; Danilo Pianini {Danilo Pianini Dblpdfxjaie}
+Multi-agent Self-Organization and Reorganization to Adapt M2M Infrastructures | Gauthier Picard {Gauthier Picard Dblpddxdgdh}; Camille Persson {Camille Persson Dblpjjxbahbf}; Olivier Boissier {Olivier Boissier Dblpeexfdhe}; Fano Ramparany {Fano Ramparany Dblpcdxggec}
+Darwin in Smart Power Grids - Evolutionary Game Theory for Analyzing Self-Organization in Demand-Side Aggregation | Kristof Coninx {Kristof Coninx Dblpbefxchfa}; Tom Holvoet {Tom Holvoet Dblpbfxghhb}
+Distributed Recovery for Enterprise Services | Shane S. Clark {Shane S. Clark Dblpfaxdjdi}; Jacob Beal {Jacob Beal Dblpecxbjfd}; Partha P. Pal {Partha P. Pal Dblppxparthapratimpal}
+@session Mobile Robotics | 
+Foraging-Inspired Self-Organisation for Terrain Exploration with Failure-Prone Agents | Arles Rodríguez {Arles Rodríguez Dblphaxjiic}; Jonatan Gómez {Jonatan Gómez Dblpbexcbig}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
+Combining Conflicting Environmental and Task Requirements in Evolutionary Robotics | Evert Haasdijk {Evert Haasdijk Dblpadxgfgf}
+@session Short papers | 
+A Mutual Influence Detection Algorithm for Systems with Local Performance Measurement | Stefan Rudolph {Stefan Rudolph Dblpdfxbahib}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+Self-Organizational Reciprocal Agents for Conflict Avoidance in Allocation Problems | Yuki Miyashita {Yuki Miyashita Dblpbhaxdfeb}; Masashi Hayano {Masashi Hayano Dblpbdexeaaa}; Toshiharu Sugawara {Toshiharu Sugawara Dblphixbcac}
+Value-Sensitive Design of Self-Organisation | Virginia Dignum {Virginia Dignum Dblpdxvdignum}; Frank Dignum {Frank Dignum Dblpdxfrankdignum}
+@session Doctoral Symposium | 
+@keynote How To Get a PhD in Self-Organizing Systems | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+Testing Self-Organizing, Adaptive Systems | Benedikt Eberhardinger {Benedikt Eberhardinger Dblpbddxdhje}
+Multi-agent Collaboration in Distributed Self-Adaptive Systems | Fatemeh Golpayegani {Fatemeh Golpayegani Dblpbdixcicc}
+Quality Trade-offs in Self-Protecting System | Dat Tien Le {Dat Tien Le Dblpbhaxdhab}
+Cross Layer Anomaly Based Intrusion Detection System | Pratik Satam {Pratik Satam Dblpbghxdfbf}
+Incentive Mechanisms for Social Computing | Ognjen Scekic {Ognjen Scekic Dblpbbhxjeda}
+Network Attack Detection and Mitigation | Sangita Roy {Sangita Roy Dblpjjxjffe}; Ashok Singh Sairam {Ashok Singh Sairam Dblpefxbhd}
+Citizen-Driven Flood Mapping in Jakarta: A Self-Organising Socio-technical System | Pascal Perez {Pascal Perez Dblphcxfidh}; Tomas Holderness du Chemin {Tomas Holderness du Chemin Dblpbedxafdb}; Etienne Turpin {Etienne Turpin Dblpbhaxdfgj}; Rodney J. Clarke {Rodney J. Clarke Dblpifxfdji}
+@session Posters |
+Social Amoeba Dictyostelium Discoideum as an Inspiration for Swarm Robotics | Mohammad Parhizkar {Mohammad Parhizkar Dblpbhaxdggi}; Giovanna Di Marzo Serugendo {Giovanna Di Marzo Serugendo Dblpsxgdmserugendo}
+Creating Complex Applications via Self-Adapting Autonomous Agents in an Intelligent System Framework | Tammy R. Fuller {Tammy R. Fuller Dblpbhaxdhce}; Gerald E. Deane {Gerald E. Deane Dblpbhaxdfjg}
+Self-Directed Weight Management by Feedback from a Self-Adaptive Metabolic Health Monitoring System | Zsolt Ori {Zsolt Ori Dblpbhaxdffa}; Ilona Ori {Ilona Ori Dblpbhaxdgjc}
+Cyber-Physical-Social System Self-Organization: Ontology-Based Multi-level Approach and Case Study | Alexander V. Smirnov {Alexander V. Smirnov Dblpegxcbif}; Alexey M. Kashevnik {Alexey M. Kashevnik Dblpdcxchgj}; Nikolay Shilov {Nikolay Shilov Dblpffxgdci}
+Hierarchical Service Oriented Architecture for Development of Autonomic Systems | Malik Jahan Khan {Malik Jahan Khan Dblphdxhgee}
+Sustainable Safety in Mobile Multi-robot Systems via Collective Adaptation | Darko Bozhinoski {Darko Bozhinoski Dblpbgcxgbeh}; Ivano Malavolta {Ivano Malavolta Dblpdfxbaid}; Antonio Bucchiarone {Antonio Bucchiarone Dblphixgbg}; Annapaola Marconi {Annapaola Marconi Dblpiexeaed}
+Towards a Spatial Language for Run-Time Assessments in Self-Organizing Systems | Francesco Luca De Angelis {Francesco L. De Angelis Dblpcaxcgig}; Giovanna Di Marzo Serugendo {Giovanna Di Marzo Serugendo Dblpsxgdmserugendo}
+Towards Self-Adaptation on Real-World Hardware: A Preliminary Lightweight Programming Framework | Hiroki Tsuda {Hiroki Tsuda Dblpgexgbge}; Hiroyuki Nakagawa {Hiroyuki Nakagawa Dblphfxgief}; Tatsuhiro Tsuchiya {Tatsuhiro Tsuchiya Dblpdexgiie}

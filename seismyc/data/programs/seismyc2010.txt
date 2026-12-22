@@ -1,0 +1,9 @@
+# SEISMYC 2010, held with SASO 2010
+# source: https://dblp.org/ (conf/saso/2010w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Challenges of Engineering Economic Behavior in Large-Scale, Self-Organizing Infrastructures | Sven-Volker Rehm {Sven-Volker Rehm Dblpgfxbfai}
+Towards Self-Managed Systems Aware of Economic Value | Edin Arnautovic {Edin Arnautovic Dblpbgxgjhj}; Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}
+Distributed Task Allocation for Visual Sensor Networks: A Market-Based Approach | Felix Pletzer {Felix Pletzer Dblpcfxjibf}; Bernhard Rinner {Bernhard Rinner Dblpbixdcig}
+Towards Autonomic Wireless Networking for the Future Internet | Antonis Hadjiantonis {Antonis Hadjiantonis Dblphxantonishadjiantonis}; Georgios Ellinas {Georgios Ellinas Dblpdgxeabd}
+Towards Analysing and Controlling Self-Organising Systems with Socio-economic Principles | Mathieu Vallée {Mathieu Vallée Dblpbdxdbccyb}
+Towards Intelligent and Self-Evolving Network Infrastructures for Energy Management | Matthias Baumgarten {Matthias Baumgarten Dblpfbxeffa}; Maurice D. Mulvenna {Maurice D. Mulvenna Dblpaixjii}
+Autonomic computing with self-governed super-agents | Kostas Stathis {Kostas Stathis Dblpjcxgaed}

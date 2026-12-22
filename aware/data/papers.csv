@@ -1,0 +1,25 @@
+edition,year,kind,title,people,session,programme
+1,2011,paper,A Survey of Self-Awareness and Its Application in Computing Systems,Peter R. Lewis; Arjun Chandra; Shaun Parsons; Edward Robinson; Kyrre Glette; Rami Bahsoon; Jim Tørresen; Xin Yao,,aware2011.txt
+1,2011,paper,"On Self-Adaptation, Self-Expression, and Self-Awareness in Autonomic Service Component Ensembles",Franco Zambonelli; Nicola Bicocchi; Giacomo Cabri; Letizia Leonardi; Mariachiara Puviani,,aware2011.txt
+1,2011,paper,A Coordination Approach to Adaptive Pervasive Service Ecosystems,Mirko Viroli; Elena Nardini; Gabriella Castelli; Marco Mamei; Franco Zambonelli,,aware2011.txt
+1,2011,paper,CoCoRo - The Self-Aware Underwater Swarm,Thomas Schmickl; Ronald Thenius; Christoph Möslinger; Jon Timmis; Andy M. Tyrrell; Mark Read; James A. Hilder; José Halloy; Alexandre Campo; Cesare Stefanini; Luigi Manfredi; Stefano Orofino; Serge Kernbach; Tobias Dipper; Donny K. Sutantyo,,aware2011.txt
+1,2011,paper,From Self-Organising Institutions to Self-Aware Institutions: Experimental Results and Prospective Challenges,Julia Schaumeier; Jeremy Pitt,,aware2011.txt
+1,2011,paper,Self-Awareness in Autonomous Nano-Technology Swarm Missions,Emil Vassev; Mike Hinchey,,aware2011.txt
+1,2011,paper,FUZZBUSTER: Towards Adaptive Immunity from Cyber Threats,David J. Musliner; Jeffrey M. Rye; Dan Thomsen; David D. McDonald; Mark H. Burstein; Paul Robertson,,aware2011.txt
+2,2012,paper,Conceptual Map and Classification in Ensembles of Autonomic Components: from Awareness to Organization,Nicola Capodieci; Giacomo Cabri,,aware2012.txt
+2,2012,paper,Towards Simulating Architectural Patterns for Self-Aware and Self-Adaptive Systems,Dhaminda B. Abeywickrama; Franco Zambonelli; Nicklas Hoch,,aware2012.txt
+2,2012,paper,MICE: Monitoring and ModelIng the Context Evolution,Luca Berardinelli; Antinisca Di Marco; Flavia Di Paolo,,aware2012.txt
+2,2012,paper,Meet the Meter: Visualising SmartGrids Using Self-Organising Electronic Institutions and Serious Games,Aikaterini Bourazeri; Jeremy Pitt; Pablo Almajano; Inmaculada Rodríguez; Maite López-Sánchez,,aware2012.txt
+2,2012,paper,SmartContent: A Self-Protecting and Context-Aware Active Content,Akla-Esso Tchao; Giovanna Di Marzo Serugendo,,aware2012.txt
+2,2012,paper,A Tripartite Analytic Framework for Characterising Awareness and Self-Awareness in Autonomic Systems Research,Julia Schaumeier; Jeremy Pitt; Giacomo Cabri,,aware2012.txt
+2,2012,paper,Enduring Institutions and Self-Organising Trust-Adaptive Systems for an Open Grid Computing Infrastructure,Yvonne Bernard; Lukas Klejnowski; Christian Müller-Schloer; Jeremy Pitt; Julia Schaumeier,,aware2012.txt
+2,2012,paper,Market-Awareness in Service-Based Systems,Romina Torres; Nelly Bencomo; Hernán Astudillo,,aware2012.txt
+3,2013,paper,Designing Self-Aware Adaptive Systems: From Autonomic Computing to Cognitive Immune Networks,Nicola Capodieci; Emma Hart; Giacomo Cabri,,aware2013.txt
+3,2013,paper,A Modelling and Simulation Environment for Self-Aware and Self-Expressive Systems,Tatiana Djaba Nya; Stephan C. Stilkerich; Peter R. Lewis,,aware2013.txt
+3,2013,paper,A Life Cycle for the Development of Autonomic Systems: The E-mobility Showcase,Tomás Bures; Rocco De Nicola; Ilias Gerostathopoulos; Nicklas Hoch; Michal Kit; Nora Koch; Giacoma Valentina Monreale; Ugo Montanari; Rosario Pugliese; Nikola B. Serbedzija; Martin Wirsing; Franco Zambonelli,,aware2013.txt
+3,2013,paper,Parking Assisting Applications: Effectiveness and Side-Issues in Managing Public Goods,Evangelia Kokolaki; Merkourios Karaliopoulos; Ioannis Stavrakakis,,aware2013.txt
+3,2013,paper,Partial Scalability to Ensure Reliable Dynamic Reconfiguration,Mohammad Ghafari; Abbas Heydarnoori,,aware2013.txt
+3,2013,paper,"The Autonomic Cloud: A Vision of Voluntary, Peer-2-Peer Cloud Computing",Philip Mayer; Annabelle Klarl; Rolf Hennicker; Mariachiara Puviani; Francesco Tiezzi; Rosario Pugliese; Jaroslav Keznikl; Toma Bure,,aware2013.txt
+3,2013,paper,The Challenge of Decentralised Synchronisation in Interactive Music Systems,Kristian Nymoen; Arjun Chandra; Jim Tørresen,,aware2013.txt
+3,2013,paper,Reasoning and Reflection in the Game of Nomic: Self-Organising Self-Aware Agents with Mutable Rule-Sets,Stuart Holland; Jeremy Pitt; David Sanderson; Dídac Busquets,,aware2013.txt
+3,2013,paper,A Novel Spatial Property Aware Multihop Communication Solution for Autonomous Mobile Networks,András Kokuti; Vilmos Simon; Bernát Wiandt,,aware2013.txt

@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,programme
+1,2008,session,Self-Organization,,,ecosoa2008.txt
+1,2008,paper,A CA-Based Approach to Self-Organized Adaptive Environments: The Case of an Illumination Facility,Stefania Bandini; Andrea Bonomi; Giuseppe Vizzari; Vito Acconci; Nathan DeGraaf; Jono Podborseck; James Clar,Self-Organization,ecosoa2008.txt
+1,2008,paper,Self-Organizing Integration of Competing Reasoners for Information Matching,Sven A. Brueckner; Elizabeth Downs; Rainer Hilscher; Andrew Yinger,Self-Organization,ecosoa2008.txt
+1,2008,session,Self-Adaptation,,,ecosoa2008.txt
+1,2008,paper,ASSL Specification of Emergent Self-Adapting Behavior for NASA Swarm-Based Exploration Missions,Emil Vassev; Mike Hinchey,Self-Adaptation,ecosoa2008.txt
+1,2008,paper,Self-Adaptive Selective Sensor Network Querying,John Meyer; Fatma Mili,Self-Adaptation,ecosoa2008.txt
+1,2008,paper,"Determining Object Safety Using a Multiagent, Collaborative System",Brian Quanz; Costas Tsatsoulis,Self-Adaptation,ecosoa2008.txt
+1,2008,session,Environment-Mediated Interaction,,,ecosoa2008.txt
+1,2008,paper,Hierarchical Organizations and a Supporting Software Architecture for Floating Car Data,Robrecht Haesevoets; Danny Weyns; Tom Holvoet; Wouter Joosen; Paul Valckenaers,Environment-Mediated Interaction,ecosoa2008.txt
+1,2008,paper,An Ecological Perspective on Future Service Environments,Peter H. Deussen; Edzard Höfig; Antonio Manzalini,Environment-Mediated Interaction,ecosoa2008.txt
+1,2008,paper,Environment Mediated Multi Agent Simulation Tools,S. Arunachalam; Rym Zalila-Wenkstern; Renee Steiner,Environment-Mediated Interaction,ecosoa2008.txt

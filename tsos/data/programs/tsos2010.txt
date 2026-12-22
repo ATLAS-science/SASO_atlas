@@ -1,0 +1,9 @@
+# TSOS 2010 (workshop no. 1), held with SASO 2010
+# source: https://dblp.org/ (conf/saso/2010w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+@invited Robustness of Trust and Reputation Systems | Audun Jøsang {Audun Jøsang Dblpjxaudunjosang}
+Reputation Management for Distributed Service-Oriented Architectures | Calogero Crapanzano {Calogero Crapanzano Dblpbhxjibf}; Fabrizio Milazzo {Fabrizio Milazzo Dblpebxjibf}; Alessandra De Paola {Alessandra De Paola Dblpdcxgfed}; Giuseppe Lo Re {Giuseppe Lo Re Dblpcexgbha}
+An Approach to Formal Verification of Free-Flight Separation | Sebastian Eder {Sebastian Eder Dblpgaxjibf}; Graeme Smith {Graeme Smith Dblpghxcfjf}
+Assuring Adaptive Behaviour in Self-Organising Systems | Jeff W. Sanders {Jeff W. Sanders Dblpsxjeffwsanders}; Graeme Smith {Graeme Smith Dblpghxcfjf}
+An Architecture for Trust-Adaptive Agents | Lukas Klejnowski {Lukas Klejnowski Dblpbhxhjcd}; Yvonne Bernard {Yvonne Bernard Dblpfaxhjcd}; Jörg Hähner {Jörg Hähner Dblpejxefid}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+The Delayed Ack Method to Measure Trust in Organic Computing Systems | Rolf Kiefhaber {Rolf Kiefhaber Dblpiaxihcf}; Benjamin Satzger {Benjamin Satzger Dblpchxbfcj}; Julia Schmitt {Julia Schmitt Dblpijxjgej}; Michael Roth {Michael Roth Dblpgdxhgfyc}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+Formal Specification and Analysis of Trusted Communities | Jan-Philipp Steghöfer {Jan-Philipp Steghöfer Dblpbgxhbch}; Florian Nafz {Florian Nafz Dblpejxdjag}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}; Yvonne Bernard {Yvonne Bernard Dblpfaxhjcd}; Lukas Klejnowski {Lukas Klejnowski Dblpbhxhjcd}; Jörg Hähner {Jörg Hähner Dblpejxefid}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}

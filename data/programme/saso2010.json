@@ -1,0 +1,315 @@
+{
+ "year": 2010,
+ "source": "http://www.inf.u-szeged.hu/saso10/index.php?menu=technical_program",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Parameters and Tuning Methods in Evolutionary Computing",
+     "authors": [
+      "Gusz Eiben {A. E. Eiben Dblpexaeeiben}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Self-Organizing Applications with Polyagents (SOAPa)",
+     "authors": [
+      "Sven Brueckner {Sven A. Brueckner Dblpbxsvenbrueckner}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Cooperation, Norms, and Conflict in Peer-to-Peer and Social Systems",
+     "authors": [
+      "Dirk Helbing"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Computing in a Dangerous World",
+     "authors": [
+      "Howard Shrobe {Howard E. Shrobe Dblpsxhowardeshrobe}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cloud Computing",
+   "chairs": [
+    "Jerry Rolia {Jerry Rolia Dblprxjerryrolia}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "VCAE: A Virtualization and Consolidation Analysis Engine for Large Scale Data Centers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Control for Small Customer Energy Demand Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Statistical Approaches to Predicting and Diagnosing Performance Problems in Component-Based Distributed Systems: An Experimental Evaluation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Overlays and P2P",
+   "chairs": [
+    "Ozalp Babaoglu {Özalp Babaoglu Dblpbxobabaoglu}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Achieving Robust Self-Management for Large-Scale Distributed Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extracting Overlay Invariants of Distributed Systems for Autonomic System Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Creation and Adaptation of Random Scale-Free Overlay Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Robotics and Mechanics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Self-Reconfiguration of Industrial Mobile Robots",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Planning with Utility and State Trajectory Constraints in Self-Healing Automotive Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Global Vs Local: A Comparison of Two Approaches to Perform Diagnosis in Networks of Mechatronic Agents",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "New Paradigms in Self-*",
+   "chairs": [
+    "Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Quantitative Emergence -- A Refined Approach Based on Divergence Measures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self Adaptation of Cooperation in Multi-agent Content Sharing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self Organization in Coordination Systems Using a WordNet-Based Ontology",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Sensors and Networks",
+   "chairs": [
+    "Jacob Beal {Jacob Beal Dblpecxbjfd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Toward Physically-Adaptive Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Configuring Sensors for Uncharted Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ASH: Tackling Node Mobility in Large-Scale Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Agents",
+   "chairs": [
+    "Sven Brueckner {Sven A. Brueckner Dblpbxsvenbrueckner}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Decentralized Real-Time Control of Water Distribution Networks Using Self-Organizing Multi-agent Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Designing Comprehensible Self-Organising Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Incremental Social Learning Applied to a Decentralized Decision-Making Mechanism: Collective Learning Made Faster",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Social Computing",
+   "chairs": [
+    "David Hales {David Hales Dblpjexeceg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimal Decentralized Formation of k-Member Partnerships",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Runtime Behavior Monitoring and Self-Adaptation in Service-Oriented Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Algorithms",
+   "chairs": [
+    "Gul Agha {Gul A. Agha Dblpaxgulaagha}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed Generalized Graph Coloring",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Machine Learning Approach to Performance Prediction of Total Order Broadcast Protocols",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Software Adaptation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Software Engineering Guideline for Self-Organizing Resource-Flow Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ontology-Based Security Adaptation at Run-Time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Taxonomy-Driven Adaptation of Multi-layer Applications Using Templates",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster introductions",
+   "chairs": [
+    "Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}"
+   ],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Experience Report in Developing and Applying a Method for Self-Organisation to Agile Manufacturing",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Applying Swarm Intelligence Algorithms for Dynamic Load Balancing to a Cloud Based Call Center",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "A Decentralized Approach for Detecting Dynamically Changing Diffuse Event Sources in Noisy WSN Environments",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Evolvability in Evolutionary Robotics: Evolving the Genotype-Phenotype Mapping",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Agent-Based Approach for Network Allocation Problems",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Self-Adaptive Resource Allocation in Open Distributed Systems",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "A Self-Tuning Protocol for Optimal Bandwidth Allocation in Wireless Networks",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "A Decentralised Architecture for Multi-objective Autonomic Management",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Towards a Stem Architecture Description Language for Self-Adaptive Systems",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Swarming Pattern Analysis to Identify IED Threat",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Self-Organized Routing for Unstructured Peer-to-Peer Networks",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaxgulaagha": "a/GulAAgha",
+  "Dblpbxobabaoglu": "b/OBabaoglu",
+  "Dblpbxsvenbrueckner": "b/SvenBrueckner",
+  "Dblpecxbjfd": "42/1953",
+  "Dblpexaeeiben": "e/AEEiben",
+  "Dblpjexeceg": "94/4246",
+  "Dblprxjerryrolia": "r/JerryRolia",
+  "Dblpsxhartmutschmeck": "s/HartmutSchmeck",
+  "Dblpsxhowardeshrobe": "s/HowardEShrobe"
+ }
+}

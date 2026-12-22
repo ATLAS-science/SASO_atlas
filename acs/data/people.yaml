@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abdella-battou-dblpgaxcihi, dblp: "60/2878"}
+  - {id: name:bushra-albelooshi-dblpbbjxdeij, dblp: "119/3489"}
+  - {id: name:carla-sayan-dblpcahxdffc, dblp: "207/3552"}
+  - {id: name:chan-yeob-yeun-dblpcbxgacg, dblp: "21/6026"}
+  - {id: name:charif-mahmoudi-dblpbgaxieai, dblp: "160/8408"}
+  - {id: name:christopher-t-graves-dblpcafxaeea, dblp: "205/0440"}
+  - {id: name:cihan-tunc-dblpfixiiie, dblp: "58/8884"}
+  - {id: name:dillon-glasser-dblpcahxdfbc, dblp: "207/3512"}
+  - {id: name:elhadj-benkhelifa-dblpcjxfdgg, dblp: "29/5366"}
+  - {id: name:ernesto-damiani-dblpdxedamiani, dblp: "d/EDamiani"}
+  - {id: name:fatma-mohamed-dblpbfixfcff, dblp: "158/5255"}
+  - {id: name:frederic-j-de-vaulx-dblpbhfxddhh, dblp: "175/3377"}
+  - {id: name:george-ball-dblpbiixedhg, dblp: "188/4376"}
+  - {id: name:hamamache-kheddouci-dblpjjxggfa, dblp: "99/6650"}
+  - {id: name:jaafar-chbili-dblpcahxdegg, dblp: "207/3466"}
+  - {id: name:jesus-pacheco-dblpbcexfhjh, dblp: "124/5797"}
+  - {id: name:khaled-salah-dblpsxkhaledsalah, dblp: "s/KhaledSalah"}
+  - {id: name:mamadou-h-diallo-dblpabxbdjd, dblp: "01/1393"}
+  - {id: name:mheni-merzouki-dblpcahxdfeh, dblp: "207/3547"}
+  - {id: name:michael-anthony-august-dblpbgjxgeja, dblp: "169/6490"}
+  - {id: name:mohammed-lalou-dblpbicxiaef, dblp: "182/8045"}
+  - {id: name:pratik-satam-dblpbghxdfbf, dblp: "167/3515"}
+  - {id: name:robert-b-bohn-dblpbixbaaij, dblp: "18/10089"}
+  - {id: name:salim-hariri-dblpdixccic, dblp: "38/2282"}
+  - {id: name:scott-m-slayback-dblpbjbxdadf, dblp: "191/3035"}
+  - {id: name:sicong-shao-dblpcahxdfeb, dblp: "207/3541"}
+  - {id: name:siyakha-n-mthunzi-dblpcabxcfjh, dblp: "201/2597"}
+  - {id: name:xiaoyang-zhu-dblpcbxgieg, dblp: "21/6846"}
+  - {id: name:youakim-badr-dblpjdxfcb, dblp: "93/521"}

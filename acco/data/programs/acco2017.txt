@@ -1,0 +1,10 @@
+# ACCO 2017, held with SASO 2017
+# source: https://dblp.org/ (conf/saso/2017fasw; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Workflow Automation for Partially Hosted Cloud Services | Hanin B. Abubaker {Hanin B. Abubaker Dblpcicxhhbi}; Khaled Salah {Khaled Salah Dblpsxkhaledsalah}
+BDLaaS: Big Data Lab as a Service for Experimenting Big Data Solution | Yehia Taher {Yehia Taher Dblpjhxdiea}; Rafiqul Haque {Rafiqul Haque Dblpaexbaaij}; Mohand-Said Hacid {Mohand-Said Hacid Dblphxmohandsaidhacid}
+Autonomic Cross-Layer Management of Cloud Systems | Cihan Tunc {Cihan Tunc Dblpfixiiie}; Farah Fargo {Farah Fargo Dblpbddxcega}; Youssif B. Al-Nashif {Youssif B. Al-Nashif Dblpadxcgeb}; Salim Hariri {Salim Hariri Dblpdixccic}
+Autonomic Fall Detection System | Ahmet Turan Özdemir {Ahmet Turan Özdemir Dblpbihxbhgd}; Cihan Tunc {Cihan Tunc Dblpfixiiie}; Salim Hariri {Salim Hariri Dblpdixccic}
+Enabling Multi-Level Data Fault Tolerance on Software-Defined Storage System | Shuo-Han Chen {Shuo-Han Chen Dblpbffxeiec}; Yung-Chun Chang {Yung-Chun Chang Dblphhxheji}; Tseng-Yi Chen {Tseng-Yi Chen Dblpdfxiehb}; Min-Hong Shen {Min-Hong Shen Dblpcahxdfcd}; Hsin-Wen Wei {Hsin-Wen Wei Dblpcfxbgfg}; Tsan-sheng Hsu {Tsan-sheng Hsu Dblpbjxcbce}; Wei-Kuan Shih {Wei-Kuan Shih Dblpbgxfaag}
+Into the Storm: Descrying Optimal Configurations Using Genetic Algorithms and Bayesian Optimization | Michael Trotter {Michael Trotter Dblpbijxgiee}; Guyue Liu {Guyue Liu Dblpbfbxfbde}; Timothy Wood {Timothy Wood Dblpwxtimothywood}
+A Host-Independent Supervised Machine Learning Approach to Automated Overload Detection in Virtual Machine Workloads | Eli M. Dow {Eli M. Dow Dblpbdxjeih}; Jeanna N. Matthews {Jeanna N. Matthews Dblpibxfacf}
+An Incremental Approach to Data Integration in Presence of Access Control Policies | Mokhtar Sellami {Mokhtar Sellami Dblphdxghgeyc}; Mohand-Said Hacid {Mohand-Said Hacid Dblphxmohandsaidhacid}; Mohamed Mohsen Gammoudi {Mohamed Mohsen Gammoudi Dblpdhxbhig}

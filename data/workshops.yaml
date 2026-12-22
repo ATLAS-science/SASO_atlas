@@ -1,0 +1,21 @@
+# All meetings of SASO, the IEEE International Conference on Self-Adaptive and Self-Organizing Systems, 2007-2019.
+# In 2020 SASO was joined with ICAC (International Conference on Autonomic Computing) into ACSOS.
+# In 2016-2019 SASO met together with ICCAC (2016, 2017) and with ICAC (2018, 2019), as "FAS*", the
+# Foundations and Applications of Self* Systems; the workshops then had one common book.
+# Dates and places: the web site of each conference and the calls for papers.
+#
+# n, year, dates, place, web, program (file in data/programs/), checked (dates and place read on a page of the conference)
+
+- {n: 1, year: 2007, dates: "July 9-11, 2007", place: "Cambridge, MA, USA", web: "https://projects.csail.mit.edu/saso2007/", program: "saso2007.txt", checked: true}
+- {n: 2, year: 2008, dates: "October 20-24, 2008", place: "Venice, Italy", web: "https://dblp.org/db/conf/saso/", program: "saso2008.txt", checked: true}
+- {n: 3, year: 2009, dates: "September 14-18, 2009", place: "San Francisco, CA, USA", web: "http://radlab.cs.berkeley.edu/saso2009/", program: "saso2009.txt", checked: true}
+- {n: 4, year: 2010, dates: "September 27 - October 1, 2010", place: "Budapest, Hungary", web: "http://www.inf.u-szeged.hu/saso10/", program: "saso2010.txt", checked: true}
+- {n: 5, year: 2011, dates: "October 3-7, 2011", place: "Ann Arbor, MI, USA", web: "https://dblp.org/db/conf/saso/", program: "saso2011.txt", checked: true}
+- {n: 6, year: 2012, dates: "September 10-14, 2012", place: "Lyon, France", web: "https://saso2012.univ-lyon1.fr/", program: "saso2012.txt", checked: true}
+- {n: 7, year: 2013, dates: "September 9-13, 2013", place: "Philadelphia, PA, USA", web: "https://www.cs.drexel.edu/saso2013/", program: "saso2013.txt", checked: true}
+- {n: 8, year: 2014, dates: "September 8-12, 2014", place: "London, United Kingdom", web: "https://dblp.org/db/conf/saso/", program: "saso2014.txt", checked: true}
+- {n: 9, year: 2015, dates: "September 21-25, 2015", place: "Cambridge, MA, USA", web: "http://saso2015.mit.edu/", program: "saso2015.txt", checked: true}
+- {n: 10, year: 2016, dates: "September 12-16, 2016", place: "Augsburg, Germany", web: "https://saso2016.informatik.uni-augsburg.de/", program: "saso2016.txt", checked: true}
+- {n: 11, year: 2017, dates: "September 18-22, 2017", place: "Tucson, AZ, USA", web: "https://saso2017.telecom-paristech.fr/", program: "saso2017.txt", checked: true}
+- {n: 12, year: 2018, dates: "September 3-7, 2018", place: "Trento, Italy", web: "https://saso2018.fbk.eu/", program: "saso2018.txt", checked: true}
+- {n: 13, year: 2019, dates: "June 16-20, 2019", place: "Umeå, Sweden", web: "https://saso2019.cs.umu.se/", program: "saso2019.txt", checked: true}

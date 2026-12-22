@@ -1,0 +1,183 @@
+{
+ "year": 2017,
+ "source": "https://www.proceedings.com/content/036/036496webtoc.pdf",
+ "read": "2026-12-22",
+ "note": "Sessions from the table of contents of the proceedings (no session chairs there); keynotes from the conference site.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Simplicity and Unity Underlying the Complexity of Life",
+     "authors": [
+      "Geoffrey West"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Human-machine synergy: Bringing humans and autonomy into balance",
+     "authors": [
+      "David Garlan {David Garlan Dblpabxccab}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Networks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Centralised, Decentralised, and Self-Organised Coverage Maximisation in Smart Camera Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Stabilising Target Counting in Wireless Sensor Networks Using Euler Integration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PacketSkip: Skip Graph for Multidimensional Search in Structured Peer-to-Peer Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Organizations and Institutions",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Interactional Justice and Self-Governance of Open Self-Organising Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Requirements Model for Adaptive Multi-Organizational Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Resource and Network Management",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Xor-Overlay Topology Management beyond Kademlia",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resource Adaptation via Test-Based Software Minimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self Adaptive Safe Provisioning of Wireless Power Using DCOPs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Fundamentals of Self-Organization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Edge Detection in Static and Dynamic Environments using Robot Swarms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compositional Blocks for Optimal Self-Healing Gradients",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Level Control Mechanisms for Non-Structured and Structured 2-Dimensional Self-Assembling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Fundamentals of Self-Adaptation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Decentrally Coordinated Execution of Adaptations in Distributed Self-Adaptive Software Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Embedding Verification Concerns in Self-Adaptive System Code",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Identifying Self-Organization and Adaptability in Complex Adaptive Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Doctoral Symposium",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hybrid Planning in Self-Adaptive Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Conflict Handling for Autonomic Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Facilitating Planning by Using Self-Organization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Intelligent Security Assistant for Cyber Security Operations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Anomaly Based Wi-Fi Intrusion Detection System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Framework for Malicious HTML File Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real-Time Automatic Framework for IRC Threat Information Detection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorial",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Practical Aggregate Programming with Protelis",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpabxccab": "01/2201"
+ }
+}

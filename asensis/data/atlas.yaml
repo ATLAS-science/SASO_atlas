@@ -1,0 +1,24 @@
+# Settings of the ASENSIS atlas. The workshop was held only together with SASO, so it has no
+# repository of its own: it lives in the folder asensis/ of the SASO atlas, and its page is docs/asensis/
+# (build: ATLAS_SUB=asensis). Made by tools/import_workshops.py.
+id: asensis
+short: "ASENSIS"
+name: "International Workshop on Adaptive Service Ecosystems: Nature and Socially Inspired Solutions"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/SASO_atlas
+site: https://zebozebo702.github.io/SASO_atlas/asensis/
+intro: >-
+  Every circle is a person who gave a paper or a talk at ASENSIS, the International Workshop on Adaptive Service Ecosystems: Nature and Socially Inspired Solutions:
+  a one-time workshop on computer services that live together like plants and animals in nature.
+  It was held together with SASO, the International Conference on Self-Adaptive and Self-Organizing
+  Systems, in 2012, and had its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The authors have the ids of dblp, the computer science bibliography, where dblp knows them.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programme (sessions, session chairs, keynotes).
+talks_note: >-
+  Keynotes and invited talks are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

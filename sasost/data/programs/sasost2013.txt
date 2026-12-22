@@ -1,0 +1,12 @@
+# SASO^ST 2013 (workshop no. 1), held with SASO 2013
+# source: https://dblp.org/ (conf/saso/2013w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# source: data/sources/workshop-papers.tsv (programme pages and tables of contents, read 2026-12-22)
+@invited Raising social awareness - implications, analysis and design of socio-technical systems | Jean Botev {Jean Botev Dblpfdxdcjf}
+@invited Social capital for self-organising Socio-technical systems | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+@invited Exploit the technical to explore the social: the case of emergent virtual teams | Giuseppe Valetto {Giuseppe Valetto Dblpacxbgfb}
+@invited Topological and Temporal Complexity in Socio-Technical Systems | Ingo Scholtes {Ingo Scholtes Dblpsxingoscholtes}
+@invited The Importance of Asymmetry for Rapidly Reaching Consensus | Jacob Beal {Jacob Beal Dblpecxbjfd}
+Application of Learning to Trust-Adaptive Agents | Yvonne Bernard {Yvonne Bernard Dblpfaxhjcd}; Jan Kantert {Jan Kantert Dblpbebxgaeg}; Lukas Klejnowski {Lukas Klejnowski Dblpbhxhjcd}; Nils Schreiber {Nils Schreiber Dblpbfbxdfad}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+@invited Trust-based Algorithms and Decision Procedures for Power Management Systems | Gerrit Anders {Gerrit Anders Dblpebxbajec}
+@invited Adapting rules and policies in open systems | Dídac Busquets {Dídac Busquets Dblpjhxcfhf}
+@invited Exploiting self-organising communities to improve recommendations in P2P systems | Matteo Mordacchini {Matteo Mordacchini Dblphbxgebg}

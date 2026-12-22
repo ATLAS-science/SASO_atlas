@@ -1,0 +1,26 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alessandro-ricci-dblpcgxghbi, dblp: "26/6718"}
+  - {id: name:amy-kumar-dblpbdcxeihb, dblp: "132/4871"}
+  - {id: name:angelo-croatti-dblpbgjxgbjc, dblp: "169/6192"}
+  - {id: name:danilo-pianini-dblpdfxjaie, dblp: "35/9084"}
+  - {id: name:diego-latella-dblpjaxcfca, dblp: "90/2520"}
+  - {id: name:francesco-luca-de-angelis-dblpcaxcgig, dblp: "20/2686"}
+  - {id: name:giovanna-di-marzo-serugendo-dblpsxgdmserugendo, dblp: "s/GDMSerugendo"}
+  - {id: name:jacob-beal-dblpecxbjfd, dblp: "42/1953"}
+  - {id: name:mieke-massink-dblphjxbhce, dblp: "79/1724"}
+  - {id: name:mirko-viroli-dblpvxmirkoviroli, dblp: "v/MirkoViroli"}
+  - {id: name:raghu-mudumbai-dblpdexeacg, dblp: "34/4026"}
+  - {id: name:rytis-paskauskas-dblpbegxafie, dblp: "146/0584"}
+  - {id: name:soura-dasgupta-dblpafxgdhd, dblp: "05/6373"}
+  - {id: name:vincenzo-ciancia-dblpfaxbjda, dblp: "50/1930"}

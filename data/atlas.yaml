@@ -1,0 +1,30 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: saso                       # short id, lower case; ids of papers start with it ("saso2015:004")
+short: "SASO"
+name: "IEEE International Conference on Self-Adaptive and Self-Organizing Systems"
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ZeboZebo702/SASO_atlas
+site: https://zebozebo702.github.io/SASO_atlas/
+intro: >-
+  Every circle is a person who wrote at least one paper at SASO, the International Conference on Self-Adaptive and
+  Self-Organizing Systems: the meeting on systems that change themselves when the world around them changes
+  (self-adaptive) and in which order grows from many simple parts without a chief (self-organizing), like an ant
+  hill, a flock of birds or a group of small robots.
+  SASO met 13 times, from 2007 in Cambridge (Massachusetts) to 2019 in Umeå. In 2020 it was joined with ICAC, the
+  International Conference on Autonomic Computing, into a new conference, ACSOS, which has an atlas of its own.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are authors who wrote alone at the conference.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  The programmes (sessions, keynotes, tutorials, panels) are in for every year except 2011 and 2013, which were not
+  found. Not in yet: the keynotes of 2014, the titles of the keynotes of 2015, and the session chairs of 2007-2009,
+  2012, 2014, 2015, 2017 and 2018. The workshops held with the conference are atlases of their own.
+talks_note: >-
+  The keynotes, invited talks, tutorials and panels are shown with a label and
+  counted apart from the papers; turn them off with the box “talks, panels and session chairs”.
+  The short texts of the poster and demo sessions are counted as posters.

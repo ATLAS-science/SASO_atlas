@@ -1,0 +1,24 @@
+# Settings of the FMEC/ISCW atlas. The workshop was held only together with SASO, so it has no
+# repository of its own: it lives in the folder fmeciscw/ of the SASO atlas, and its page is docs/fmeciscw/
+# (build: ATLAS_SUB=fmeciscw). Made by tools/import_workshops.py.
+id: fmeciscw
+short: "FMEC/ISCW"
+name: "International Joint Workshops on Fog and Mobile Edge Computing, and on Information Security and Privacy for Mobile Cloud Computing, Web and Internet of Things"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/SASO_atlas
+site: https://zebozebo702.github.io/SASO_atlas/fmeciscw/
+intro: >-
+  Every circle is a person who gave a paper or a talk at FMEC/ISCW, the International Joint Workshops on Fog and Mobile Edge Computing, and on Information Security and Privacy for Mobile Cloud Computing, Web and Internet of Things:
+  a workshop on small computers near the user that help the big far-away cloud, and on their security.
+  It was held together with SASO, the International Conference on Self-Adaptive and Self-Organizing
+  Systems, in 2016, and had its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The authors have the ids of dblp, the computer science bibliography, where dblp knows them.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programme (sessions, session chairs, keynotes).
+talks_note: >-
+  Keynotes and invited talks are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

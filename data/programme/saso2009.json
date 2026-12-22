@@ -1,0 +1,249 @@
+{
+ "year": 2009,
+ "source": "http://radlab.cs.berkeley.edu/saso2009/program_glance.html",
+ "read": "2026-12-22",
+ "note": "The programme does not name the session chairs; three tutorials (structured overlay networks, organic computing, spatial computing for swarms) are listed without speakers.",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Applying Machine Learning to Systems Management",
+     "authors": [
+      "David Patterson {David A. Patterson Dblppxdapatterson}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Theory",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Patterns of Delegate MAS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dissecting Self-* Properties",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed W-Learning: Multi-Policy Optimization in Self-Organizing Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Peer-to-Peer and Swarms",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Self-organized Fault-tolerant Routing in Peer-to-Peer Overlays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Myconet: A Fungi-Inspired Model for Superpeer-Based Peer-to-Peer Overlay Topologies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Swarming Polyagents Executing Hierarchical Task Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Swarms",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Self-Organization of Patrolling-Ant Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Swarming Geographic Event Profiling, Link Analysis, and Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Study of Self-adaptation Mechanisms in a Swarm of Logistic Agents",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Sensor Networks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimising Sensor Layouts for Direct Measurement of Discrete Variables",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Biologically-Inspired Construction of Connected k-Hop Dominating Sets in Wireless Sensor Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-organization of Very Large Sensor Networks Based on Small-worlds Principles",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Self-management and Cloud Computing",
+     "authors": [
+      "Ozalp Babaoglu {Özalp Babaoglu Dblpbxobabaoglu} [moderator]",
+      "John Wilkes {John Wilkes Dblpwxjohnwilkes}",
+      "Tal Klein",
+      "Alexander Clemm",
+      "Thorsten von Eicken {Thorsten von Eicken Dblphgxfcai}",
+      "Mendel Rosenblum {Mendel Rosenblum Dblprxmendelrosenblum}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hardware and Networking",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Generic Self-Adaptation to Reduce Design Effort for System-on-Chip",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Theoretical Examination of a Self-Adaptation Approach to Improve the Real-Time Capabilities in Multi-Threaded Microprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-organizing Bandwidth Sharing in Priority-Based Medium Access",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Robotics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Robustness Analysis and Failure Recovery of a Bio-Inspired Self-Organizing Multi-Robot System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Organising Interaction Patterns of Homogeneous and Heterogeneous Multi-Agent Populations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Completely Evolvable Genotype-Phenotype Mapping for Evolutionary Robotics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Software Adaptation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Achieving Dependable Component Bindings in Dynamic Adaptive Systems - A Runtime Testing Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Teleological Software Adaptation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MOCAS: A State-Based Component Model for Self-Adaptation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Satisfying Service Level Objectices in a Self-Managing Resource Pool",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AdOpt: An Adaptive Optimization Framework for Large-scale Power Distribution Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Set-Points Based Optimal Multi-Agent Coordination for Controlling Distributed Energy Loads",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Control and Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed Control of Emergence: Local and Global Anti-Component Strategies in Particle Swarms and Ant Colonies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evolution of Probabilistic Consensus in Digital Organisms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Filtering System Metrics for Minimal Correlation-Based Self-Monitoring",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Recent Developments in Distributed Machine Learning",
+     "authors": [
+      "Michael I. Jordan {Michael I. Jordan Dblpjxmichaelijordan}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbxobabaoglu": "b/OBabaoglu",
+  "Dblphgxfcai": "76/5208",
+  "Dblpjxmichaelijordan": "j/MichaelIJordan",
+  "Dblppxdapatterson": "p/DAPatterson",
+  "Dblprxmendelrosenblum": "r/MendelRosenblum",
+  "Dblpwxjohnwilkes": "w/JohnWilkes"
+ }
+}

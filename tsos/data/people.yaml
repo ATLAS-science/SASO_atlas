@@ -1,0 +1,45 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alessandra-de-paola-dblpdcxgfed, dblp: "32/6543"}
+  - {id: name:audun-josang-dblpjxaudunjosang, dblp: "j/AudunJosang"}
+  - {id: name:benjamin-satzger-dblpchxbfcj, dblp: "27/1529"}
+  - {id: name:benjamin-savs-dblpbcexidgj, dblp: "124/8369"}
+  - {id: name:calogero-crapanzano-dblpbhxjibf, dblp: "17/9815"}
+  - {id: name:christian-muller-schloer-dblpdfxihd, dblp: "35/873"}
+  - {id: name:elisabeth-andre-dblpaxeandre, dblp: "a/EAndre"}
+  - {id: name:emre-cakar-dblpfbxgde, dblp: "51/634"}
+  - {id: name:fabrizio-milazzo-dblpebxjibf, dblp: "41/9815"}
+  - {id: name:florian-kluge-dblpecxedai, dblp: "42/4308"}
+  - {id: name:florian-nafz-dblpejxdjag, dblp: "49/3906"}
+  - {id: name:florian-siefert-dblpbbhxgada, dblp: "117/6030"}
+  - {id: name:gerrit-anders-dblpebxbajec, dblp: "41/10942"}
+  - {id: name:giuseppe-lo-re-dblpcexgbha, dblp: "24/6170"}
+  - {id: name:graeme-smith-dblpghxcfjf, dblp: "67/2595"}
+  - {id: name:jaideep-srivastava-dblpsxjaideepsrivastava, dblp: "s/JaideepSrivastava"}
+  - {id: name:jan-philipp-steghofer-dblpbgxhbch, dblp: "16/7127"}
+  - {id: name:jeff-w-sanders-dblpsxjeffwsanders, dblp: "s/JeffWSanders"}
+  - {id: name:jorg-hahner-dblpejxefid, dblp: "49/4583"}
+  - {id: name:julia-schmitt-dblpijxjgej, dblp: "89/9649"}
+  - {id: name:karen-zita-haigh-dblphxkarenzitahaigh, dblp: "h/KarenZitaHaigh"}
+  - {id: name:lukas-klejnowski-dblpbhxhjcd, dblp: "17/7923"}
+  - {id: name:michael-roth-dblpgdxhgfyc, dblp: "63/765-2"}
+  - {id: name:muhammad-aurangzeb-ahmad-dblpbgxhfga, dblp: "16/7560"}
+  - {id: name:rolf-kiefhaber-dblpiaxihcf, dblp: "80/8725"}
+  - {id: name:sebastian-eder-dblpgaxjibf, dblp: "60/9815"}
+  - {id: name:stephan-hammer-dblpeixdhhc, dblp: "48/3772"}
+  - {id: name:steve-marsh-dblpecxfhgf, dblp: "42/5765"}
+  - {id: name:theo-ungerer-dblpuxtheoungerer, dblp: "u/TheoUngerer"}
+  - {id: name:wolfgang-reif-dblprxwolfgangreif, dblp: "r/WolfgangReif"}
+  - {id: name:yvonne-bernard-dblpfaxhjcd, dblp: "50/7923"}
+  - {id: name:zhen-wen-dblpfdxfiii, dblp: "53/5888"}
+  - {id: name:zoheb-borbora-dblpedxjace, dblp: "43/9024"}

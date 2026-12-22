@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexander-willner-dblphexcbii, dblp: "74/2188"}
+  - {id: name:amardeep-mehta-dblpbfbxfadi, dblp: "151/5038"}
+  - {id: name:attila-hegyi-dblpbjjxdiif, dblp: "199/3885"}
+  - {id: name:cesar-a-garcia-perez-dblpbghxbgca, dblp: "167/1620"}
+  - {id: name:cristian-klein-dblpcexhbbf, dblp: "24/7115"}
+  - {id: name:csaba-nemes-dblpabxbadfb, dblp: "01/10351"}
+  - {id: name:dirk-bade-dblphfxffgi, dblp: "75/5568"}
+  - {id: name:erik-elmroth-dblpdgxcgja, dblp: "36/2690"}
+  - {id: name:firas-albalas-dblpbjjxdihj, dblp: "199/3879"}
+  - {id: name:gabriel-orsini-dblpbgexiafh, dblp: "164/8057"}
+  - {id: name:hannu-flinck-dblpcexgiec, dblp: "24/6842"}
+  - {id: name:istvan-ketyko-dblpedxiahc, dblp: "43/8072"}
+  - {id: name:jesus-pacheco-dblpbcexfhjh, dblp: "124/5797"}
+  - {id: name:johan-tordsson-dblpadxcfec, dblp: "03/2542"}
+  - {id: name:lajos-pinter-dblpbjjxdjed, dblp: "199/3943"}
+  - {id: name:mahmoud-al-ayyoub-dblpbaxhjjc, dblp: "10/7992"}
+  - {id: name:maria-kihl-dblpgcxbabc, dblp: "62/1012"}
+  - {id: name:mathias-santos-de-brito-dblpgfxfbbd, dblp: "65/5113"}
+  - {id: name:pedro-merino-dblpjfxbiif, dblp: "95/1885"}
+  - {id: name:pekka-kuure-dblpbijxecfd, dblp: "189/4253"}
+  - {id: name:qussai-yaseen-dblpfaxhfgb, dblp: "50/7561"}
+  - {id: name:ronald-steinke-dblpbeexiddi, dblp: "144/8338"}
+  - {id: name:saiful-hoque-dblpbjjxdjhf, dblp: "199/3975"}
+  - {id: name:salim-hariri-dblpdixccic, dblp: "38/2282"}
+  - {id: name:william-tarneberg-dblpbfixjjah, dblp: "158/9907"}
+  - {id: name:winfried-lamersdorf-dblplxwlamersdorf, dblp: "l/WLamersdorf"}
+  - {id: name:yaser-jararweh-dblpfdxecde, dblp: "53/4234"}

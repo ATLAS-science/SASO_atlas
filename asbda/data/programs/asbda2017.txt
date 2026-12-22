@@ -1,0 +1,5 @@
+# ASBDA 2017, held with SASO 2017
+# source: https://dblp.org/ (conf/saso/2017fasw; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Integrating Short History for Improving Clustering Based Network Traffic Anomaly Detection | Juliette Dromard {Juliette Dromard Dblpbbgxhbif}; Philippe Owezarski {Philippe Owezarski Dblpjaxggbe}
+Tracing Distributed Data Stream Processing Systems | Zoltan Zvara {Zoltan Zvara Dblpcahxdeih}; Péter G. N. Szabó {Péter G. N. Szabó Dblpbhixhaba}; Gábor Hermann {Gábor Hermann Dblpaaxgdbi}; András A. Benczúr {András A. Benczúr Dblpggxffcf}
+Fraud Analysis Approaches in the Age of Big Data - A Review of State of the Art | Sara Makki {Sara Makki Dblpcahxdeef}; Rafiqul Haque {Rafiqul Haque Dblpaexbaaij}; Yehia Taher {Yehia Taher Dblpjhxdiea}; Zainab Assaghir {Zainab Assaghir Dblpidxhgbf}; Gregory Ditzler {Gregory Ditzler Dblphexhjhf}; Mohand-Said Hacid {Mohand-Said Hacid Dblphxmohandsaidhacid}; Hassan Zeineddine {Hassan Zeineddine Dblpdaxebeg}

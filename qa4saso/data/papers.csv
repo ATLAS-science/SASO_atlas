@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,programme
+1,2014,paper,Run-Time Verification of MSMAS Norms Using Event Calculus,Emad Eldeen Elakehal; Marco Montali; Julian A. Padget,,qa4saso2014.txt
+1,2014,paper,ECA Rules for IoT Environment: A Case Study in Safe Design,Julio Cano; Éric Rutten; Gwenaël Delaval; Yazid Benazzouz; Levent Gürgen,,qa4saso2014.txt
+2,2015,paper,"An Ecosystem Approach for Testing Self-Organizing, Adaptive Systems",Georgi A. Markov; Joachim Fröhlich,,qa4saso2015.txt
+2,2015,paper,A Research Overview and Evaluation of Performance Metrics for Self-Organization Algorithms,Benedikt Eberhardinger; Gerrit Anders; Hella Seebach; Florian Siefert; Wolfgang Reif,,qa4saso2015.txt
+2,2015,paper,Runtime Model-Based Safety Analysis of Self-Organizing Systems with S#,Axel Habermaier; Benedikt Eberhardinger; Hella Seebach; Johannes Leupolz; Wolfgang Reif,,qa4saso2015.txt
+2,2015,paper,A Testing Scheme for Self-Adaptive Software Systems with Architectural Runtime Models,Joachim Hänsel; Thomas Vogel; Holger Giese,,qa4saso2015.txt
+3,2016,paper,Five Object-Oriented Design Principles to Improve the Quality of Self-Adaptivity Using MAPE Loops,Claudia Raibulet,,qa4saso2016.txt
+3,2016,paper,Towards Autonomous Self-Tests at Runtime,Henner Heck; Stefan Rudolph; Christian Gruhl; Arno Wacker; Jörg Hähner; Bernhard Sick; Sven Tomforde,,qa4saso2016.txt
+3,2016,paper,Design Quality Assessment and Resolution in Software Intensive Systems,Daniel Schall,,qa4saso2016.txt
+3,2016,paper,Formal Models for Analysing Dynamic Adaptation Behaviour in Real-Time Systems,Verena Klös; Thomas Göthel; Sabine Glesner,,qa4saso2016.txt
+3,2016,paper,"Verification and Validation of Decentralized, Self-Organizing Cyber-Physical Production Systems: A Blueprint Process for Testing Cyber-Physical Production Systems with Self-Properties",Ivan Tritchkov; Helmut Goetz,,qa4saso2016.txt
+3,2016,paper,QoS-Aware Multi-armed Bandits,Lenz Belzner; Thomas Gabor,,qa4saso2016.txt
+3,2016,paper,Optimising Runtime Safety Analysis Efficiency for Self-Organising Systems,Dominik Klumpp; Axel Habermaier; Benedikt Eberhardinger; Hella Seebach,,qa4saso2016.txt

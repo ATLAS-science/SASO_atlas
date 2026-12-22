@@ -1,0 +1,49 @@
+# Sessions, keynotes and talks of workshops held with SASO that dblp does not have. Read by tools/import_workshops.py.
+# Sources: the programme pages of the workshops and the tables of contents of the books (read 2026-12-22).
+# pages: the place of the line in the book of the workshops; kind "place" moves the paper with this start of the title.
+workshop	year	kind	title	people (Name#dblp id)	pages	source
+ecosoa	2008	session	Self-Organization		1	table of contents of the book (IEEE, 2008)
+ecosoa	2008	session	Self-Adaptation		13	table of contents of the book (IEEE, 2008)
+ecosoa	2008	session	Environment-Mediated Interaction		31	table of contents of the book (IEEE, 2008)
+dsm	2008	session	Networks for Self Management		198	table of contents of the book (IEEE, 2008)
+dsm	2008	session	Scheduling and Load Balancing		225	table of contents of the book (IEEE, 2008)
+dsm	2008	session	Social Networks and P2P		242	table of contents of the book (IEEE, 2008)
+dsm	2008	session	System Design for Self Management		260	table of contents of the book (IEEE, 2008)
+ahans	2012	session	Host		1	https://www.proceedings.com/content/017/017925webtoc.pdf
+ahans	2012	session	Application		15	https://www.proceedings.com/content/017/017925webtoc.pdf
+ahans	2012	session	Network		31	https://www.proceedings.com/content/017/017925webtoc.pdf
+ahans	2012	session	System Security		47	https://www.proceedings.com/content/017/017925webtoc.pdf
+sasost	2011	keynote	SocioAware Agents - Better Agents?	Frank Schweitzer#	0	https://mocca.uni.lu/socioaware/2011/program.shtml
+sasost	2011	keynote	Modeling the Dynamics of Inter-Personal Interest Exchange	H. Van Dyke Parunak#p/HVDParunak	20	https://mocca.uni.lu/socioaware/2011/program.shtml
+sasost	2013	invited	Raising social awareness - implications, analysis and design of socio-technical systems	Jean Botev#53/3295	0.1	https://mocca.uni.lu/socioaware/2013/program.shtml
+sasost	2013	invited	Social capital for self-organising Socio-technical systems	Jeremy Pitt#p/JeremyVPitt	0.2	https://mocca.uni.lu/socioaware/2013/program.shtml
+sasost	2013	invited	Exploit the technical to explore the social: the case of emergent virtual teams	Giuseppe Valetto#02/1651	0.3	https://mocca.uni.lu/socioaware/2013/program.shtml
+sasost	2013	invited	Topological and Temporal Complexity in Socio-Technical Systems	Ingo Scholtes#s/IngoScholtes	0.4	https://mocca.uni.lu/socioaware/2013/program.shtml
+sasost	2013	invited	The Importance of Asymmetry for Rapidly Reaching Consensus	Jacob Beal#42/1953	0.5	https://mocca.uni.lu/socioaware/2013/program.shtml
+sasost	2013	invited	Trust-based Algorithms and Decision Procedures for Power Management Systems	Gerrit Anders#41/10942	15	https://mocca.uni.lu/socioaware/2013/program.shtml
+sasost	2013	invited	Adapting rules and policies in open systems	Dídac Busquets#97/2575	16	https://mocca.uni.lu/socioaware/2013/program.shtml
+sasost	2013	invited	Exploiting self-organising communities to improve recommendations in P2P systems	Matteo Mordacchini#71/6416	17	https://mocca.uni.lu/socioaware/2013/program.shtml
+sasost	2014	keynote	Big Data and Society	Ingo Scholtes#s/IngoScholtes	74	http://sasost.isse.de/sasost2014/program.html
+sasost	2014	session	Normative and Trust-Aware Systems		76	http://sasost.isse.de/sasost2014/program.html
+sasost	2014	session	Analysis and Modelling		78	http://sasost.isse.de/sasost2014/program.html
+sasost	2014	session	Collective Awareness		90	http://sasost.isse.de/sasost2014/program.html
+sasost	2014	session	Smart Cities		200	http://sasost.isse.de/sasost2014/program.html
+sasost	2014	invited	Using the Digital City Exchange platform for real-time monitoring and prediction in smart cities	Koen van Dam#	201	http://sasost.isse.de/sasost2014/program.html
+sasost	2014	invited	Self-Organising Socio-Technical Systems for Smart Cities	Jeremy Pitt#p/JeremyVPitt	202	http://sasost.isse.de/sasost2014/program.html
+sasost	2015	keynote	Informational Braess Paradox: The Effect of Information on Traffic Congestion	Asu Ozdaglar#	0	http://sasost.isse.de/sasost2015/program.html
+sasost	2015	invited	Understanding Complex Systems: When Big Data meets Network Science	Ingo Scholtes#s/IngoScholtes	0.5	http://sasost.isse.de/sasost2015/program.html
+sasost	2016	keynote	Cross-, Inter-, Multi-, Transdisciplinary Design of Sociotechnical Systems	Kurt Geihs#g/KurtGeihs	0	http://sasost.isse.de/program.html
+sasost	2016	invited	Designing Computational Models of Culture-Dependent Behaviours for Virtual Agent Systems	Birgit Lugrin#	0.5	http://sasost.isse.de/program.html
+sasost	2017	keynote	The Development of Complex Governance Regimes in Sovereign Online Communities	Seth Frey#	0	https://mocca.uni.lu/sasost/programme.html
+sasost	2017	session	Socio-Technical Systems Design	Jean Botev#53/3295	1	https://mocca.uni.lu/sasost/programme.html
+sasost	2017	place	Social and Asocial Learning		2	https://mocca.uni.lu/sasost/programme.html
+sasost	2017	place	Knowledge Management Processes		3	https://mocca.uni.lu/sasost/programme.html
+sasost	2017	invited	A Change Management Perspective on Interactive Self-Governance	Jan-Philipp Steghöfer#16/7127	4	https://mocca.uni.lu/sasost/programme.html
+sasost	2017	session	Vehicular and Industrial Applications	Jan-Philipp Steghöfer#16/7127	5	https://mocca.uni.lu/sasost/programme.html
+sasost	2017	place	Situation-Based Autonomic		6	https://mocca.uni.lu/sasost/programme.html
+sasost	2017	place	Distributive Justice for Fair		7	https://mocca.uni.lu/sasost/programme.html
+sasost	2017	place	Smart-CPR		8	https://mocca.uni.lu/sasost/programme.html
+sasost	2017	keynote	Let's Be More Tolerant: Differences Are Good Things	Stephen Marsh#54/3381	9	https://mocca.uni.lu/sasost/programme.html
+amlcs	2017	invited	Securing Docker's Supply Chain with TUF	Justin Cappos#	230	https://www.bth.se/wp-content/uploads/2017/09/AMLCS17-Workshop-program.pdf
+amlcs	2017	invited	Emulation of Automated Control of Large Data Centers At Scale Using Containers	Alan Sill#133/2540	231	https://www.bth.se/wp-content/uploads/2017/09/AMLCS17-Workshop-program.pdf
+amlcs	2017	invited	Distributed Performance Management for Large-Scale Enterprise Systems: A Model-based Approach	Sherif Abdelwahed#a/SherifAbdelwahed	232	https://www.bth.se/wp-content/uploads/2017/09/AMLCS17-Workshop-program.pdf
