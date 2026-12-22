@@ -1,0 +1,36 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ahmet-turan-ozdemir-dblpbihxbhgd, dblp: "187/1763"}
+  - {id: name:cihan-tunc-dblpfixiiie, dblp: "58/8884"}
+  - {id: name:eli-m-dow-dblpbdxjeih, dblp: "13/9487"}
+  - {id: name:farah-fargo-dblpbddxcega, dblp: "133/2460"}
+  - {id: name:guyue-liu-dblpbfbxfbde, dblp: "151/5134"}
+  - {id: name:hanin-b-abubaker-dblpcicxhhbi, dblp: "282/7718"}
+  - {id: name:hsin-wen-wei-dblpcfxbgfg, dblp: "25/1656"}
+  - {id: name:jeanna-n-matthews-dblpibxfacf, dblp: "81/5025"}
+  - {id: name:khaled-salah-dblpsxkhaledsalah, dblp: "s/KhaledSalah"}
+  - {id: name:michael-trotter-dblpbijxgiee, dblp: "189/6844"}
+  - {id: name:min-hong-shen-dblpcahxdfcd, dblp: "207/3523"}
+  - {id: name:mohamed-mohsen-gammoudi-dblpdhxbhig, dblp: "37/1786"}
+  - {id: name:mohand-said-hacid-dblphxmohandsaidhacid, dblp: "h/MohandSaidHacid"}
+  - {id: name:mokhtar-sellami-dblphdxghgeyc, dblp: "73/6764-2"}
+  - {id: name:rafiqul-haque-dblpaexbaaij, dblp: "04/10089"}
+  - {id: name:salim-hariri-dblpdixccic, dblp: "38/2282"}
+  - {id: name:shuo-han-chen-dblpbffxeiec, dblp: "155/4842"}
+  - {id: name:timothy-wood-dblpwxtimothywood, dblp: "w/TimothyWood"}
+  - {id: name:tsan-sheng-hsu-dblpbjxcbce, dblp: "19/2124"}
+  - {id: name:tseng-yi-chen-dblpdfxiehb, dblp: "35/8471"}
+  - {id: name:wei-kuan-shih-dblpbgxfaag, dblp: "16/5006"}
+  - {id: name:yehia-taher-dblpjhxdiea, dblp: "97/3840"}
+  - {id: name:youssif-b-al-nashif-dblpadxcgeb, dblp: "03/2641"}
+  - {id: name:yung-chun-chang-dblphhxheji, dblp: "77/7498"}

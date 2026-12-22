@@ -1,0 +1,12 @@
+# Metareasoning 2009, held with SASO 2009
+# source: https://dblp.org/ (conf/saso/2010w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Metacognition for Self-Regulated Learning in a Dynamic Environment | Darsana P. Josyula {Darsana P. Josyula Dblpiaxfbb}; Franklin C. Hughes {Franklin C. Hughes Dblphbxjdcb}; Harish Vadali {Harish Vadali Dblpehxbbif}; Bette J. Donahue {Bette J. Donahue Dblpbhxjdce}; Fassil Molla {Fassil Molla Dblpahxjibf}; Michelle Snowden {Michelle Snowden Dblpgbxjibf}; Jalissa Miles {Jalissa Miles Dblpaexjibf}; Ahmed Kamara {Ahmed Kamara Dblpdhxjibf}; Chinomnso Maduka {Chinomnso Maduka Dblpagxjibf}
+Funk2: A Distributed Processing Language for Reflective Tracing of a Large Critic-Selector Cognitive Architecture | Bo Morgan {Bo Morgan Dblpjexbgga}
+Metareasoning Based Self Adaptive Tracking | Paul Robertson {Paul Robertson Dblpegxefehyb}; Robert Laddaga {Robert Laddaga Dblpbbxdhig}
+Priority-Based Meta-control within Hierarchical Task Network Planning | David J. Musliner {David J. Musliner Dblpmxdavidjmusliner}; Robert P. Goldman {Robert P. Goldman Dblpjdxcecd}
+Influencing Massive Multi-agent Systems via Viral Trait Spreading | Brian McLaughlan {Brian McLaughlan Dblphixdgci}; Henry Hexmoor {Henry Hexmoor Dblpaexfia}
+Metareasoning-Based Learning for Classification Hierarchies | Joshua Jones {Joshua Jones Dblpbaxcdda}; Ashok K. Goel {Ashok K. Goel Dblpgxashokkgoel}
+Learning from Observing: Vision and POIROT - Using Metareasoning for Self Adaptation | Mark H. Burstein {Mark H. Burstein Dblpbcxhdh}; Robert J. Bobrow {Robert J. Bobrow Dblpijxchgg}; William Ferguson {William Ferguson Dblpgexcjhf}; Robert Laddaga {Robert Laddaga Dblpbbxdhig}; Paul Robertson {Paul Robertson Dblpegxefehyb}
+Prediction and Metacognition | James Eilbert {James Eilbert Dblpigxcedh}
+The Logical Road to Human Level AI Leads to a Dead End | Cindy Mason {Cindy Mason Dblpbexjibf}
+Applying Metareasoning to Swarming Systems: Approaches and Architectures | Sven A. Brueckner {Sven A. Brueckner Dblpbxsvenbrueckner}; H. Van Dyke Parunak {H. Van Dyke Parunak Dblppxhvdparunak}

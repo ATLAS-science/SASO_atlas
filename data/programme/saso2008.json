@@ -1,0 +1,307 @@
+{
+ "year": 2008,
+ "source": "https://www.proceedings.com/content/004/004184webtoc.pdf",
+ "read": "2026-12-22",
+ "note": "Sessions from the table of contents of the proceedings; the session chairs are not named there.",
+ "sessions": [
+  {
+   "title": "Invited talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Universal Patterns of Collective Motion from Minimal Models of Flocking",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "When Will the Internet Monitor and Manage Itself?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self-Organization in P2P and Robotics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PeerCube: A Hypercube-Based P2P Overlay Robust against Collusion and Churn",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Awareness-Driven Phase Transitions in Very Large Scale Distributed Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Robust Audit Mechanism to Prevent Malicious Behaviors in Multi-robot Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RFID-based Communications for a Self-Organising Robot Swarm",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self-Organization in Robotics and Power Management",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Model-Based Analysis of Autonomous Self-Adaptive Cooperating Robots",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Simulator for Self-Adaptive Energy Demand Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bottom-Up Self-Organization of Unpredictable Demand and Supply under Decentralized Power Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Control of Distributed Energy Management: A Comparative Study",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self-Organization in Resource Allocation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Designing Self-Organization for Evolvable Assembly Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Regulation in Self-Organising Multi-agent Systems for Adaptive and Intelligent Manufacturing Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Influence of Memory in a Threshold Model for Distributed Task Assignment",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self-Organization in Resource Allocation II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards Desynchronization of Multi-hop Topologies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Meaning of Semiochemicals to the Design of Self-Organizing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Self-Organization Model for Complex Computing and Communication Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self-Adaptation in Networks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Infection-Based Mechanism for Self-Adaptation in Multi-agent Complex Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomic Request Management Algorithms for Geographically Distributed Internet-Based Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evolution of Adaptive Population Control in Multi-agent Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Framework for Self-Protecting Cryptographic Key Management",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self-Adaptation in Middleware",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Empirical Characterization of Discretization Error in Gradient-Based Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Applying Self-Organizing Coordination to Emergent Tuple Organization in Distributed Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Leveraging Organizational Guidance Policies with Learning to Self-Tune Multiagent Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Specification and Construction Paradigm for Organic Computing Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self-Adaptation in Middleware II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Semantic Web Based Self-Management for a Pervasive Service Middleware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomous Management in Virtual-Machine-Based Resource Providers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Incorporating Historic Knowledge into a Communication Library for Self-Optimizing High Performance Computing Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self-Adaptation in Middleware III",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Framework for Self-Healing Device Drivers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Self-Managed Executable Petri Nets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Application of Self Controlling Software Approach to Reactive Tabu Search",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self-Organization in Networks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Wanderer between the Worlds - Self-Organized Network Stability in Attack and Random Failure Scenarios",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Slime Mold Inspired Protocol for Wireless Sensor Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Organized Synchronization in Wireless Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On a Self-Organizing MANET Event Routing Architecture with Causal Dependency Awareness",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self-Organization in Wireless Sensor Networks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reaction-Diffusion Based Topology Self-Organization for Periodic Data Gathering in Wireless Sensor Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Landmarks Selection Algorithm for Wireless Sensor Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable and Efficient Graph Colouring in 3 Dimensions Using Emergence Engineering Principles",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Adaptive Dissemination of Data in Dynamic Sensor Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self-Organization and Timing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Self-Organizing Sleep-Wake Sensor Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Firefly-Inspired Synchronization for Improved Dynamic Pricing in Online Markets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Decentralised Progressive Signal Systems for Organic Traffic Control",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Analysis of Self-Organization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using Equation-Free Macroscopic Analysis for Studying Self-Organising Emergent Solutions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Tale of two Wells: Noise-Induced Adaptiveness in Self-Organized Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Emergent System for Self-Aligning and Self-Organizing Shape Primitives",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}

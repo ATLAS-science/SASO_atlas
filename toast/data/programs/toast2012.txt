@@ -1,0 +1,7 @@
+# TOAST 2012, held with SASO 2012
+# source: https://dblp.org/ (conf/saso/2012w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Self-Healing Networks - Gridlock Prevention with Capacity Regulating Traffic Lights | Stefan Lämmer {Stefan Lämmer Dblpfhxibje}; Martin Treiber {Martin Treiber Dblpgcxgh}
+Building a Self-Organizing Urban Bus Route | John J. Bartholdi III {John J. Bartholdi III Dblpjhxcagd}; Russell J. Clark {Russell J. Clark Dblpjbxdahayb}; David W. Williamson {David W. Williamson Dblpbcixfdje}; Donald D. Eisenstein {Donald D. Eisenstein Dblpjgxfaea}; Loren K. Platzman {Loren K. Platzman Dblpahxcdaa}
+Institutionalised Consensus in Vehicular Networks: Executable Specification and Empirical Validation | David Sanderson {David Sanderson Dblpdaxbahbf}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+A Micro-Meso-Macro Approach to Intelligent Transportation Systems | David Sanderson {David Sanderson Dblpdaxbahbf}; Dídac Busquets {Dídac Busquets Dblpjhxcfhf}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+Automated Negotiation for Package Delivery | Dave de Jonge {Dave de Jonge Dblpbbxbbaig}; Carles Sierra {Carles Sierra Dblpsxcarlessierra}

@@ -1,0 +1,28 @@
+person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:vlado-stankovski-dblpafxghh,Vlado Stankovski,,2,0,0,0,2017,2017,2017,6,1,high,one spelling of the name
+name:amit-warke-dblpcahxccdi,Amit Warke,,1,0,0,0,2017,2017,2017,9,0,high,one spelling of the name
+name:andrew-jones-dblpbfxgjbf,Andrew Jones,,1,0,0,0,2017,2017,2017,3,1,high,one spelling of the name
+name:dean-hildebrand-dblpfgxdaai,Dean Hildebrand,,1,0,0,0,2017,2017,2017,9,0,high,one spelling of the name
+name:dimitris-skourtis-dblpbbfxfjei,Dimitris Skourtis,,1,0,0,0,2017,2017,2017,9,0,high,one spelling of the name
+name:emiliano-casalicchio-dblpbaxcedi,Emiliano Casalicchio,,1,0,0,0,2017,2017,2017,1,3,high,one spelling of the name
+name:hanmei-luo-dblpcdixafjb,Hanmei Luo,,1,0,0,0,2017,2017,2017,4,2,high,one spelling of the name
+name:jernej-trnkoczy-dblpdbxdgdh,Jernej Trnkoczy,,1,0,0,0,2017,2017,2017,3,1,high,one spelling of the name
+name:kangjin-wang-dblpcahxdfee,Kangjin Wang,,1,0,0,0,2017,2017,2017,4,2,high,one spelling of the name
+name:lin-ma-dblphexdgai,Lin Ma,,1,0,0,0,2017,2017,2017,4,2,high,one spelling of the name
+name:lukas-rupprecht-dblpjbxjdca,Lukas Rupprecht,,1,0,0,0,2017,2017,2017,9,0,high,one spelling of the name
+name:matej-cigale-dblpbjexigjc,Matej Cigale,,1,0,0,0,2017,2017,2017,3,1,high,one spelling of the name
+name:ming-zhao-dblpzxmingzhaoc,Ming Zhao,,1,0,0,0,2017,2017,2017,9,0,high,one spelling of the name
+name:mohamed-mohamed-dblpiexijgd,Mohamed Mohamed,,1,0,0,0,2017,2017,2017,9,0,high,one spelling of the name
+name:nagapramod-mandagere-dblphixeihe,NagaPramod Mandagere,,1,0,0,0,2017,2017,2017,9,0,high,one spelling of the name
+name:polona-stefanic-dblpbjbxdfha,Polona Stefanic,,1,0,0,0,2017,2017,2017,3,1,high,one spelling of the name
+name:raju-rangaswami-dblpbdxejhh,Raju Rangaswami,,1,0,0,0,2017,2017,2017,9,0,high,one spelling of the name
+name:sandi-gec-dblpbjbxdfid,Sandi Gec,,1,0,0,0,2017,2017,2017,3,1,high,one spelling of the name
+name:uros-pascinski-dblpcahxdfec,Uros Pascinski,,1,0,0,0,2017,2017,2017,3,1,high,one spelling of the name
+name:vanessa-perciballi-dblpbjixheie,Vanessa Perciballi,,1,0,0,0,2017,2017,2017,1,3,high,one spelling of the name
+name:vasily-tarasov-dblphdxfhgj,Vasily Tarasov,,1,0,0,0,2017,2017,2017,9,0,high,one spelling of the name
+name:wenji-li-dblpfhxbgfg,Wenji Li,,1,0,0,0,2017,2017,2017,9,0,high,one spelling of the name
+name:ying-li-dblpccxbiaf,Ying Li,,1,0,0,0,2017,2017,2017,4,2,high,one spelling of the name
+name:yong-yang-dblpbbxdfh,Yong Yang,,1,0,0,0,2017,2017,2017,4,2,high,one spelling of the name
+name:alan-sill-dblpbddxcfea,Alan Sill,,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:justin-cappos,Justin Cappos,,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:sherif-abdelwahed-dblpaxsherifabdelwahed,Sherif Abdelwahed,,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"

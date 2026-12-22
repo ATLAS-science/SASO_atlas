@@ -1,0 +1,15 @@
+# All AWARE (AWARENESS) workshops, held together with SASO, at the same place, in the same week.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number, where known, is in the comment
+# year     year it took place
+# dates    the workshop's own day where known, else the days of the conference
+# place    city and country: the place of the conference that year
+# web      the page of the conference or of the proceedings
+# program  the file in data/programs/ with its papers ("" = not in yet)
+# checked  true when dates and papers were read in the proceedings or the programme
+# host     the conference it was held together with: always SASO (saso), so in the joint atlas
+#          its galaxy lies inside the SASO galaxy
+
+- {n: 1, year: 2011, dates: "October 3-7, 2011", place: "Ann Arbor, MI, USA", web: "https://dblp.org/db/conf/saso/", program: "aware2011.txt", checked: true, host: saso}   # 1st AWARE, with SASO 2011
+- {n: 2, year: 2012, dates: "September 10, 2012", place: "Lyon, France", web: "https://saso2012.univ-lyon1.fr/", program: "aware2012.txt", checked: true, host: saso}   # 2nd AWARE, with SASO 2012
+- {n: 3, year: 2013, dates: "September 13, 2013", place: "Philadelphia, PA, USA", web: "https://www.cs.drexel.edu/saso2013/", program: "aware2013.txt", checked: true, host: saso}   # 3rd AWARE, with SASO 2013

@@ -1,0 +1,24 @@
+# Settings of the ECOSOA atlas. The workshop was held only together with SASO, so it has no
+# repository of its own: it lives in the folder ecosoa/ of the SASO atlas, and its page is docs/ecosoa/
+# (build: ATLAS_SUB=ecosoa). Made by tools/import_workshops.py.
+id: ecosoa
+short: "ECOSOA"
+name: "International Workshop on Environment-Mediated Coordination in Self-Organizing and Self-Adaptive Systems"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/SASO_atlas
+site: https://zebozebo702.github.io/SASO_atlas/ecosoa/
+intro: >-
+  Every circle is a person who gave a paper or a talk at ECOSOA, the International Workshop on Environment-Mediated Coordination in Self-Organizing and Self-Adaptive Systems:
+  a one-time workshop on programs that work together by leaving marks in their surroundings, as ants do.
+  It was held together with SASO, the International Conference on Self-Adaptive and Self-Organizing
+  Systems, in 2008, and had its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The authors have the ids of dblp, the computer science bibliography, where dblp knows them.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the names of the session chairs.
+talks_note: >-
+  Keynotes and invited talks are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

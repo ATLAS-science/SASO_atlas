@@ -1,0 +1,24 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:carles-sierra-dblpsxcarlessierra, dblp: "s/CarlesSierra"}
+  - {id: name:dave-de-jonge-dblpbbxbbaig, dblp: "11/11086"}
+  - {id: name:david-sanderson-dblpdaxbahbf, dblp: "30/10715"}
+  - {id: name:david-w-williamson-dblpbcixfdje, dblp: "128/5394"}
+  - {id: name:didac-busquets-dblpjhxcfhf, dblp: "97/2575"}
+  - {id: name:donald-d-eisenstein-dblpjgxfaea, dblp: "96/5040"}
+  - {id: name:jeremy-pitt-dblppxjeremyvpitt, dblp: "p/JeremyVPitt"}
+  - {id: name:john-j-bartholdi-iii-dblpjhxcagd, dblp: "97/2063"}
+  - {id: name:loren-k-platzman-dblpahxcdaa, dblp: "07/2300"}
+  - {id: name:martin-treiber-dblpgcxgh, dblp: "62/67"}
+  - {id: name:russell-j-clark-dblpjbxdahayb, dblp: "91/3070-1"}
+  - {id: name:stefan-lammer-dblpfhxibje, dblp: "57/8194"}

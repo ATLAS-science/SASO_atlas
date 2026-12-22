@@ -1,0 +1,24 @@
+# Settings of the SEISMYC atlas. The workshop was held only together with SASO, so it has no
+# repository of its own: it lives in the folder seismyc/ of the SASO atlas, and its page is docs/seismyc/
+# (build: ATLAS_SUB=seismyc). Made by tools/import_workshops.py.
+id: seismyc
+short: "SEISMYC"
+name: "Workshop on Socio-Economics Inspiring Self-Managed Systems and Concepts"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/SASO_atlas
+site: https://zebozebo702.github.io/SASO_atlas/seismyc/
+intro: >-
+  Every circle is a person who gave a paper or a talk at SEISMYC, the Workshop on Socio-Economics Inspiring Self-Managed Systems and Concepts:
+  a one-time workshop on using ideas about people and markets in systems that manage themselves.
+  It was held together with SASO, the International Conference on Self-Adaptive and Self-Organizing
+  Systems, in 2010, and had its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The authors have the ids of dblp, the computer science bibliography, where dblp knows them.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programme (sessions, session chairs, keynotes).
+talks_note: >-
+  Keynotes and invited talks are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

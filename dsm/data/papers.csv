@@ -1,0 +1,28 @@
+edition,year,kind,title,people,session,programme
+1,2008,session,Networks for Self Management,,,dsm2008.txt
+1,2008,paper,WSN and P2P: A Self-Managing Marriage,Gustavo Gutierrez; Boris Mejías; Peter Van Roy; Diana Velasco; Juan Torres,Networks for Self Management,dsm2008.txt
+1,2008,paper,Self-Organizing Dynamic Ad Hoc Grids,Tariq Abdullah; Vassiliy Sokolov; Behnaz Pourebrahimi; Koen Bertels,Networks for Self Management,dsm2008.txt
+1,2008,paper,Decentralized Ranking in Large-Scale Overlay Networks,Alberto Montresor; Márk Jelasity; Özalp Babaoglu,Networks for Self Management,dsm2008.txt
+1,2008,paper,Small World Networks as (Semi)-Structured Overlay Networks,Felix Halim; Yongzheng Wu; Roland H. C. Yap,Networks for Self Management,dsm2008.txt
+1,2008,paper,A Self-Adaptable Network Topology for Ambient Intelligence,Boris Mejías; Alfredo Cádiz; Peter Van Roy; Kim Mens,Networks for Self Management,dsm2008.txt
+1,2008,session,Scheduling and Load Balancing,,,dsm2008.txt
+1,2008,paper,On the Feasibility of Decentralized Grid Scheduling,Marco Fiscato; Paolo Costa; Guillaume Pierre,Scheduling and Load Balancing,dsm2008.txt
+1,2008,paper,Self-Organizing Fair Job Scheduling among Mobile Devices,Karin Anna Hummel; Harald Meyer,Scheduling and Load Balancing,dsm2008.txt
+1,2008,paper,Using Global Information for Load Balancing in DHTs,Mikael Högqvist; Seif Haridi; Nico Kruber; Alexander Reinefeld; Thorsten Schütt,Scheduling and Load Balancing,dsm2008.txt
+1,2008,session,Social Networks and P2P,,,dsm2008.txt
+1,2008,paper,P2P Systems Meet Mobile Computing: A Community-Oriented Software Infrastructure for Mobile Social Applications,Cristian Borcea; Adriana Iamnitchi,Social Networks and P2P,dsm2008.txt
+1,2008,paper,nuBOINC: BOINC Extensions for Community Cycle Sharing,João Nuno de Oliveira e Silva; Luís Veiga; Paulo Ferreira,Social Networks and P2P,dsm2008.txt
+1,2008,paper,Market Formulation for Resources Allocation in an Ad-Hoc Grid,Behnaz Pourebrahimi; Luc Onana Alima; Koen Bertels,Social Networks and P2P,dsm2008.txt
+1,2008,session,System Design for Self Management,,,dsm2008.txt
+1,2008,paper,Distributed Control Loop Patterns for Managing Distributed Applications,Ahmad Al-Shishtawy; Joel Höglund; Konstantin Popov; Nikos Parlavantzas; Vladimir Vlassov; Per Brand,System Design for Self Management,dsm2008.txt
+1,2008,paper,"Practical Protocol Composition, Encapsulation and Sharing in Kompics",Cosmin Arad; Seif Haridi,System Design for Self Management,dsm2008.txt
+1,2008,paper,MyP2PWorld: Highly Reproducible Application-Level Emulation of P2P Systems,Roberto Roverso; Mohammad Al-Aggan; Amgad Naiem; Andreas Dahlstrom; Sameh El-Ansary; Mohammed El-Beltagy; Seif Haridi,System Design for Self Management,dsm2008.txt
+1,2008,paper,Design of Local-Rule Protocols for Large-Scale File-Sharing Networks,Edward G. Coffman Jr.; Andreas Constantinides,System Design for Self Management,dsm2008.txt
+2,2009,paper,Self-Adaptation in Large-Scale Systems: A Study on Structured Overlays across Multiple Datacenters,Thorsten Schütt; Alexander Reinefeld; Florian Schintke; Christian Hennig,,dsm2009.txt
+2,2009,paper,Towards Explicit Data Placement in Scalable Key/Value Stores,Mikael Högqvist; Stefan Plantikow,,dsm2009.txt
+2,2009,paper,From Mini-clouds to Cloud Computing,Boris Mejías; Peter Van Roy,,dsm2009.txt
+2,2009,paper,"Generic Self-Healing via Rejuvenation: Challenges, Status Quo, and Solutions",Artur Andrzejak,,dsm2009.txt
+2,2009,paper,Self-Distributing Software Updates through Epidemic Dissemination,Cosmin Arad; Tallat M. Shafaat; Seif Haridi,,dsm2009.txt
+2,2009,paper,Routing in the Watts and Strogatz Small World Networks Revisited,Felix Halim; Yongzheng Wu; Roland H. C. Yap,,dsm2009.txt
+2,2009,paper,Resource Management Middleware to Support Self Managing Wireless Sensor Networks,Pedro Javier del Cid; Nelson Matthys; Danny Hughes; Sam Michiels; Wouter Joosen,,dsm2009.txt
+2,2009,paper,Policy Based Self-Management in Distributed Environments,Lin Bao; Ahmad Al-Shishtawy; Vladimir Vlassov,,dsm2009.txt

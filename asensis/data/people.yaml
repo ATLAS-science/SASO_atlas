@@ -1,0 +1,42 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:akla-esso-tchao-dblpjbxbadhd, dblp: "91/10373"}
+  - {id: name:alberto-rosi-dblpfdxedac, dblp: "53/4302"}
+  - {id: name:alexis-morris-dblpecxdfbe, dblp: "42/3514"}
+  - {id: name:alois-ferscha-dblpfxaloisferscha, dblp: "f/AloisFerscha"}
+  - {id: name:andrea-guazzini-dblpahxbdbi, dblp: "07/1318"}
+  - {id: name:andrea-omicini-dblpoxandreaomicini, dblp: "o/AndreaOmicini"}
+  - {id: name:andreas-riener-dblpefxchcg, dblp: "45/2726"}
+  - {id: name:antonio-coronato-dblpefxdhca, dblp: "45/3720"}
+  - {id: name:bernhard-anzengruber-dblpbcbxadad, dblp: "121/0303"}
+  - {id: name:daniel-borkmann-dblpghxbadgj, dblp: "67/10369"}
+  - {id: name:emanuele-massaro-dblpjfxbagha, dblp: "95/10670"}
+  - {id: name:franco-zambonelli-dblpfexdbea, dblp: "54/3140"}
+  - {id: name:gabriella-castelli-dblpcaxeigd, dblp: "20/4863"}
+  - {id: name:giovanna-di-marzo-serugendo-dblpsxgdmserugendo, dblp: "s/GDMSerugendo"}
+  - {id: name:graeme-stevenson-dblpcbxehdj, dblp: "21/4739"}
+  - {id: name:jose-luis-fernandez-marquez-dblpgexccbd, dblp: "64/2213"}
+  - {id: name:juan-ye-dblphfxdfdd, dblp: "75/3533"}
+  - {id: name:marco-alberti-dblpdhxgfbe, dblp: "37/6514"}
+  - {id: name:marco-mamei-dblpjaxgfdc, dblp: "90/6532"}
+  - {id: name:matteo-casadei-dblpffxgeec, dblp: "55/6442"}
+  - {id: name:mihaela-ulieru-dblpigxgid, dblp: "86/683"}
+  - {id: name:mirko-viroli-dblpvxmirkoviroli, dblp: "v/MirkoViroli"}
+  - {id: name:mohamed-bakhouya-dblpdcxbace, dblp: "32/1024"}
+  - {id: name:sara-montagna-dblpcaxbacf, dblp: "20/1025"}
+  - {id: name:simon-dobson-dblpdxsimonadobson, dblp: "d/SimonADobson"}
+  - {id: name:stefan-rudolph-dblpdfxbahib, dblp: "35/10781"}
+  - {id: name:stefano-mariani-dblpgfxjgeyb, dblp: "65/964-1"}
+  - {id: name:thomas-schmittner-dblpbcixfeaa, dblp: "128/5400"}
+  - {id: name:vincenzo-de-florio-dblpefxbeje, dblp: "45/1494"}
+  - {id: name:william-ross-dblpefxheca, dblp: "45/7420"}

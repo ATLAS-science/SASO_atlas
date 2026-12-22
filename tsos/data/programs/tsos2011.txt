@@ -1,0 +1,8 @@
+# TSOS 2011 (workshop no. 2), held with SASO 2011
+# source: https://dblp.org/ (conf/saso/2011w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# front matter or no authors, left out: Workshop Message
+@keynote On Trust in the Foreground: Keynote Talk at the 2nd Workshop on Trustworthy Self-Organizing Systems (TSOS 2011) | Steve Marsh {Steve Marsh Dblpecxfhgf}
+Efficiency and Robustness Using Trusted Communities in a Trusted Desktop Grid | Yvonne Bernard {Yvonne Bernard Dblpfaxhjcd}; Lukas Klejnowski {Lukas Klejnowski Dblpbhxhjcd}; Emre Çakar {Emre Çakar Dblpfbxgde}; Jörg Hähner {Jörg Hähner Dblpejxefid}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+Exploration of Robust Features of Trust Across Multiple Social Networks | Zoheb Borbora {Zoheb Borbora Dblpedxjace}; Muhammad Aurangzeb Ahmad {Muhammad Aurangzeb Ahmad Dblpbgxhfga}; Karen Zita Haigh {Karen Zita Haigh Dblphxkarenzitahaigh}; Jaideep Srivastava {Jaideep Srivastava Dblpsxjaideepsrivastava}; Zhen Wen {Zhen Wen Dblpfdxfiii}
+Patterns to Measure and Utilize Trust in Multi-agent Systems | Gerrit Anders {Gerrit Anders Dblpebxbajec}; Jan-Philipp Steghöfer {Jan-Philipp Steghöfer Dblpbgxhbch}; Florian Siefert {Florian Siefert Dblpbbhxgada}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}
+The Neighbor-Trust Metric to Measure Reputation in Organic Computing Systems | Rolf Kiefhaber {Rolf Kiefhaber Dblpiaxihcf}; Stephan Hammer {Stephan Hammer Dblpeixdhhc}; Benjamin Savs {Benjamin Savs Dblpbcexidgj}; Julia Schmitt {Julia Schmitt Dblpijxjgej}; Michael Roth {Michael Roth Dblpgdxhgfyc}; Florian Kluge {Florian Kluge Dblpecxedai}; Elisabeth André {Elisabeth André Dblpaxeandre}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}

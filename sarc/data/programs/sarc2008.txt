@@ -1,0 +1,7 @@
+# SARC 2008 (workshop no. 1), held with SASO 2008
+# source: https://dblp.org/ (conf/saso/2008w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Fundamentals of Holonic Systems and Their Implications for Self-Adaptive and Self-Organizing Systems | Paul Valckenaers {Paul Valckenaers Dblpdgxeaji}; Hendrik Van Brussel {Hendrik Van Brussel Dblpbexchdf}; Tom Holvoet {Tom Holvoet Dblpbfxghhb}
+Self-Organization in Manufacturing Systems: Challenges and Opportunities | Paulo Leitão {Paulo Leitão Dblpjjxefji}
+How to Control Emergence of Behaviours in a | Massimo Cossentino {Massimo Cossentino Dblpcdxfiad}; Stéphane Galland {Stéphane Galland Dblpbfxfbae}; Nicolas Gaud {Nicolas Gaud Dblpfexeaag}; Vincent Hilaire {Vincent Hilaire Dblpgcxeafe}; Abderrafiaa Koukam {Abderrafiaa Koukam Dblpkxabderkoukam}
+Flexible Hierarchical Organisation of Role Based Agents | Emmanuel Adam {Emmanuel Adam Dblpfixgcaa}; Emmanuelle Grislin-Le Strugeon {Emmanuelle Grislin-Le Strugeon Dblpjbxcafc}; René Mandiau {René Mandiau Dblpmxrenemandiau}
+MAS and SOA: A Case Study Exploring Principles and Technologies to Support Self-Properties in Assembly Systems | Luis Ribeiro {Luis Ribeiro Dblpiixhgdfyb}; José Barata {José Barata Dblphhxdhdg}; Armando W. Colombo {Armando W. Colombo Dblpicxfihh}

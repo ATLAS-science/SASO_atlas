@@ -1,0 +1,7 @@
+# SASO^ST 2011, held with SASO 2011
+# source: https://dblp.org/ (conf/saso/2011w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# source: data/sources/workshop-papers.tsv (programme pages and tables of contents, read 2026-12-22)
+@keynote SocioAware Agents - Better Agents? | Frank Schweitzer
+Towards Secure User-Centric Networking: Service-Oriented and Decentralized Social Networks | Ingmar Baumgart {Ingmar Baumgart Dblpihxgija}; Fabian Hartmann {Fabian Hartmann Dblpbdxicib}
+Pervasive Middleware Goes Social: The SAPERE Approach | Gabriella Castelli {Gabriella Castelli Dblpcaxeigd}; Marco Mamei {Marco Mamei Dblpjaxgfdc}; Alberto Rosi {Alberto Rosi Dblpfdxedac}; Franco Zambonelli {Franco Zambonelli Dblpfexdbea}
+@keynote Modeling the Dynamics of Inter-Personal Interest Exchange | H. Van Dyke Parunak {H. Van Dyke Parunak Dblppxhvdparunak}

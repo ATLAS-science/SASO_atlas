@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andrea-bonomi-dblpchxgfag, dblp: "27/6506"}
+  - {id: name:andrew-yinger-dblpfgxhgdg, dblp: "56/7636"}
+  - {id: name:antonio-manzalini-dblpfixdbj, dblp: "58/319"}
+  - {id: name:brian-quanz-dblpiexdjgd, dblp: "84/3963"}
+  - {id: name:costas-tsatsoulis-dblpdgxjef, dblp: "36/945"}
+  - {id: name:danny-weyns-dblpwxdannyweyns, dblp: "w/DannyWeyns"}
+  - {id: name:edzard-hofig-dblpbjxfbjg, dblp: "19/5196"}
+  - {id: name:elizabeth-downs-dblpahxhbbe, dblp: "07/7114"}
+  - {id: name:emil-vassev-dblpvxemilvassev, dblp: "v/EmilVassev"}
+  - {id: name:fatma-mili-dblpjgxbfhg, dblp: "96/1576"}
+  - {id: name:giuseppe-vizzari-dblpbjxbgfa, dblp: "19/1650"}
+  - {id: name:james-clar-dblpgixdfid, dblp: "68/3583"}
+  - {id: name:john-meyer-dblpggxfji, dblp: "66/598"}
+  - {id: name:jono-podborseck-dblpadxdadc, dblp: "03/3032"}
+  - {id: name:mike-hinchey-dblphxmichaelghinchey, dblp: "h/MichaelGHinchey"}
+  - {id: name:nathan-degraaf-dblpccxdghj, dblp: "22/3679"}
+  - {id: name:paul-valckenaers-dblpdgxeaji, dblp: "36/4098"}
+  - {id: name:peter-h-deussen-dblpgdxggce, dblp: "63/6624"}
+  - {id: name:rainer-hilscher-dblpbbxeaff, dblp: "11/4055"}
+  - {id: name:renee-steiner-dblphexdgeh, dblp: "74/3647"}
+  - {id: name:robrecht-haesevoets-dblpjixejbg, dblp: "98/4916"}
+  - {id: name:rym-zalila-wenkstern-dblpgfxejaf, dblp: "65/4905"}
+  - {id: name:s-arunachalam-dblpefxbfbg, dblp: "45/1516"}
+  - {id: name:stefania-bandini-dblpbdxfcba, dblp: "13/5210"}
+  - {id: name:sven-a-brueckner-dblpbxsvenbrueckner, dblp: "b/SvenBrueckner"}
+  - {id: name:tom-holvoet-dblpbfxghhb, dblp: "15/6771"}
+  - {id: name:vito-acconci-dblpigxcaei, dblp: "86/2048"}
+  - {id: name:wouter-joosen-dblpbdxig, dblp: "13/86"}

@@ -1,0 +1,22 @@
+# SELFMAN 2008, held with SASO 2008
+# source: https://dblp.org/ (conf/saso/2008w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# source: data/sources/workshop-papers.tsv (programme pages and tables of contents, read 2026-12-22)
+@session Networks for Self Management | 
+WSN and P2P: A Self-Managing Marriage | Gustavo Gutierrez {Gustavo Gutierrez Dblpiaxggd}; Boris Mejías {Boris Mejías Dblpeexbfaj}; Peter Van Roy {Peter Van Roy Dblprxpvroy}; Diana Velasco {Diana Velasco Dblpgixhgdg}; Juan Torres {Juan Torres Dblpeixfdec}
+Self-Organizing Dynamic Ad Hoc Grids | Tariq Abdullah {Tariq Abdullah Dblpefxfggc}; Vassiliy Sokolov {Vassiliy Sokolov Dblpddxdifg}; Behnaz Pourebrahimi {Behnaz Pourebrahimi Dblpacxgac}; Koen Bertels {Koen Bertels Dblpiexcbji}
+Decentralized Ranking in Large-Scale Overlay Networks | Alberto Montresor {Alberto Montresor Dblpmxalbertomontresor}; Márk Jelasity {Márk Jelasity Dblpjjxgbi}; Özalp Babaoglu {Özalp Babaoglu Dblpbxobabaoglu}
+Small World Networks as (Semi)-Structured Overlay Networks | Felix Halim {Felix Halim Dblpdixgei}; Yongzheng Wu {Yongzheng Wu Dblpgbxjai}; Roland H. C. Yap {Roland H. C. Yap Dblpyxrolandhcyap}
+A Self-Adaptable Network Topology for Ambient Intelligence | Boris Mejías {Boris Mejías Dblpeexbfaj}; Alfredo Cádiz {Alfredo Cádiz Dblpidxcdaa}; Peter Van Roy {Peter Van Roy Dblprxpvroy}; Kim Mens {Kim Mens Dblpmxkimmens}
+@session Scheduling and Load Balancing | 
+On the Feasibility of Decentralized Grid Scheduling | Marco Fiscato {Marco Fiscato Dblpcixhgdg}; Paolo Costa {Paolo Costa Dblpehxgbbj}; Guillaume Pierre {Guillaume Pierre Dblpgdxggej}
+Self-Organizing Fair Job Scheduling among Mobile Devices | Karin Anna Hummel {Karin Anna Hummel Dblphxkarinannahummel}; Harald Meyer {Harald Meyer Dblpabxfiif}
+Using Global Information for Load Balancing in DHTs | Mikael Högqvist {Mikael Högqvist Dblpcixecbb}; Seif Haridi {Seif Haridi Dblphxseifharidi}; Nico Kruber {Nico Kruber Dblpcjxhfjc}; Alexander Reinefeld {Alexander Reinefeld Dblpddxcjae}; Thorsten Schütt {Thorsten Schütt Dblpcfxecce}
+@session Social Networks and P2P | 
+P2P Systems Meet Mobile Computing: A Community-Oriented Software Infrastructure for Mobile Social Applications | Cristian Borcea {Cristian Borcea Dblpgjxih}; Adriana Iamnitchi {Adriana Iamnitchi Dblpddxfjbg}
+nuBOINC: BOINC Extensions for Community Cycle Sharing | João Nuno de Oliveira e Silva {João Nuno de Oliveira e Silva Dblpbibxbjjf}; Luís Veiga {Luís Veiga Dblpvxluisveiga}; Paulo Ferreira {Paulo Ferreira Dblpfxpaulojpferreira}
+Market Formulation for Resources Allocation in an Ad-Hoc Grid | Behnaz Pourebrahimi {Behnaz Pourebrahimi Dblpacxgac}; Luc Onana Alima {Luc Onana Alima Dblpgaxdahh}; Koen Bertels {Koen Bertels Dblpiexcbji}
+@session System Design for Self Management | 
+Distributed Control Loop Patterns for Managing Distributed Applications | Ahmad Al-Shishtawy {Ahmad Al-Shishtawy Dblpjbxhfga}; Joel Höglund {Joel Höglund Dblpaixhgdg}; Konstantin Popov {Konstantin Popov Dblpbbxdgga}; Nikos Parlavantzas {Nikos Parlavantzas Dblphdxfebc}; Vladimir Vlassov {Vladimir Vlassov Dblpehxbdig}; Per Brand {Per Brand Dblpgfxfhbi}
+Practical Protocol Composition, Encapsulation and Sharing in Kompics | Cosmin Arad {Cosmin Arad Dblpjhxhgdf}; Seif Haridi {Seif Haridi Dblphxseifharidi}
+MyP2PWorld: Highly Reproducible Application-Level Emulation of P2P Systems | Roberto Roverso {Roberto Roverso Dblpehxhgdg}; Mohammad Al-Aggan {Mohammad Al-Aggan Dblpgaxbafig}; Amgad Naiem {Amgad Naiem Dblpcdxhgdg}; Andreas Dahlstrom {Andreas Dahlstrom Dblphaxhgdg}; Sameh El-Ansary {Sameh El-Ansary Dblpgdxceej}; Mohammed El-Beltagy {Mohammed El-Beltagy Dblpjaxejah}; Seif Haridi {Seif Haridi Dblphxseifharidi}
+Design of Local-Rule Protocols for Large-Scale File-Sharing Networks | Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}; Andreas Constantinides {Andreas Constantinides Dblpcexbhcc}

@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alan-sill-dblpbddxcfea, dblp: "133/2540"}
+  - {id: name:amit-warke-dblpcahxccdi, dblp: "207/2238"}
+  - {id: name:andrew-jones-dblpbfxgjbf, dblp: "15/6915"}
+  - {id: name:dean-hildebrand-dblpfgxdaai, dblp: "56/3008"}
+  - {id: name:dimitris-skourtis-dblpbbfxfjei, dblp: "115/5948"}
+  - {id: name:emiliano-casalicchio-dblpbaxcedi, dblp: "10/2438"}
+  - {id: name:hanmei-luo-dblpcdixafjb, dblp: "238/0591"}
+  - {id: name:jernej-trnkoczy-dblpdbxdgdh, dblp: "31/3637"}
+  - {id: name:kangjin-wang-dblpcahxdfee, dblp: "207/3544"}
+  - {id: name:lin-ma-dblphexdgai, dblp: "74/3608"}
+  - {id: name:lukas-rupprecht-dblpjbxjdca, dblp: "91/9320"}
+  - {id: name:matej-cigale-dblpbjexigjc, dblp: "194/8692"}
+  - {id: name:ming-zhao-dblpzxmingzhaoc, dblp: "z/MingZhao2"}
+  - {id: name:mohamed-mohamed-dblpiexijgd, dblp: "84/8963"}
+  - {id: name:nagapramod-mandagere-dblphixeihe, dblp: "78/4874"}
+  - {id: name:polona-stefanic-dblpbjbxdfha, dblp: "191/3570"}
+  - {id: name:raju-rangaswami-dblpbdxejhh, dblp: "13/4977"}
+  - {id: name:sandi-gec-dblpbjbxdfid, dblp: "191/3583"}
+  - {id: name:sherif-abdelwahed-dblpaxsherifabdelwahed, dblp: "a/SherifAbdelwahed"}
+  - {id: name:uros-pascinski-dblpcahxdfec, dblp: "207/3542"}
+  - {id: name:vanessa-perciballi-dblpbjixheie, dblp: "198/7484"}
+  - {id: name:vasily-tarasov-dblphdxfhgj, dblp: "73/5769"}
+  - {id: name:vlado-stankovski-dblpafxghh, dblp: "05/677"}
+  - {id: name:wenji-li-dblpfhxbgfg, dblp: "57/1656"}
+  - {id: name:ying-li-dblpccxbiaf, dblp: "22/1805"}
+  - {id: name:yong-yang-dblpbbxdfh, dblp: "11/357"}

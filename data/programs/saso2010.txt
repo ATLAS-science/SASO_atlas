@@ -1,0 +1,59 @@
+# SASO 2010
+# source: https://dblp.org/ (conf/saso/2010)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-22 against Crossref (https://api.crossref.org/, the IEEE records of the proceedings): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# programme: http://www.inf.u-szeged.hu/saso10/index.php?menu=technical_program (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 36 papers of the proceedings placed in their sessions, 4 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Tutorials | 
+@talk Parameters and Tuning Methods in Evolutionary Computing | Gusz Eiben {A. E. Eiben Dblpexaeeiben}
+@talk Self-Organizing Applications with Polyagents (SOAPa) | Sven Brueckner {Sven A. Brueckner Dblpbxsvenbrueckner}
+@session Keynotes | 
+@keynote Cooperation, Norms, and Conflict in Peer-to-Peer and Social Systems | Dirk Helbing
+@keynote Computing in a Dangerous World | Howard Shrobe {Howard E. Shrobe Dblpsxhowardeshrobe}
+@session Cloud Computing | Jerry Rolia {Jerry Rolia Dblprxjerryrolia}
+VCAE: A Virtualization and Consolidation Analysis Engine for Large Scale Data Centers | Haifeng Chen {Haifeng Chen Dblpaixfh}; Hui Kang {Hui Kang Dblpcexbcfi}; Guofei Jiang {Guofei Jiang Dblpehxeecc}; Kenji Yoshihira {Kenji Yoshihira Dblpdixegh}; Akhilesh Saxena {Akhilesh Saxena Dblpejxbjhg}
+Distributed Control for Small Customer Energy Demand Management | Vinayak V. Ranade {Vinayak V. Ranade Dblpcgxjaie}; Jacob Beal {Jacob Beal Dblpecxbjfd}
+Statistical Approaches to Predicting and Diagnosing Performance Problems in Component-Based Distributed Systems: An Experimental Evaluation | Sand Correa {Sand Correa Dblpibxdijg}; Renato Cerqueira {Renato Cerqueira Dblpbgfxdfih}
+@session Overlays and P2P | Ozalp Babaoglu {Özalp Babaoglu Dblpbxobabaoglu}
+Achieving Robust Self-Management for Large-Scale Distributed Applications | Ahmad Al-Shishtawy {Ahmad Al-Shishtawy Dblpjbxhfga}; Muhammad Asif Fayyaz {Muhammad Asif Fayyaz Dblpchxjaie}; Konstantin Popov {Konstantin Popov Dblpbbxdgga}; Vladimir Vlassov {Vladimir Vlassov Dblpehxbdig}
+Extracting Overlay Invariants of Distributed Systems for Autonomic System Management | Hanhuai Shan {Hanhuai Shan Dblpfixedc}; Guofei Jiang {Guofei Jiang Dblpehxeecc}; Kenji Yoshihira {Kenji Yoshihira Dblpdixegh}
+Distributed Creation and Adaptation of Random Scale-Free Overlay Networks | Ingo Scholtes {Ingo Scholtes Dblpsxingoscholtes}
+@session Robotics and Mechanics | 
+Self-Reconfiguration of Industrial Mobile Robots | Stefanie Angerer {Stefanie Angerer Dblpcixjaie}; Rob Pooley {Rob Pooley Dblphexehbe}; Ruth Aylett {Ruth Aylett Dblpaxruthaylett}
+Planning with Utility and State Trajectory Constraints in Self-Healing Automotive Systems | Benjamin Klöpper {Benjamin Klöpper Dblpccxgbdd}; Shinichi Honiden {Shinichi Honiden Dblpbbxcfcc}; Jan Meyer {Jan Meyer Dblphixgj}; Matthias Tichy {Matthias Tichy Dblpfcxhdd}
+Global Vs Local: A Comparison of Two Approaches to Perform Diagnosis in Networks of Mechatronic Agents | Luis Ribeiro {Luis Ribeiro Dblpiixhgdfyb}; José Barata {José Barata Dblphhxdhdg}; Bruno Alves {Bruno Alves Dblphixijcb}; João Ferreira {João Ferreira Dblpgcxbfcg}
+@session New Paradigms in Self-* | Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}
+Quantitative Emergence -- A Refined Approach Based on Divergence Measures | Dominik Fisch {Dominik Fisch Dblpfcxiadb}; Martin Jänicke {Martin Jänicke Dblpfcxibdh}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+Self Adaptation of Cooperation in Multi-agent Content Sharing Systems | Stuart M. Allen {Stuart M. Allen Dblpefxcfaa}; Matthew J. Chorley {Matthew J. Chorley Dblpbcexcfge}; Gualtiero Colombo {Gualtiero Colombo Dblpijxgejh}; Roger M. Whitaker {Roger M. Whitaker Dblpebxdgid}
+Self Organization in Coordination Systems Using a WordNet-Based Ontology | Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Sascia Virruso {Sascia Virruso Dblpdexjaie}; Ronaldo Menezes {Ronaldo Menezes Dblpbaxgcch}; Andrea Omicini {Andrea Omicini Dblpoxandreaomicini}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
+@session Sensors and Networks | Jacob Beal {Jacob Beal Dblpecxbjfd}
+Toward Physically-Adaptive Computing | Kenneth M. Zick {Kenneth M. Zick Dblphhxhhif}; John P. Hayes {John P. Hayes Dblpjcxcgci}
+Self-Configuring Sensors for Uncharted Environments | Norman Salazar {Norman Salazar Dblpjgxdjej}; Juan A. Rodríguez-Aguilar {Juan A. Rodríguez-Aguilar Dblpaexgdec}; Josep Lluís Arcos {Josep Lluís Arcos Dblpjexdfhj}
+ASH: Tackling Node Mobility in Large-Scale Networks | Andrei Pruteanu {Andrei Pruteanu Dblpddxjaie}; Stefan Dulman {Stefan Dulman Dblpgexihf}; Koen Langendoen {Koen Langendoen Dblplxkoenlangendoen}
+@session Agents | Sven Brueckner {Sven A. Brueckner Dblpbxsvenbrueckner}
+Decentralized Real-Time Control of Water Distribution Networks Using Self-Organizing Multi-agent Systems | Florian Dötsch {Florian Dötsch Dblpdaxjaie}; Jörg Denzinger {Jörg Denzinger Dblpdxjdenzinger}; Holger Kasinger {Holger Kasinger Dblpggxfegg}; Bernhard Bauer {Bernhard Bauer Dblpbxbernhardbauer}
+Designing Comprehensible Self-Organising Systems | Nicolas Höning {Nicolas Höning Dblpcbxehdf}; Han La Poutré {Han La Poutré Dblplxjohannesalapoutre}
+Incremental Social Learning Applied to a Decentralized Decision-Making Mechanism: Collective Learning Made Faster | Marco Antonio Montes de Oca {Marco Antonio Montes de Oca Dblpaexbgjc}; Thomas Stützle {Thomas Stützle Dblpgbxgidg}; Mauro Birattari {Mauro Birattari Dblpgcxgejj}; Marco Dorigo {Marco Dorigo Dblpdxmarcodorigo}
+@session Social Computing | David Hales {David Hales Dblpjexeceg}
+Optimal Decentralized Formation of k-Member Partnerships | Anna Chmielowiec {Anna Chmielowiec Dblpbcxfggg}; Maarten van Steen {Maarten van Steen Dblpsxmaartenvansteen}
+Runtime Behavior Monitoring and Self-Adaptation in Service-Oriented Systems | Harald Psaier {Harald Psaier Dblpibxhhfc}; Lukasz Juszczyk {Lukasz Juszczyk Dblpjdxgea}; Florian Skopik {Florian Skopik Dblpcjxdbcf}; Daniel Schall {Daniel Schall Dblpbbxbbcd}; Schahram Dustdar {Schahram Dustdar Dblpdxsdustdar}
+@session Distributed Algorithms | Gul Agha {Gul A. Agha Dblpaxgulaagha}
+Distributed Generalized Graph Coloring | Juha-Matti Koljonen {Juha-Matti Koljonen Dblpahxhcbd}; Mikko Alava {Mikko Alava Dblpjgxfgai}; Matti Peltomäki {Matti Peltomäki Dblpcexhcai}; Olav Tirkkonen {Olav Tirkkonen Dblpfexdag}
+A Machine Learning Approach to Performance Prediction of Total Order Broadcast Protocols | Maria Couceiro {Maria Couceiro Dblpdfxhghc}; Paolo Romano {Paolo Romano Dblprxpaoloromanoa}; Luís E. T. Rodrigues {Luís E. T. Rodrigues Dblprxlrodrigues}
+@session Software Adaptation | 
+A Software Engineering Guideline for Self-Organizing Resource-Flow Systems | Hella Seebach {Hella Seebach Dblpcccxaeea}; Florian Nafz {Florian Nafz Dblpejxdjag}; Jan-Philipp Steghöfer {Jan-Philipp Steghöfer Dblpbgxhbch}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}
+Ontology-Based Security Adaptation at Run-Time | Antti Evesti {Antti Evesti Dblpjgxeced}; Eila Ovaska {Eila Ovaska Dblpgdxhdfd}
+Taxonomy-Driven Adaptation of Multi-layer Applications Using Templates | Razvan Popescu {Razvan Popescu Dblpdhxdjeg}; Athanasios Staikopoulos {Athanasios Staikopoulos Dblphjxfgfi}; Peng Liu {Peng Liu Dblpcbxgbcbybb}; Antonio Brogi {Antonio Brogi Dblpbxantoniobrogi}; Siobhán Clarke {Siobhán Clarke Dblpcxsclarke}
+@session Poster introductions | Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}
+Experience Report in Developing and Applying a Method for Self-Organisation to Agile Manufacturing | Giovanna Di Marzo Serugendo {Giovanna Di Marzo Serugendo Dblpsxgdmserugendo}; Regina Frei {Regina Frei Dblpdhxfgbc}
+Applying Swarm Intelligence Algorithms for Dynamic Load Balancing to a Cloud Based Call Center | Vesna Sesum-Cavic {Vesna Sesum-Cavic Dblpebxehhf}; Eva Kühn {Eva Kühn Dblpkxevakuhn}
+A Decentralized Approach for Detecting Dynamically Changing Diffuse Event Sources in Noisy WSN Environments | Jose Luis Fernandez-Marquez {Jose Luis Fernandez-Marquez Dblpgexccbd}; Josep Lluís Arcos {Josep Lluís Arcos Dblpjexdfhj}; Giovanna Di Marzo Serugendo {Giovanna Di Marzo Serugendo Dblpsxgdmserugendo}
+Evolvability in Evolutionary Robotics: Evolving the Genotype-Phenotype Mapping | Lukas König {Lukas König Dblpgbxhbbi}; Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}
+Agent-Based Approach for Network Allocation Problems | Antoine Nongaillard {Antoine Nongaillard Dblpgexcach}; Philippe Mathieu {Philippe Mathieu Dblpcgxegji}
+Self-Adaptive Resource Allocation in Open Distributed Systems | Xinghui Zhao {Xinghui Zhao Dblpdixfiec}; Nadeem Jamali {Nadeem Jamali Dblpjdxcjgg}
+A Self-Tuning Protocol for Optimal Bandwidth Allocation in Wireless Networks | András Faragó {András Faragó Dblpgixedjd}; Dung T. Tran {Dung T. Tran Dblpidxcbag}
+A Decentralised Architecture for Multi-objective Autonomic Management | Sylvain Frey {Sylvain Frey Dblpdcxjaie}; Philippe Lalanda {Philippe Lalanda Dblpdexefab}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
+Towards a Stem Architecture Description Language for Self-Adaptive Systems | Antinisca Di Marco {Antinisca Di Marco Dblpmxantiniscadimarco}; Francesco Gallo {Francesco Gallo Dblpafxejfa}; Paola Inverardi {Paola Inverardi Dblpixpaolainverardi}; Rodolfo Ippoliti {Rodolfo Ippoliti Dblpbhxidie}
+Swarming Pattern Analysis to Identify IED Threat | Sven Brueckner {Sven A. Brueckner Dblpbxsvenbrueckner}; Steve Brophy {Steve Brophy Dblpgixjgh}; Elizabeth Downs {Elizabeth Downs Dblpahxhbbe}
+Self-Organized Routing for Unstructured Peer-to-Peer Networks | Frederic Armetta {Frederic Armetta Dblpfexgjig}; Mohammed Haddad {Mohammed Haddad Dblpgcxhcge}; Salima Hassas {Salima Hassas Dblpdixchej}; Hamamache Kheddouci {Hamamache Kheddouci Dblpjjxggfa}

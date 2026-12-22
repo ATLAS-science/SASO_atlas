@@ -1,0 +1,85 @@
+# SASO 2008
+# source: https://dblp.org/ (conf/saso/2008)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-22 against Crossref (https://api.crossref.org/, the IEEE records of the proceedings): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# programme: https://www.proceedings.com/content/004/004184webtoc.pdf (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 44 papers of the proceedings placed in their sessions, 0 talks only in the programme, 19 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   Sessions from the table of contents of the proceedings; the session chairs are not named there.
+@session Invited talks | 
+@invited Universal Patterns of Collective Motion from Minimal Models of Flocking | Tamás Vicsek {Tamás Vicsek Dblphjxbgca}
+@invited When Will the Internet Monitor and Manage Itself? | Scott Kirkpatrick {Scott Kirkpatrick Dblpdjxfbjc}
+@session Self-Organization in P2P and Robotics | 
+PeerCube: A Hypercube-Based P2P Overlay Robust against Collusion and Churn | Emmanuelle Anceaume {Emmanuelle Anceaume Dblpaxemmanuelleanceaume}; Romaric Ludinard {Romaric Ludinard Dblpdexgabh}; Aina Ravoaja {Aina Ravoaja Dblpedxdedb}; Francisco Vilar Brasileiro {Francisco Vilar Brasileiro Dblpbxfranciscovilarbrasileiro}
+Awareness-Driven Phase Transitions in Very Large Scale Distributed Systems | Ingo Scholtes {Ingo Scholtes Dblpsxingoscholtes}; Jean Botev {Jean Botev Dblpfdxdcjf}; Alexander Höhfeld {Alexander Höhfeld Dblpgbxdbcf}; Hermann Schloss {Hermann Schloss Dblpcexgiae}; Markus Esch {Markus Esch Dblpfhxehga}
+A Robust Audit Mechanism to Prevent Malicious Behaviors in Multi-robot Systems | MyungJoo Ham {MyungJoo Ham Dblpejxghbf}; Gul A. Agha {Gul A. Agha Dblpaxgulaagha}
+RFID-based Communications for a Self-Organising Robot Swarm | Tanel Tammet {Tanel Tammet Dblptxtaneltammet}; Jüri Vain {Jüri Vain Dblpejxfbge}; Andres Puusepp {Andres Puusepp Dblpjcxcdih}; Enar Reilent {Enar Reilent Dblpfexccdb}; Alar Kuusik {Alar Kuusik Dblpgcxfcce}
+@session Self-Organization in Robotics and Power Management | 
+Model-Based Analysis of Autonomous Self-Adaptive Cooperating Robots | Prasanta Bose {Prasanta Bose Dblpdaxfcg}; Mark Quilling {Mark Quilling Dblpffxcgfg}
+A Simulator for Self-Adaptive Energy Demand Management | Ying Guo {Ying Guo Dblpbcxbcaiyb}; Rongxin Li {Rongxin Li Dblpbgxfgca}; Geoff Poulton {Geoff Poulton Dblpbhxegaa}; Astrid Zeman {Astrid Zeman Dblpiaxfccc}
+Bottom-Up Self-Organization of Unpredictable Demand and Supply under Decentralized Power Management | Horst F. Wedde {Horst F. Wedde Dblpwxhorstwedde}; Sebastian Lehnhoff {Sebastian Lehnhoff Dblpddxefab}; Christian Rehtanz {Christian Rehtanz Dblpcjxfijh}; Olav Krause {Olav Krause Dblpcgxbfjf}
+Adaptive Control of Distributed Energy Management: A Comparative Study | Astrid Zeman {Astrid Zeman Dblpiaxfccc}; Mikhail Prokopenko {Mikhail Prokopenko Dblpcdxffdg}; Ying Guo {Ying Guo Dblpbcxbcaiyb}; Rongxin Li {Rongxin Li Dblpbgxfgca}
+@session Self-Organization in Resource Allocation | 
+Designing Self-Organization for Evolvable Assembly Systems | Regina Frei {Regina Frei Dblpdhxfgbc}; Giovanna Di Marzo Serugendo {Giovanna Di Marzo Serugendo Dblpsxgdmserugendo}; José Barata {José Barata Dblphhxdhdg}
+Self-Regulation in Self-Organising Multi-agent Systems for Adaptive and Intelligent Manufacturing Control | Gaël Clair {Gaël Clair Dblpabxgfif}; Elsy Kaddoum {Elsy Kaddoum Dblpfexccjc}; Marie-Pierre Gleizes {Marie-Pierre Gleizes Dblpecxdcce}; Gauthier Picard {Gauthier Picard Dblpddxdgdh}
+The Influence of Memory in a Threshold Model for Distributed Task Assignment | Harry Goldingay {Harry Goldingay Dblpaexcjbi}; Jort van Mourik {Jort van Mourik Dblpbcxbihc}
+@session Self-Organization in Resource Allocation II | 
+Towards Desynchronization of Multi-hop Topologies | Julius Degesys {Julius Degesys Dblpbbxdhdf}; Radhika Nagpal {Radhika Nagpal Dblpiexfgdh}
+The Meaning of Semiochemicals to the Design of Self-Organizing Systems | Holger Kasinger {Holger Kasinger Dblpggxfegg}; Bernhard Bauer {Bernhard Bauer Dblpbxbernhardbauer}; Jörg Denzinger {Jörg Denzinger Dblpdxjdenzinger}
+A Self-Organization Model for Complex Computing and Communication Systems | Dan C. Marinescu {Dan C. Marinescu Dblpmxdancristianmarinescu}; John P. Morrison {John P. Morrison Dblpfgxdhcf}; Chen Yu {Chen Yu Dblpjixeidjyf}; Christoffer Norvik {Christoffer Norvik Dblpggxeffe}; Howard Jay Siegel {Howard Jay Siegel Dblpsxhowardjaysiegel}
+@session Self-Adaptation in Networks | 
+An Infection-Based Mechanism for Self-Adaptation in Multi-agent Complex Networks | Norman Salazar {Norman Salazar Dblpjgxdjej}; Juan A. Rodríguez-Aguilar {Juan A. Rodríguez-Aguilar Dblpaexgdec}; Josep Lluís Arcos {Josep Lluís Arcos Dblpjexdfhj}
+Autonomic Request Management Algorithms for Geographically Distributed Internet-Based Systems | Mauro Andreolini {Mauro Andreolini Dblpaxmauroandreolini}; Sara Casolari {Sara Casolari Dblpcxsaracasolari}; Michele Colajanni {Michele Colajanni Dblpcxmichelecolajanni}
+Evolution of Adaptive Population Control in Multi-agent Systems | Benjamin E. Beckmann {Benjamin E. Beckmann Dblpjexfdfi}; Philip K. McKinley {Philip K. McKinley Dblpmxphilipkmckinley}
+A Framework for Self-Protecting Cryptographic Key Management | Anne V. D. M. Kayem {Anne V. D. M. Kayem Dblpeixgjgd}; Patrick Martin {Patrick Martin Dblpmxpatrickmartin}; Selim G. Akl {Selim G. Akl Dblpaxsgakl}; Wendy Powley {Wendy Powley Dblpgexfdgd}
+@session Self-Adaptation in Middleware | 
+Empirical Characterization of Discretization Error in Gradient-Based Algorithms | Jonathan Bachrach {Jonathan Bachrach Dblpjcxcaij}; Jacob Beal {Jacob Beal Dblpecxbjfd}; Joshua Horowitz {Joshua Horowitz Dblpghxggea}; Dany Qumsiyeh {Dany Qumsiyeh Dblpghxf}
+Applying Self-Organizing Coordination to Emergent Tuple Organization in Distributed Networks | Matteo Casadei {Matteo Casadei Dblpffxgeec}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
+Leveraging Organizational Guidance Policies with Learning to Self-Tune Multiagent Systems | Scott J. Harmon {Scott J. Harmon Dblpeexbaef}; Scott A. DeLoach {Scott A. DeLoach Dblpdxscottadeloach}; Robby {Robby Dblpjixehaa}; Doina Caragea {Doina Caragea Dblpeaxcaji}
+A Specification and Construction Paradigm for Organic Computing Systems | Matthias Güdemann {Matthias Güdemann Dblpfgxbibh}; Florian Nafz {Florian Nafz Dblpejxdjag}; Frank Ortmeier {Frank Ortmeier Dblpgexbfhj}; Hella Seebach {Hella Seebach Dblpcccxaeea}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}
+@session Self-Adaptation in Middleware II | 
+Semantic Web Based Self-Management for a Pervasive Service Middleware | Weishan Zhang {Weishan Zhang Dblpzxweishanzhang}; Klaus Marius Hansen {Klaus Marius Hansen Dblpabxebhd}
+Autonomous Management in Virtual-Machine-Based Resource Providers | Fernando Rodríguez-Haro {Fernando Rodríguez-Haro Dblpefxfbgf}; Felix Freitag {Felix Freitag Dblpdfxdaej}; Leandro Navarro {Leandro Navarro Dblpnxlnavarrom}
+Incorporating Historic Knowledge into a Communication Library for Self-Optimizing High Performance Computing Applications | Saber Feki {Saber Feki Dblpfcxjbg}; Edgar Gabriel {Edgar Gabriel Dblpfhxdjcf}
+@session Self-Adaptation in Middleware III | 
+A Framework for Self-Healing Device Drivers | Hiroo Ishikawa {Hiroo Ishikawa Dblpcexbgea}; Alexandre Courbot {Alexandre Courbot Dblpjfxebij}; Tatsuo Nakajima {Tatsuo Nakajima Dblphhxgjhj}
+Towards Self-Managed Executable Petri Nets | Klaus Marius Hansen {Klaus Marius Hansen Dblpabxebhd}; Weishan Zhang {Weishan Zhang Dblpzxweishanzhang}; Mads Ingstrup {Mads Ingstrup Dblpcjxbedg}
+Application of Self Controlling Software Approach to Reactive Tabu Search | Nilgün Fescioglu-Ünver {Nilgün Fescioglu-Ünver Dblpbexdibe}; Mieczyslaw M. Kokar {Mieczyslaw M. Kokar Dblpbcxefjj}
+@session Self-Organization in Networks | 
+Wanderer between the Worlds - Self-Organized Network Stability in Attack and Random Failure Scenarios | Katharina A. Zweig {Katharina A. Zweig Dblplxkatharinaannalehmann}; Karin Zimmermann {Karin Zimmermann Dblpgfxeijf}
+Slime Mold Inspired Protocol for Wireless Sensor Networks | Ke Li {Ke Li Dblphfxggch}; Kyle Thomas {Kyle Thomas Dblphfxeaaj}; Louis F. Rossi {Louis F. Rossi Dblpdhxbbig}; Chien-Chung Shen {Chien-Chung Shen Dblpjjxeag}
+Self-Organized Synchronization in Wireless Network | Jiang Yu {Jiang Yu Dblpddxcfhi}; Olav Tirkkonen {Olav Tirkkonen Dblpfexdag}
+On a Self-Organizing MANET Event Routing Architecture with Causal Dependency Awareness | Guanhong Pei {Guanhong Pei Dblpdhxbfjb}; Binoy Ravindran {Binoy Ravindran Dblpgbxcjif}; E. Douglas Jensen {E. Douglas Jensen Dblpjcxchhh}
+@session Self-Organization in Wireless Sensor Networks | 
+Reaction-Diffusion Based Topology Self-Organization for Periodic Data Gathering in Wireless Sensor Networks | Naoki Wakamiya {Naoki Wakamiya Dblpdexccgj}; Katsuya Hyodo {Katsuya Hyodo Dblpigxcfbe}; Masayuki Murata {Masayuki Murata Dblpjjxeajcyb}
+Landmarks Selection Algorithm for Wireless Sensor Networks | Sergey Baskakov {Sergey Baskakov Dblphexfehg}
+Scalable and Efficient Graph Colouring in 3 Dimensions Using Emergence Engineering Principles | Richard Anthony {Richard Anthony Dblpbixcfac}
+Self-Adaptive Dissemination of Data in Dynamic Sensor Networks | David J. Dorsey {David J. Dorsey Dblpgdxbabbj}; Bjorn Jay Carandang {Bjorn Jay Carandang Dblphjxfiad}; Moshe Kam {Moshe Kam Dblpdbxgefa}; Chris Gaughan {Chris Gaughan Dblphcxbdfh}
+@session Self-Organization and Timing | 
+Self-Organizing Sleep-Wake Sensor Systems | Kyung Joon Kwak {Kyung Joon Kwak Dblpjgxcdff}; Yuliy M. Baryshnikov {Yuliy M. Baryshnikov Dblpefxda}; Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}
+Firefly-Inspired Synchronization for Improved Dynamic Pricing in Online Markets | Janyl Jumadinova {Janyl Jumadinova Dblphfxchhb}; Prithviraj Dasgupta {Prithviraj Dasgupta Dblpdxprithvirajdasgupta}
+Decentralised Progressive Signal Systems for Organic Traffic Control | Sven Tomforde {Sven Tomforde Dblpfixdiab}; Holger Prothmann {Holger Prothmann Dblpbcxbbej}; Fabian Rochner {Fabian Rochner Dblpigxdcfj}; Jürgen Branke {Jürgen Branke Dblphfxdbhb}; Jörg Hähner {Jörg Hähner Dblpejxefid}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}; Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}
+@session Analysis of Self-Organization | 
+Using Equation-Free Macroscopic Analysis for Studying Self-Organising Emergent Solutions | Giovanni Samaey {Giovanni Samaey Dblpeaxjii}; Tom Holvoet {Tom Holvoet Dblpbfxghhb}; Tom De Wolf {Tom De Wolf Dblphjxdgca}
+A Tale of two Wells: Noise-Induced Adaptiveness in Self-Organized Systems | Bernd Meyer {Bernd Meyer Dblpfixbhgjyb}
+An Emergent System for Self-Aligning and Self-Organizing Shape Primitives | Linge Bai {Linge Bai Dblphcxfife}; Manolya Eyiyurekli {Manolya Eyiyurekli Dblpddxbhgc}; David E. Breen {David E. Breen Dblpdjxbhia}
+@session Posters |
+Action Generation Model for Multiple Tasks Based on the Ecological Approach | Manabu Gouko {Manabu Gouko Dblpfexedia}; Koji Ito {Koji Ito Dblphexbgah}
+Self-Organization of Creole Community in Spatial Language Dynamics | Makoto Nakamura {Makoto Nakamura Dblpaexedi}; Takashi Hashimoto {Takashi Hashimoto Dblpghxfdgh}; Satoshi Tojo {Satoshi Tojo Dblpcdxdhae}
+Self Adaptive Coalitions in Multiagent Systems | Guido Boella {Guido Boella Dblpfdxggae}; Leendert W. N. van der Torre {Leendert W. N. van der Torre Dblptxleendertwnvandertorre}; Serena Villata {Serena Villata Dblpiexfaaj}
+Turning with the Others: Novel Transitions in an SPP Model with Coupling of Accelerations | Peter Szabó {Peter Szabó Dblpffxdcff}; Máté Nagy {Máté Nagy Dblpijxbjdcyb}; Tamás Vicsek {Tamás Vicsek Dblphjxbgca}
+Evaporation as a Self-Adaptation Mechanism for PSO | Jose Luis Fernandez-Marquez {Jose Luis Fernandez-Marquez Dblpgexccbd}; Josep Lluís Arcos {Josep Lluís Arcos Dblpjexdfhj}
+A Stigmergy-Based Model for Solving Cooperative Pursuit-Evasion Games in Unknown Environments | Li Fan {Li Fan Dblpfhxdajj}; Prithviraj Dasgupta {Prithviraj Dasgupta Dblpdxprithvirajdasgupta}
+Modelling Self-Adaptivity: A Goal-Oriented Approach | Mirko Morandini {Mirko Morandini Dblpcaxfebj}; Loris Penserini {Loris Penserini Dblppxlorispenserini}; Anna Perini {Anna Perini Dblpbgxehfe}
+Towards Seamless Adaptation: An Agent-Oriented Approach | Nauman A. Qureshi {Nauman A. Qureshi Dblpgbxbbfc}; Anna Perini {Anna Perini Dblpbgxehfe}
+An Emergent Self-Adapting Behavior Model for NASA Swarm-Based Exploration Missions | Emil Vassev {Emil Vassev Dblpvxemilvassev}; Mike Hinchey {Michael G. Hinchey Dblphxmichaelghinchey}
+Autonomic Resource Management through Self-Organising Agent Communities | Mariusz Jacyno {Mariusz Jacyno Dblpfhxefci}; Seth Bullock {Seth Bullock Dblpfaxeegj}; Terry R. Payne {Terry R. Payne Dblppxterryrpayne}; Nicholas Geard {Nicholas Geard Dblpgixgdfd}; Michael Luck {Michael Luck Dblpajxggeb}
+Adaptivity within an Organizational Development Framework | Loris Penserini {Loris Penserini Dblppxlorispenserini}; Huib Aldewereld {Huib Aldewereld Dblpbgxecad}; Frank Dignum {Frank Dignum Dblpdxfrankdignum}; Virginia Dignum {Virginia Dignum Dblpdxvdignum}
+Self-Adaptive Recommendation Systems: Models and Experimental Analysis | Luca Becchetti {Luca Becchetti Dblpbxlucabecchetti}; Ugo Maria Colesanti {Ugo Maria Colesanti Dblphcxddae}; Alberto Marchetti-Spaccamela {Alberto Marchetti-Spaccamela Dblpmxalbertomarchettispaccamela}; Andrea Vitaletti {Andrea Vitaletti Dblpvxandreavitaletti}
+Self-* Programming: Run-Time Parallel Control Search for Reflection Box | Olga Brukman {Olga Brukman Dblphgxcac}; Shlomi Dolev {Shlomi Dolev Dblpdxshlomidolev}
+Learning to Enhance Dependability of Information Systems | Marco Domenico Aime {Marco Domenico Aime Dblpbgxgibd}; Andrea S. Atzeni {Andrea S. Atzeni Dblpfgxcbag}; Paolo Carlo Pomi {Paolo Carlo Pomi Dblpeixfjd}
+A CA-Based Self-Organized Illumination Facility | Stefania Bandini {Stefania Bandini Dblpbdxfcba}; Andrea Bonomi {Andrea Bonomi Dblpchxgfag}; Giuseppe Vizzari {Giuseppe Vizzari Dblpbjxbgfa}; Vito Acconci {Vito Acconci Dblpigxcaei}; Nathan DeGraaf {Nathan DeGraaf Dblpccxdghj}; Jono Podborseck {Jono Podborseck Dblpadxdadc}; James Clar {James Clar Dblpgixdfid}
+Load Shifting Agents for Automated Demand Side Management in Micro Energy Grids | Matthias Deindl {Matthias Deindl Dblpeaxgged}; Carsten Block {Carsten Block Dblpiexdgb}; Rustam M. Vahidov {Rustam M. Vahidov Dblpbixggdf}; Dirk Neumann {Dirk Neumann Dblpjaxbeab}
+Self-Aggregation Techniques for Load Balancing in Distributed Systems | Elisabetta Di Nitto {Elisabetta Di Nitto Dblphgxegdf}; Daniel J. Dubois {Daniel J. Dubois Dblpgjxhhfj}; Raffaela Mirandola {Raffaela Mirandola Dblpiaxbjb}; Fabrice Saffre {Fabrice Saffre Dblpdixgjig}; Richard Tateson {Richard Tateson Dblpfixgefd}
+Flexible and Robust Run-Time Configuration for Self-Managing Systems | Richard John Anthony {Richard John Anthony Dblpaexdacj}; Mariusz Pelc {Mariusz Pelc Dblpdgxcaae}; Paul Ward {Paul Ward Dblpjexffij}; James Hawthorne {James Hawthorne Dblpifxbfab}
+Security Issues in Small World Network Routing | Felix Halim {Felix Halim Dblpdixgei}; Yongzheng Wu {Yongzheng Wu Dblpgbxjai}; Roland H. C. Yap {Roland H. C. Yap Dblpyxrolandhcyap}

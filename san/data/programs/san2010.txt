@@ -1,0 +1,8 @@
+# SAN 2010, held with SASO 2010
+# source: https://dblp.org/ (conf/saso/2010w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Distributed and Centralized Task Allocation: When and Where to Use Them | Johannes van der Horst {Johannes van der Horst Dblpeexjgig}; Jason Noble {Jason Noble Dblpcgxcafc}
+Self-Adaptation Applied to Peer-Set Maintenance in Chord via a Generic Autonomic Management Framework | Markus Tauber {Markus Tauber Dblpfgxicgb}; Graham N. C. Kirby {Graham N. C. Kirby Dblpkxgnckirby}; Alan Dearle {Alan Dearle Dblpdxalandearle}
+Self-configuration of Wireless Access Points Based on Mechanisms of Biological Development and Evolution | Kei Ohnishi {Kei Ohnishi Dblpghxebhg}; Kazuya Tsukamoto {Kazuya Tsukamoto Dblpcaxfhdh}; Shigeru Kashihara {Shigeru Kashihara Dblphfxbadg}; Yuji Oie {Yuji Oie Dblpbcxdiai}
+A Generic Architecture for Restricted On-line Learning of Network Protocol Parameters | Björn Hurling {Björn Hurling Dblpbaxijce}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+Practical Online Network Stack Evolution | Pierre Imai {Pierre Imai Dblpcaxgjbh}; Christian F. Tschudin {Christian F. Tschudin Dblpefxfhch}
+Comparing Configurable Parameters of Swarm Intelligence Algorithms for Dynamic Load Balancing | Vesna Sesum-Cavic {Vesna Sesum-Cavic Dblpebxehhf}; Eva Kühn {Eva Kühn Dblpkxevakuhn}

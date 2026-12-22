@@ -1,0 +1,295 @@
+{
+ "year": 2019,
+ "source": "https://icac2019.cs.umu.se/program/conference-program/",
+ "read": "2026-12-22",
+ "note": "Keynotes, industry talk and panel were shared with ICAC 2019.",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Blockchain Technology: Practical P2P Computing (Tutorial)",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "Probabilistic Graphical Models and Their Inferences (Tutorial)",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "How to Build Emergent Software Systems (Tutorial)",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "Best Practices for Time Series Forecasting (Tutorial)",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "Performance Benchmarking of Infrastructure-as-a-Service (IaaS) Clouds with Cloud WorkBench (Tutorial)",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "Resource Constrained Self-Aware Cyber-Physical Systems (Tutorial)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Capacity Efficiency in the Cloud",
+     "authors": [
+      "Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Runtime Modelling",
+   "chairs": [
+    "Sven Tomforde {Sven Tomforde Dblpfixdiab}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Planning as Optimization: Dynamically Discovering Optimal Configurations for Runtime Situations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Knowledge Base K Models to Support Trade-Offs for Self-Adaptation using Markov Processes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generic Adaptive Monitoring Based on Executed Architecture Runtime Model Queries and Events",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Sensing, Learning, and Adaptation",
+   "chairs": [
+    "David W. King {David W. King Dblpcbcxfgbd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adaptive Fault Detection Exploiting Redundancy with Uncertainties in Space and Time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Self-Monitoring Sensor Networks Via Markov Switching Dynamic Linear Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomous Management of Energy-Harvesting IoT Nodes Using Deep Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constructivist Approach to State Space Adaptation in Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Simon Dobson {Simon Dobson Dblpdxsimonadobson}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Future of Technology Will Not Be Technological",
+     "authors": [
+      "Indranil Gupta {Indranil Gupta Dblpacxgbdf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cloud-based Adaptation",
+   "chairs": [
+    "Christopher Stewart {Christopher Stewart Dblpjjxbhji}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Ops-Scale: Scalable and Elastic Cloud Operations by a Functional Abstraction and Feedback Loops",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Maintaining SLOs of Cloud-Native Applications Via Self-Adaptive Resource Sharing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Self-Organizing Cloud Polyglot Database Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Doctoral Symposium",
+   "chairs": [
+    "Ada Diaconescu {Ada Diaconescu Dblphfxbegb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Collaboration as an Emergent Property of Self-Organizing Software Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Approach for Smart Self-Adaptive Cyber-Physical Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Routing for Challenging Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Emergent Scheduling of Distributed Execution Frameworks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards an Autonomic and Distributed Device Management for the Internet of Things",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Industry talk",
+   "chairs": [
+    "Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "End-to-end orchestration automation in distributed cloud",
+     "authors": [
+      "Robert Szabo"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Industry Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Towards the era of Autonomous Systems",
+     "authors": [
+      "Alessandro V. Papadopoulos {Alessandro Vittorio Papadopoulos Dblpjcxjfjg} [moderator]",
+      "Azimeh Sefidcon {Azimeh Sefidcon Dblpbbfxeged}",
+      "Johan Tordsson {Johan Tordsson Dblpadxcfec}",
+      "Robert Birke {Robert Birke Dblpajxceji}",
+      "K. R. Jayaram {K. R. Jayaram Dblpcbxcjid}",
+      "Christian Grante {Christian Grante Dblpfcxdjdb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Agents and Coordination",
+   "chairs": [
+    "Simon Dobson {Simon Dobson Dblpdxsimonadobson}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Beyond Sync: Distributed Temporal Coordination and Its Implementation in a Multi-Robot System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Social Action in Socially Situated Agents",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Emergence of Division of Labor in Multi-Agent Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Software Engineering for ML/AI",
+     "authors": [
+      "Patrizio Pelliccione {Patrizio Pelliccione Dblppxpatriziopelliccione}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Learning and Coordination",
+   "chairs": [
+    "Peter R. Lewis {Peter R. Lewis Dblpcexeeia}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Genet: A Quickly Scalable Fat-Tree Overlay for Personal Volunteer Computing using WebRTC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Emergent Software: Assembling, Perceiving and Learning Systems at Scale",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Scale Feedbacks for Large-Scale Coordination in Self-Systems",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpacxgbdf": "02/6135",
+  "Dblpadxcfec": "03/2542",
+  "Dblpajxceji": "09/2498",
+  "Dblpbbfxeged": "115/4643",
+  "Dblpcbcxfgbd": "212/5613",
+  "Dblpcbxcjid": "21/2983",
+  "Dblpcexeeia": "24/4480",
+  "Dblpdxsimonadobson": "d/SimonADobson",
+  "Dblpfcxdjdb": "52/3931",
+  "Dblpfixdiab": "58/3801",
+  "Dblphfxbegb": "75/1461",
+  "Dblpifxgajf": "85/6095",
+  "Dblpjcxjfjg": "92/9596",
+  "Dblpjjxbhji": "99/1798",
+  "Dblpjxjoseabfortes": "j/JoseABFortes",
+  "Dblpkxsamuelkounev": "k/SamuelKounev",
+  "Dblpmxksmckinley": "m/KSMcKinley",
+  "Dblppxpatriziopelliccione": "p/PatrizioPelliccione"
+ }
+}

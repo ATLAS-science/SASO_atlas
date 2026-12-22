@@ -1,0 +1,18 @@
+# All SASO^ST (SocioAware) workshops, held together with SASO, at the same place, in the same week.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number, where known, is in the comment
+# year     year it took place
+# dates    the workshop's own day where known, else the days of the conference
+# place    city and country: the place of the conference that year
+# web      the page of the conference or of the proceedings
+# program  the file in data/programs/ with its papers ("" = not in yet)
+# checked  true when dates and papers were read in the proceedings or the programme
+# host     the conference it was held together with: always SASO (saso), so in the joint atlas
+#          its galaxy lies inside the SASO galaxy
+
+- {n: 1, year: 2011, dates: "October 3, 2011", place: "Ann Arbor, MI, USA", web: "https://dblp.org/db/conf/saso/", program: "sasost2011.txt", checked: true, host: saso}   # with SASO 2011
+- {n: 2, year: 2013, dates: "September 9, 2013", place: "Philadelphia, PA, USA", web: "https://www.cs.drexel.edu/saso2013/", program: "sasost2013.txt", checked: true, host: saso}   # 1st SASO^ST, with SASO 2013
+- {n: 3, year: 2014, dates: "September 12, 2014", place: "London, United Kingdom", web: "https://dblp.org/db/conf/saso/", program: "sasost2014.txt", checked: true, host: saso}   # 2nd SASO^ST, with SASO 2014
+- {n: 4, year: 2015, dates: "September 25, 2015", place: "Cambridge, MA, USA", web: "http://saso2015.mit.edu/", program: "sasost2015.txt", checked: true, host: saso}   # 3rd SASO^ST, with SASO 2015
+- {n: 5, year: 2016, dates: "September 16, 2016", place: "Augsburg, Germany", web: "https://saso2016.informatik.uni-augsburg.de/", program: "sasost2016.txt", checked: true, host: saso}   # 4th SASO^ST, with SASO 2016
+- {n: 6, year: 2017, dates: "September 18-22, 2017", place: "Tucson, AZ, USA", web: "https://saso2017.telecom-paristech.fr/", program: "sasost2017.txt", checked: true, host: saso}   # 5th SASO^ST, with SASO 2017

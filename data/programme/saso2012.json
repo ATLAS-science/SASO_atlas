@@ -1,0 +1,254 @@
+{
+ "year": 2012,
+ "source": "https://www.proceedings.com/content/016/016963webtoc.pdf",
+ "read": "2026-12-22",
+ "note": "Sessions from the table of contents of the proceedings (no session chairs there); keynotes and tutorials from https://lists.cs.umbc.edu/pipermail/agents/Week-of-Mon-20120813/002244.html",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Secrets of Swarms Architects: Understanding Construction Dynamics in Ant Colonies",
+     "authors": [
+      "Guy Theraulaz {Guy Theraulaz Dblpegxghij}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Social Consensus as a Self-organization Phenomenon",
+     "authors": [
+      "Maxi San Miguel"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "How to Build Self-Modeling Systems",
+     "authors": [
+      "Christopher Landauer {Christopher Landauer Dblpdcxbef}",
+      "Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}",
+      "Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Architectural Styles for Adaptive Systems: A Tutorial",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "Engineering Organised Adaptation: A Tutorial",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "Metaheuristic Algorithms for Self-Organizing Systems: A Tutorial",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Biologically-Inspired Self-Organization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Directional Bias and Pheromone for Discovery and Coverage on Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simulating Human Single Motor Units Using Self-Organizing Agents",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Role of Memory in Stabilizing Swarms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Engineering Self-Adaptive Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the Influence of Inter-Agent Variation on Multi-Agent Algorithms Solving a Dynamic Task Allocation Problem under Uncertainty",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Realizing a Proactive, Self-Optimizing System Behavior within Adaptive, Heterogeneous Many-Core Architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "SASO and Software Engineering",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards Meta-Adaptation Support with Reusable and Composable Adaptation Components",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Dynamic Evolution of Self-Adaptive Systems Based on Dynamic Updating of Control Loops",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Controlling Self-Organising Software Applications with Archetypes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self-Organizing Distributed Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Gossip-Based Learning under Drifting Concepts in Fully Distributed Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Extremum Seeking Algorithm for Message Batching in Total Order Protocols",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reconfiguration Primitives for Self-Adapting Overlays in Distributed Publish-Subscribe Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bridging Interference Barriers in Self-Organized Synchronization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self-Organization in Socio-Economic Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Self-Organising Common-Pool Resource Allocation and Canons of Distributive Justice",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimised Reputation-Based Adaptive Punishment for Limited Observability",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self-Organization in Networks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Constructing Communication Networks with Evolved Digital Organisms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dealing with Bootstrapping, Maintenance, and Network Partitions and Mergers in Structured Overlay Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Can Degree Correlation Help to Design Resilient Superpeer Networks?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Biologically-Inspired Self-Organization (short papers)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Gradient-Based Self-Organisation Patterns of Anticipative Adaptation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modelling Situated Action Based on Affordances and Stigmergy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mutational Analysis-Inspired Algorithms for Cells Self-Organization towards a Dynamic under Viability Constraints",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Engineering Self-Adaptive Systems (short papers)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast Precise Distributed Control for Energy Demand Management",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "SASO and Software Engineering (short papers)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Collective Self-Tuning for Complex Product Design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Augmenting the Repertoire of Design Patterns for Self-Organized Software by Reverse Engineering a Bio-Inspired P2P System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self-Organization in Socio-Economic Systems (short papers)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Modeling Adaptative Social Behavior in Collective Problem Solving Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Collective Attention through Public Displays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SOCIAL: A Self-Organized Entropy-Based Algorithm for Identifying Communities in Networks",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpdcxbef": "32/145",
+  "Dblpegxghij": "46/6789",
+  "Dblpidxdgad": "83/3603",
+  "Dblpifxgajf": "85/6095"
+ }
+}

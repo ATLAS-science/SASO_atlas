@@ -1,0 +1,86 @@
+# SASO 2007
+# source: https://dblp.org/ (conf/saso/2007)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-22 against Crossref (https://api.crossref.org/, the IEEE records of the proceedings): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# programme: https://projects.csail.mit.edu/saso2007/program.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 53 papers of the proceedings placed in their sessions, 7 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   The programme does not name the session chairs; the speakers of two panels were not announced.
+@session Tutorials | 
+@talk Global-to-Local Programming: Design and Analysis for Amorphous Computers | Radhika Nagpal {Radhika Nagpal Dblpiexfgdh}; Daniel Yamins
+@talk Introduction to Complex Systems and Applications to Engineering | Yaneer Bar-Yam {Yaneer Bar-Yam Dblpdfxgigi}
+@talk Engineering Self-Organizing Applications | Sven A. Brueckner {Sven A. Brueckner Dblpbxsvenbrueckner}; H. Van Dyke Parunak {H. Van Dyke Parunak Dblppxhvdparunak}
+@talk Peer-to-Peer Systems and Gossip Algorithms | Mark Jelasity {Márk Jelasity Dblpjjxgbi}
+@session Keynote | 
+@keynote 99% (Biological) Inspiration | Michael G. Hinchey {Michael G. Hinchey Dblphxmichaelghinchey}
+@session Design Methodology, Foundations | 
+Novel Mathematics-Inspired Algorithms for Self-Adaptive Peer-to-Peer Computing | Steven Y. Ko {Steven Y. Ko Dblpccxecdf}; Indranil Gupta {Indranil Gupta Dblpacxgbdf}; Yookyung Jo {Yookyung Jo Dblphhxejfe}
+Self-organizing Replica Placement - A Case Study on Emergence | Klaus Herrmann {Klaus Herrmann Dblpdexfiyb}
+A Space- and Time-Continuous Model of Self-Organizing Robot Swarms for Design Support | Heiko Hamann {Heiko Hamann Dblpcgxebee}; Heinz Wörn {Heinz Wörn Dblpgcxedbc}
+A Nonlinear Multi-agent System designed for Swarm Intelligence: the Logistic MAS | Rodolphe Charrier {Rodolphe Charrier Dblpgdxfjad}; Christine Bourjot {Christine Bourjot Dblpbxchristinebourjot}; François Charpillet {François Charpillet Dblpaixfdei}
+@session Provocative Ideas | 
+Text Display and Graphics Control on a Paintable Computer | William Butera {William Butera Dblpigxehi}
+Neural Network of a Cognitive Crow: An interacting map based architecture | Vishwanathan Mohan {Vishwanathan Mohan Dblpbjxgi}; Pietro Morasso {Pietro Morasso Dblpmxpgmorasso}
+Evolution of Cooperative Information Gathering in Self-Replicating Digital Organisms | Benjamin E. Beckmann {Benjamin E. Beckmann Dblpjexfdfi}; Philip K. McKinley {Philip K. McKinley Dblpmxphilipkmckinley}; David B. Knoester {David B. Knoester Dblpjjxgbef}; Charles Ofria {Charles Ofria Dblpaixfbih}
+@session Synchronization and Desynchronization | 
+Firefly-inspired Heartbeat Synchronization in Overlay Networks | Özalp Babaoglu {Özalp Babaoglu Dblpbxobabaoglu}; Toni Binci {Toni Binci Dblphixdgd}; Márk Jelasity {Márk Jelasity Dblpjjxgbi}; Alberto Montresor {Alberto Montresor Dblpmxalbertomontresor}
+Desynchronization: The Theory of Self-Organizing Algorithms for Round-Robin Scheduling | Ankit Patel {Ankit Patel Dblpjjxgeg}; Julius Degesys {Julius Degesys Dblpbbxdhdf}; Radhika Nagpal {Radhika Nagpal Dblpiexfgdh}
+Clustering Distributed Energy Resources for Large-Scale Demand Management | Elth Ogston {Elth Ogston Dblpefxiih}; Astrid Zeman {Astrid Zeman Dblpiaxfccc}; Mikhail Prokopenko {Mikhail Prokopenko Dblpcdxffdg}; Geoff James {Geoff James Dblpeixdiid}
+@session Panel | 
+@panel An Industrial Perspective on Self-Adaptive and Self-Organizing Systems | Robert Laddaga {Robert Laddaga Dblpbbxdhig} [moderator]; Bruno Klauser; Ashvin Sanghvi; Fabrice Saffre {Fabrice Saffre Dblpdixgjig}; Mark Berman; Gregory T. Sullivan; Scott Alexander {Scott Alexander Dblphgxeegc}
+@session Keynote | 
+@keynote Designing for Applications Unanticipated by the Designer | Gerald Jay Sussman {Gerald Jay Sussman Dblpsxgeraldjsussman}
+@session P2P Systems | 
+Merging Intra-Planetary Index Structures: Decentralized Bootstrapping of Overlays | Anwitaman Datta {Anwitaman Datta Dblpdxanwitamandatta}
+An Amortized Tit-For-Tat Protocol for Exchanging Bandwidth instead of Content in P2P Networks | Pawel Garbacki {Pawel Garbacki Dblpbexdgce}; Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}; Maarten van Steen {Maarten van Steen Dblpsxmaartenvansteen}
+Aggregation Dynamics in Service Overlay Networks | Pietro Michiardi {Pietro Michiardi Dblpfexdaci}; Paul Marrow {Paul Marrow Dblpfcxfedb}; Richard Tateson {Richard Tateson Dblpfixgefd}; Fabrice Saffre {Fabrice Saffre Dblpdixgjig}
+@session Data Collection and Aggregation | 
+Shruti: A Self-Tuning Hierarchical Aggregation System | Praveen Yalagandula {Praveen Yalagandula Dblpggxdaee}; Michael Dahlin {Michael Dahlin Dblpdxmdahlin}
+An Autonomy Oriented Computing (AOC) Approach to Distributed Network Community Mining | Bo Yang {Bo Yang Dblpegxjjjyc}; Jiming Liu {Jiming Liu Dblplxjimingliuyb}
+Self-Organized Data-Gathering Scheme for Multi-Sink Sensor Networks Inspired by Swarm Intelligence | Yuichi Kiri {Yuichi Kiri Dblpjixebjc}; Masashi Sugano {Masashi Sugano Dblpfbxejg}; Masayuki Murata {Masayuki Murata Dblpjjxeajcyb}
+@session Panel | 
+@panel Engineering Emergence | Karen Haigh {Karen Zita Haigh Dblphxkarenzitahaigh} [moderator]
+@session Combinatorial Optimization | 
+On Scaling Multi-Agent Task Reallocation Using Market-Based Approach | Rajesh K. Karmani {Rajesh K. Karmani Dblpjixbhha}; Timo Latvala {Timo Latvala Dblpcixbajg}; Gul Agha {Gul A. Agha Dblpaxgulaagha}
+Distributed Frequency Assignment Using Cooperative Self-Organization | Gauthier Picard {Gauthier Picard Dblpddxdgdh}; Marie-Pierre Gleizes {Marie-Pierre Gleizes Dblpecxdcce}; Pierre Glize {Pierre Glize Dblpdixgbbd}
+An Adaptive Strategy for Resource Allocation Modeled as Minority Game | Ka-man Lam {Ka-man Lam Dblpdcxgff}; Ho-fung Leung {Ho-fung Leung Dblplxhofungleung}
+@session Management and Control | 
+Controlling Access to Preserve QoS in a Self-Aware Network | Erol Gelenbe {Erol Gelenbe Dblpgxerolgelenbe}; Georgia Sakellari {Georgia Sakellari Dblpedxgij}; Maurizio D'Arienzo {Maurizio D'Arienzo Dblpecxgecj}
+Leveraging Resource Prediction for Anticipatory Dynamic Configuration | Vahe Poladian {Vahe Poladian Dblpffxbcdj}; David Garlan {David Garlan Dblpabxccab}; Mary Shaw {Mary Shaw Dblpjdxfgde}; Mahadev Satyanarayanan {Mahadev Satyanarayanan Dblpsxmahadevsatyanarayanan}; Bradley R. Schmerl {Bradley R. Schmerl Dblpbfxdefd}; João Pedro Sousa {João Pedro Sousa Dblpeixgggb}
+Towards Supporting Interactions between Self-Managed Cells | Alberto E. Schaeffer Filho {Alberto E. Schaeffer Filho Dblpijxbgej}; Emil C. Lupu {Emil C. Lupu Dblplxeclupu}; Naranker Dulay {Naranker Dulay Dblphaxdage}; Sye Loong Keoh {Sye Loong Keoh Dblpfaxebbc}; Kevin P. Twidle {Kevin P. Twidle Dblpidxcbch}; Morris Sloman {Morris Sloman Dblpjhxfaaa}; Steven Heeps {Steven Heeps Dblpihxgfej}; Stephen D. Strowes {Stephen D. Strowes Dblphhxbahaa}; Joe Sventek {Joe Sventek Dblpsxjssventek}
+@session Panel | 
+@panel Self-Organizing and Self-Adaptive Networks | Scott Alexander {Scott Alexander Dblphgxeegc} [moderator]
+@session Security | 
+Identifying Malicious Peers Before It's Too Late: A Decentralized Secure Peer Sampling Service | Gian Paolo Jesi {Gian Paolo Jesi Dblpidxgbeh}; David Hales {David Hales Dblpjexeceg}; Maarten van Steen {Maarten van Steen Dblpsxmaartenvansteen}
+STORM: A Secure Overlay for P2P Reputation Management | Aina Ravoaja {Aina Ravoaja Dblpedxdedb}; Emmanuelle Anceaume {Emmanuelle Anceaume Dblpaxemmanuelleanceaume}
+e-SAFE: An Extensible, Secure and Fault Tolerant Storage System | Sandip Agarwala {Sandip Agarwala Dblpihxfjj}; Arnab Paul {Arnab Paul Dblphfxegii}; Umakishore Ramachandran {Umakishore Ramachandran Dblprxuramachandran}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+@session Work in Progress: Software Engineering and Multiagent Systems | 
+Designing Self-Organising Emergent Systems based on Information Flows and Feedback-loops | Tom De Wolf {Tom De Wolf Dblphjxdgca}; Tom Holvoet {Tom Holvoet Dblpbfxghhb}
+Toward Requirements Engineering for Self - Organizing Multi - Agent Systems | Jan Sudeikat {Jan Sudeikat Dblpfixcbad}; Wolfgang Renz {Wolfgang Renz Dblpcdxdbej}
+On the Problem of Over-clustering in Tuple-based Coordination Systems | Matteo Casadei {Matteo Casadei Dblpffxgeec}; Ronaldo Menezes {Ronaldo Menezes Dblpbaxgcch}; Robert Tolksdorf {Robert Tolksdorf Dblptxroberttolksdorf}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
+Task Selection in Multi-Agent Swarms using Adaptive Bid Auctions | Prithviraj Dasgupta {Prithviraj Dasgupta Dblpdxprithvirajdasgupta}; Matthew Hoeing {Matthew Hoeing Dblphfxejcg}
+Self-Adapting Resource Bounded Distributed Computations | Nadeem Jamali {Nadeem Jamali Dblpjdxcjgg}; Xinghui Zhao {Xinghui Zhao Dblpdixfiec}
+Continuous Space-Time Semantics Allow Adaptive Program Execution | Jonathan Bachrach {Jonathan Bachrach Dblpjcxcaij}; Jacob Beal {Jacob Beal Dblpecxbjfd}; Takeshi Fujiwara {Takeshi Fujiwara Dblpadxebih}
+@session Applications Track | 
+Emergence of Smooth Pursuit using Chaos | Boris Durán {Boris Durán Dblphaxfcjd}; Giorgio Metta {Giorgio Metta Dblpddxfdec}; Giulio Sandini {Giulio Sandini Dblpfexghc}
+Distributing Genome Sequence Databases with a Publish/Subscribe Middleware | Chen Wang {Chen Wang Dblpicxecagyi}; Bing Bing Zhou {Bing Bing Zhou Dblpgaxgfef}; Fabian Brites {Fabian Brites Dblpbhxgia}; Bin Liu {Bin Liu Dblpdfxidh}; Albert Y. Zomaya {Albert Y. Zomaya Dblpzxalbertyzomaya}
+Self-Organizing Information Matching in InformANTS | Rainer Hilscher {Rainer Hilscher Dblpbbxeaff}; Sven Brueckner {Sven A. Brueckner Dblpbxsvenbrueckner}; Theodore C. Belding {Theodore C. Belding Dblpgcxghge}; H. Van Dyke Parunak {H. Van Dyke Parunak Dblppxhvdparunak}
+DynCNET: A Protocol for Dynamic Task Assignment in Multiagent Systems | Danny Weyns {Danny Weyns Dblpwxdannyweyns}; Nelis Boucké {Nelis Boucké Dblpfhxgfia}; Tom Holvoet {Tom Holvoet Dblpbfxghhb}; Bart Demarsin {Bart Demarsin Dblpchxgdih}
+Improving ICE Service Selection in a P2P System using the Gradient Topology | Jim Dowling {Jim Dowling Dblpdxjimdowling}; Jan Sacha {Jan Sacha Dblpsxjansacha}; Seif Haridi {Seif Haridi Dblphxseifharidi}
+Adaptive SSL: Design, Implementation and Overhead Analysis | Christiaan J. Lamprecht {Christiaan J. Lamprecht Dblpajxeebg}; Aad P. A. van Moorsel {Aad P. A. van Moorsel Dblpefxgehi}
+@session Work in Progress: Self-Adaptation | 
+Adaptive Self-optimization in Distributed Dynamic Environments | Wolfgang Trumler {Wolfgang Trumler Dblpfdxjig}; Andreas Pietzowski {Andreas Pietzowski Dblpbfxia}; Benjamin Satzger {Benjamin Satzger Dblpchxbfcj}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+Root Cause Isolation for Self Healing in J2EE Environments | Umesh Bellur {Umesh Bellur Dblpfexegjh}; Amar Agrawal {Amar Agrawal Dblpcdxeead}
+A Weighted Voting Mechanism for Action Selection Problem in Self-Adaptive Software | Mazeiar Salehie {Mazeiar Salehie Dblpgfxefeg}; Ladan Tahvildari {Ladan Tahvildari Dblpcdxfdbd}
+Self-Adaptive Systems for Information Survivability: PMOP and AWDRAT | Howard E. Shrobe {Howard E. Shrobe Dblpsxhowardeshrobe}; Robert Laddaga {Robert Laddaga Dblpbbxdhig}; Robert Balzer {Robert Balzer Dblpjjxeae}; Neil M. Goldman {Neil M. Goldman Dblpegxfg}; David S. Wile {David S. Wile Dblpdgxcjd}; Marcelo Tallis {Marcelo Tallis Dblpjfxcgcd}; Tim Hollebeek {Tim Hollebeek Dblphhxgdji}; Alexander Egyed {Alexander Egyed Dblpcaxffcj}
+Self-Adapting Context Definition | Neil O'Connor {Neil O'Connor Dblpaexdfdg}; Raymond Cunningham {Raymond Cunningham Dblpjjxfhdd}; Vinny Cahill {Vinny Cahill Dblpcxvcahill}
+Self-optimizing Peer-to-Peer Networks with Selfish Processes | Amlan A. Bhattacharya {Amlan A. Bhattacharya Dblpagxfhic}; Sukumar Ghosh {Sukumar Ghosh Dblpecxgfai}
+A Self-Adaptive Extensible Embedded Processor | Lars Bauer {Lars Bauer Dblpffxcbaa}; Muhammad Shafique {Muhammad Shafique Dblpsxmuhammadshafique}; Dirk Teufel {Dirk Teufel Dblpiexgjfc}; Jörg Henkel {Jörg Henkel Dblphxjorghenkel}
+@session Work in Progress: Self-Organization | 
+Scalable and Efficient Sensor Network Self-Configuration in BioANS | Michael J. Breza {Michael J. Breza Dblpcchxcgfj}; Richard Anthony {Richard Anthony Dblpbixcfac}; Julie A. McCann {Julie A. McCann Dblpmxjulieamccann}
+Towards Self-organizing Virtual Macro Sensors | Nicola Bicocchi {Nicola Bicocchi Dblphexhabe}; Marco Mamei {Marco Mamei Dblpjaxgfdc}; Franco Zambonelli {Franco Zambonelli Dblpfexdbea}
+Biologically inspired Self-Organized Blob Structures on Amorphous Computers | Moise Valvassori {Moise Valvassori Dblphgxgddi}
+Robot Search in 3D Swarm Construction | Justin Werfel {Justin Werfel Dblpebxcfg}
+Towards Cooperative, Self-Organised Replica Management | David Hales {David Hales Dblpjexeceg}; Andrea Marcozzi {Andrea Marcozzi Dblpicxbaeh}; Giovanni Cortese {Giovanni Cortese Dblpdfxdgji}
+In Search of Simplicity: A Self-Organizing Group Communication Overlay | Matei Ripeanu {Matei Ripeanu Dblpjdxce}; Adriana Iamnitchi {Adriana Iamnitchi Dblpddxfjbg}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Anne Rogers {Anne Rogers Dblpcgxfad}
+Meta-Regression: A Framework for Robust Reactive Optimization | Daniel W. McClary {Daniel W. McClary Dblpfaxffdb}; Violet R. Syrotiuk {Violet R. Syrotiuk Dblpfgxghca}; Murat Kulahci {Murat Kulahci Dblpdcxfbgc}

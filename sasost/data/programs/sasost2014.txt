@@ -1,0 +1,17 @@
+# SASO^ST 2014 (workshop no. 2), held with SASO 2014
+# source: https://dblp.org/ (conf/saso/2014w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# source: data/sources/workshop-papers.tsv (programme pages and tables of contents, read 2026-12-22)
+# front matter or no authors, left out: Second International Workshop on Self-Adaptive and Self-Organising Socio-technical Systems (SASOST 2014)
+@keynote Big Data and Society | Ingo Scholtes {Ingo Scholtes Dblpsxingoscholtes}
+@session Normative and Trust-Aware Systems | 
+An Effective Implementation of Norms in Trust-Aware Open Self-Organising Systems | Jan-Philipp Steghöfer {Jan-Philipp Steghöfer Dblpbgxhbch}; Gerrit Anders {Gerrit Anders Dblpebxbajec}; Jan Kantert {Jan Kantert Dblpbebxgaeg}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}
+@session Analysis and Modelling | 
+Statistical Inference Framework for Source Detection of Contagion Processes on Arbitrary Network Structures | Nino Antulov-Fantulin {Nino Antulov-Fantulin Dblpjbxbaccj}; Alen Lancic {Alen Lancic Dblpdhxbadga}; Hrvoje Stefancic {Hrvoje Stefancic Dblpdfxfbdf}; Mile Sikic {Mile Sikic Dblpgaxbadfh}; Tomislav Smuc {Tomislav Smuc Dblpcixbf}
+It's Good to Be Different: Diversity, Heterogeneity, and Dynamics in Collective Systems | Peter R. Lewis {Peter R. Lewis Dblpcexeeia}; Harry Goldingay {Harry Goldingay Dblpaexcjbi}; Vivek Nallur {Vivek Nallur Dblpchxhehf}
+@session Collective Awareness | 
+Collective Awareness for Collective Action in Socio-technical Systems | Aikaterini Bourazeri {Aikaterini Bourazeri Dblpbcixfdhc}; Jeremy V. Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+Cognitive Structure of Collective Awareness Platforms | Franco Bagnoli {Franco Bagnoli Dblpdbxeebd}; Andrea Guazzini {Andrea Guazzini Dblpahxbdbi}; Giovanna Pacini {Giovanna Pacini Dblpdaxbbadc}; Ioannis Stavrakakis {Ioannis Stavrakakis Dblpsxioannisstavrakakis}; Evangelia Kokolaki {Evangelia Kokolaki Dblpjhxbbcad}; George Theodorakopoulos {George Theodorakopoulos Dblpehxdfie}
+Reflection, Collectives and Adaptation: the Role of Models in the Design of Collective Adaptive Systems | Stuart Anderson {Stuart Anderson Dblpbgxdjhyb}; Mark Hartswood {Mark Hartswood Dblpajxfajh}; Marina Jirotka {Marina Jirotka Dblpeaxbgba}
+@session Smart Cities | 
+@invited Using the Digital City Exchange platform for real-time monitoring and prediction in smart cities | Koen van Dam
+@invited Self-Organising Socio-Technical Systems for Smart Cities | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}

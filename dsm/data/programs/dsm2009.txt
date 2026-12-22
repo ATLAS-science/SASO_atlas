@@ -1,0 +1,10 @@
+# SELFMAN 2009, held with SASO 2009
+# source: https://dblp.org/ (conf/saso/2010w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Self-Adaptation in Large-Scale Systems: A Study on Structured Overlays across Multiple Datacenters | Thorsten Schütt {Thorsten Schütt Dblpcfxecce}; Alexander Reinefeld {Alexander Reinefeld Dblpddxcjae}; Florian Schintke {Florian Schintke Dblpsxflorianschintke}; Christian Hennig {Christian Hennig Dblpghxbbbd}
+Towards Explicit Data Placement in Scalable Key/Value Stores | Mikael Högqvist {Mikael Högqvist Dblpcixecbb}; Stefan Plantikow {Stefan Plantikow Dblpjdxdfgi}
+From Mini-clouds to Cloud Computing | Boris Mejías {Boris Mejías Dblpeexbfaj}; Peter Van Roy {Peter Van Roy Dblprxpvroy}
+Generic Self-Healing via Rejuvenation: Challenges, Status Quo, and Solutions | Artur Andrzejak {Artur Andrzejak Dblpaaxddg}
+Self-Distributing Software Updates through Epidemic Dissemination | Cosmin Arad {Cosmin Arad Dblpjhxhgdf}; Tallat M. Shafaat {Tallat M. Shafaat Dblpdfxedic}; Seif Haridi {Seif Haridi Dblphxseifharidi}
+Routing in the Watts and Strogatz Small World Networks Revisited | Felix Halim {Felix Halim Dblpdixgei}; Yongzheng Wu {Yongzheng Wu Dblpgbxjai}; Roland H. C. Yap {Roland H. C. Yap Dblpyxrolandhcyap}
+Resource Management Middleware to Support Self Managing Wireless Sensor Networks | Pedro Javier del Cid {Pedro Javier del Cid Dblpbfxjfhj}; Nelson Matthys {Nelson Matthys Dblpgdxccaf}; Danny Hughes {Danny Hughes Dblphxdannyhughes}; Sam Michiels {Sam Michiels Dblpgcxfjdi}; Wouter Joosen {Wouter Joosen Dblpbdxig}
+Policy Based Self-Management in Distributed Environments | Lin Bao {Lin Bao Dblpdfxjibf}; Ahmad Al-Shishtawy {Ahmad Al-Shishtawy Dblpjbxhfga}; Vladimir Vlassov {Vladimir Vlassov Dblpehxbdig}

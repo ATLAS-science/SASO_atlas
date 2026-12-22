@@ -1,0 +1,27 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abderrafiaa-koukam-dblpkxabderkoukam, dblp: "k/AbderKoukam"}
+  - {id: name:armando-w-colombo-dblpicxfihh, dblp: "82/5877"}
+  - {id: name:emmanuel-adam-dblpfixgcaa, dblp: "58/6200"}
+  - {id: name:emmanuelle-grislin-le-strugeon-dblpjbxcafc, dblp: "91/2052"}
+  - {id: name:hendrik-van-brussel-dblpbexchdf, dblp: "14/2735"}
+  - {id: name:jose-barata-dblphhxdhdg, dblp: "77/3736"}
+  - {id: name:luis-ribeiro-dblpiixhgdfyb, dblp: "88/7635-1"}
+  - {id: name:massimo-cossentino-dblpcdxfiad, dblp: "23/5803"}
+  - {id: name:nicolas-gaud-dblpfexeaag, dblp: "54/4006"}
+  - {id: name:paul-valckenaers-dblpdgxeaji, dblp: "36/4098"}
+  - {id: name:paulo-leitao-dblpjjxefji, dblp: "99/4598"}
+  - {id: name:rene-mandiau-dblpmxrenemandiau, dblp: "m/ReneMandiau"}
+  - {id: name:stephane-galland-dblpbfxfbae, dblp: "15/5104"}
+  - {id: name:tom-holvoet-dblpbfxghhb, dblp: "15/6771"}
+  - {id: name:vincent-hilaire-dblpgcxeafe, dblp: "62/4054"}

@@ -1,0 +1,10 @@
+# AWARE 2012 (workshop no. 2), held with SASO 2012
+# source: https://dblp.org/ (conf/saso/2012w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Conceptual Map and Classification in Ensembles of Autonomic Components: from Awareness to Organization | Nicola Capodieci {Nicola Capodieci Dblpbbhxicec}; Giacomo Cabri {Giacomo Cabri Dblpfbxfjga}
+Towards Simulating Architectural Patterns for Self-Aware and Self-Adaptive Systems | Dhaminda B. Abeywickrama {Dhaminda B. Abeywickrama Dblpdixbaaab}; Franco Zambonelli {Franco Zambonelli Dblpfexdbea}; Nicklas Hoch {Nicklas Hoch Dblpbbgxfjhh}
+MICE: Monitoring and ModelIng the Context Evolution | Luca Berardinelli {Luca Berardinelli Dblpbgxhjbf}; Antinisca Di Marco {Antinisca Di Marco Dblpmxantiniscadimarco}; Flavia Di Paolo {Flavia Di Paolo Dblpbcixfecd}
+Meet the Meter: Visualising SmartGrids Using Self-Organising Electronic Institutions and Serious Games | Aikaterini Bourazeri {Aikaterini Bourazeri Dblpbcixfdhc}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Pablo Almajano {Pablo Almajano Dblpfixidef}; Inmaculada Rodríguez {Inmaculada Rodríguez Dblpbdxbecc}; Maite López-Sánchez {Maite López-Sánchez Dblpcjxcjjb}
+SmartContent: A Self-Protecting and Context-Aware Active Content | Akla-Esso Tchao {Akla-Esso Tchao Dblpjbxbadhd}; Giovanna Di Marzo Serugendo {Giovanna Di Marzo Serugendo Dblpsxgdmserugendo}
+A Tripartite Analytic Framework for Characterising Awareness and Self-Awareness in Autonomic Systems Research | Julia Schaumeier {Julia Schaumeier Dblphixbadad}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Giacomo Cabri {Giacomo Cabri Dblpfbxfjga}
+Enduring Institutions and Self-Organising Trust-Adaptive Systems for an Open Grid Computing Infrastructure | Yvonne Bernard {Yvonne Bernard Dblpfaxhjcd}; Lukas Klejnowski {Lukas Klejnowski Dblpbhxhjcd}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Julia Schaumeier {Julia Schaumeier Dblphixbadad}
+Market-Awareness in Service-Based Systems | Romina Torres {Romina Torres Dblpihxfija}; Nelly Bencomo {Nelly Bencomo Dblpjgxggih}; Hernán Astudillo {Hernán Astudillo Dblpgjxdggi}

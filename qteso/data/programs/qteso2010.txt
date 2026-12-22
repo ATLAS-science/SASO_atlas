@@ -1,0 +1,6 @@
+# QTESO 2010 (workshop no. 2), held with SASO 2010
+# source: https://dblp.org/ (conf/saso/2010w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Understanding Quality in Science: A Proposal and Exploration | Alastair J. Gill {Alastair J. Gill Dblpfcxfhgc}; Maria Xenitidou {Maria Xenitidou Dblpbbxjibf}; Nigel Gilbert {Nigel Gilbert Dblpgxgnigelgilbert}
+Beyond Notability. Collective Deliberation on Content Inclusion in Wikipedia | Dario Taraborelli {Dario Taraborelli Dblpcfxichh}; Giovanni Luca Ciampaglia {Giovanni Luca Ciampaglia Dblpahxieaa}
+Motivations and Constraints to Member Engagement in Flickr Groups | Chih-Chun Chen {Chih-Chun Chen Dblpjcxgajf}; Camille Roth {Camille Roth Dblpgdxcbig}
+Using Metadata Signals to Support Stigmergy | Matthijs den Besten {Matthijs den Besten Dblphexbjaa}; Loris Gaio {Loris Gaio Dblpfixbegf}; Alessandro Rossi {Alessandro Rossi Dblpbdxcjdcyb}; Jean-Michel Dalle {Jean-Michel Dalle Dblpjfxddif}

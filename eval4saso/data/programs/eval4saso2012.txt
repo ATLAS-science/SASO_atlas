@@ -1,0 +1,8 @@
+# Eval4SASO 2012, held with SASO 2012
+# source: https://dblp.org/ (conf/saso/2012w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+A Dimensionless Graceful Degradation Metric for Quantifying Resilience | Jacob Beal {Jacob Beal Dblpecxbjfd}
+Changeloads: A Fundamental Piece on the SASO Systems Benchmarking Puzzle | Raquel Almeida {Raquel Almeida Dblpicxgfceyc}; Marco Vieira {Marco Vieira Dblpbexgcga}
+Discovering Bounds of Performance of Self-Organizing Content Delivery Systems | Tibor Szkaliczki {Tibor Szkaliczki Dblpcjxejib}; Anita Sobe {Anita Sobe Dblpeixjdad}; László Böszörményi {László Böszörményi Dblpejxbbdi}
+FREVO: A Tool for Evolving and Evaluating Self-Organizing Systems | Anita Sobe {Anita Sobe Dblpeixjdad}; István Fehérvári {István Fehérvári Dblpgixhfae}; Wilfried Elmenreich {Wilfried Elmenreich Dblpfbxhf}
+Multi-Staged Quality Assurance for Self-Adaptive Systems | Markus Luckey {Markus Luckey Dblpeexhjai}; Christian Thanos {Christian Thanos Dblpbcixfedj}; Christian Gerth {Christian Gerth Dblpdbxcgde}; Gregor Engels {Gregor Engels Dblpexgregorengels}
+Mesoscopic Stochastic Models for Validating Self-Organizing Multi-Agent Systems | Wolfgang Renz {Wolfgang Renz Dblpcdxdbej}; Thomas Preisler {Thomas Preisler Dblpifxbaije}; Jan Sudeikat {Jan Sudeikat Dblpfixcbad}

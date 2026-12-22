@@ -1,0 +1,13 @@
+# SASO^ST 2017 (workshop no. 5), held with SASO 2017
+# source: https://dblp.org/ (conf/saso/2017fasw; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# source: data/sources/workshop-papers.tsv (programme pages and tables of contents, read 2026-12-22)
+@keynote The Development of Complex Governance Regimes in Sovereign Online Communities | Seth Frey
+@session Socio-Technical Systems Design | Jean Botev {Jean Botev Dblpfdxdcjf}
+Social and Asocial Learning in Collective Action Problems: The Rise and Fall of Socially-Beneficial Behaviour | Peter R. Lewis {Peter R. Lewis Dblpcexeeia}; Anikó Ekárt {Anikó Ekárt Dblpjgxchia}
+Knowledge Management Processes and Design Principles for Self-Governing Socio-Technical Systems | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Josiah Ober {Josiah Ober Dblpcahxdfaf}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
+@invited A Change Management Perspective on Interactive Self-Governance | Jan-Philipp Steghöfer {Jan-Philipp Steghöfer Dblpbgxhbch}
+@session Vehicular and Industrial Applications | Jan-Philipp Steghöfer {Jan-Philipp Steghöfer Dblpbgxhbch}
+Situation-Based Autonomic Management of Automobile Cruise Control Systems | Arun Adiththan {Arun Adiththan Dblpbcgxcfag}; Kaliappa Ravindran {Kaliappa Ravindran Dblpdbxfeai}; S. Ramesh {S. Ramesh Dblprxsramesh}
+Distributive Justice for Fair Auto-Adaptive Clusters of Connected Vehicles | Julian Pedro Garbiso {Julian Pedro Garbiso Dblpbjcxfaaa}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Marceau Coupechoux {Marceau Coupechoux Dblphjxfgdd}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Bertrand Leroy {Bertrand Leroy Dblpbeixdbbg}
+Smart-CPR: Self-Organisation and Self-Governance in the Sharing Economy | David Burth Kurka {David Burth Kurka Dblpbgcxaaeh}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+@keynote Let's Be More Tolerant: Differences Are Good Things | Stephen Marsh {Stephen Marsh Dblpfexddib}

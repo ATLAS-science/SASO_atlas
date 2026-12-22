@@ -1,0 +1,455 @@
+{
+ "year": 2007,
+ "source": "https://projects.csail.mit.edu/saso2007/program.html",
+ "read": "2026-12-22",
+ "note": "The programme does not name the session chairs; the speakers of two panels were not announced.",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Global-to-Local Programming: Design and Analysis for Amorphous Computers",
+     "authors": [
+      "Radhika Nagpal {Radhika Nagpal Dblpiexfgdh}",
+      "Daniel Yamins"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Introduction to Complex Systems and Applications to Engineering",
+     "authors": [
+      "Yaneer Bar-Yam {Yaneer Bar-Yam Dblpdfxgigi}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Engineering Self-Organizing Applications",
+     "authors": [
+      "Sven A. Brueckner {Sven A. Brueckner Dblpbxsvenbrueckner}",
+      "H. Van Dyke Parunak {H. Van Dyke Parunak Dblppxhvdparunak}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Peer-to-Peer Systems and Gossip Algorithms",
+     "authors": [
+      "Mark Jelasity {Márk Jelasity Dblpjjxgbi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "99% (Biological) Inspiration",
+     "authors": [
+      "Michael G. Hinchey {Michael G. Hinchey Dblphxmichaelghinchey}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Design Methodology, Foundations",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Novel Mathematics-Inspired Algorithms for Self-Adaptive Peer-to-Peer Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-organizing Replica Placement - A Case Study on Emergence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Space- and Time-Continuous Model of Self-Organizing Robot Swarms for Design Support",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Nonlinear Multi-agent System designed for Swarm Intelligence: the Logistic MAS",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Provocative Ideas",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Text Display and Graphics Control on a Paintable Computer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Network of a Cognitive Crow: An interacting map based architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evolution of Cooperative Information Gathering in Self-Replicating Digital Organisms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Synchronization and Desynchronization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Firefly-inspired Heartbeat Synchronization in Overlay Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Desynchronization: The Theory of Self-Organizing Algorithms for Round-Robin Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clustering Distributed Energy Resources for Large-Scale Demand Management",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "An Industrial Perspective on Self-Adaptive and Self-Organizing Systems",
+     "authors": [
+      "Robert Laddaga {Robert Laddaga Dblpbbxdhig} [moderator]",
+      "Bruno Klauser",
+      "Ashvin Sanghvi",
+      "Fabrice Saffre {Fabrice Saffre Dblpdixgjig}",
+      "Mark Berman",
+      "Gregory T. Sullivan",
+      "Scott Alexander {Scott Alexander Dblphgxeegc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Designing for Applications Unanticipated by the Designer",
+     "authors": [
+      "Gerald Jay Sussman {Gerald Jay Sussman Dblpsxgeraldjsussman}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "P2P Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Merging Intra-Planetary Index Structures: Decentralized Bootstrapping of Overlays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Amortized Tit-For-Tat Protocol for Exchanging Bandwidth instead of Content in P2P Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Aggregation Dynamics in Service Overlay Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Data Collection and Aggregation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Shruti: A Self-Tuning Hierarchical Aggregation System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Autonomy Oriented Computing (AOC) Approach to Distributed Network Community Mining",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Organized Data-Gathering Scheme for Multi-Sink Sensor Networks Inspired by Swarm Intelligence",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Engineering Emergence",
+     "authors": [
+      "Karen Haigh {Karen Zita Haigh Dblphxkarenzitahaigh} [moderator]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Combinatorial Optimization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On Scaling Multi-Agent Task Reallocation Using Market-Based Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Frequency Assignment Using Cooperative Self-Organization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Adaptive Strategy for Resource Allocation Modeled as Minority Game",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Management and Control",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Controlling Access to Preserve QoS in a Self-Aware Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Leveraging Resource Prediction for Anticipatory Dynamic Configuration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Supporting Interactions between Self-Managed Cells",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Self-Organizing and Self-Adaptive Networks",
+     "authors": [
+      "Scott Alexander {Scott Alexander Dblphgxeegc} [moderator]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Security",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Identifying Malicious Peers Before It's Too Late: A Decentralized Secure Peer Sampling Service",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "STORM: A Secure Overlay for P2P Reputation Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "e-SAFE: An Extensible, Secure and Fault Tolerant Storage System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Work in Progress: Software Engineering and Multiagent Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Designing Self-Organising Emergent Systems based on Information Flows and Feedback-loops",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward Requirements Engineering for Self - Organizing Multi - Agent Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Problem of Over-clustering in Tuple-based Coordination Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Task Selection in Multi-Agent Swarms using Adaptive Bid Auctions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Adapting Resource Bounded Distributed Computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Continuous Space-Time Semantics Allow Adaptive Program Execution",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications Track",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Emergence of Smooth Pursuit using Chaos",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributing Genome Sequence Databases with a Publish/Subscribe Middleware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Organizing Information Matching in InformANTS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DynCNET: A Protocol for Dynamic Task Assignment in Multiagent Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving ICE Service Selection in a P2P System using the Gradient Topology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive SSL: Design, Implementation and Overhead Analysis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Work in Progress: Self-Adaptation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adaptive Self-optimization in Distributed Dynamic Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Root Cause Isolation for Self Healing in J2EE Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Weighted Voting Mechanism for Action Selection Problem in Self-Adaptive Software",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Adaptive Systems for Information Survivability: PMOP and AWDRAT",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Adapting Context Definition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-optimizing Peer-to-Peer Networks with Selfish Processes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Self-Adaptive Extensible Embedded Processor",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Work in Progress: Self-Organization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scalable and Efficient Sensor Network Self-Configuration in BioANS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Self-organizing Virtual Macro Sensors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Biologically inspired Self-Organized Blob Structures on Amorphous Computers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robot Search in 3D Swarm Construction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Cooperative, Self-Organised Replica Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "In Search of Simplicity: A Self-Organizing Group Communication Overlay",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Meta-Regression: A Framework for Robust Reactive Optimization",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbbxdhig": "11/3786",
+  "Dblpbxsvenbrueckner": "b/SvenBrueckner",
+  "Dblpdfxgigi": "35/6868",
+  "Dblpdixgjig": "38/6986",
+  "Dblphgxeegc": "76/4462",
+  "Dblphxkarenzitahaigh": "h/KarenZitaHaigh",
+  "Dblphxmichaelghinchey": "h/MichaelGHinchey",
+  "Dblpiexfgdh": "84/5637",
+  "Dblpjjxgbi": "99/618",
+  "Dblppxhvdparunak": "p/HVDParunak",
+  "Dblpsxgeraldjsussman": "s/GeraldJSussman"
+ }
+}

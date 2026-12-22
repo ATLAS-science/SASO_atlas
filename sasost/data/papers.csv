@@ -1,0 +1,51 @@
+edition,year,kind,title,people,session,programme
+1,2011,keynote,SocioAware Agents - Better Agents?,Frank Schweitzer,,sasost2011.txt
+1,2011,paper,Towards Secure User-Centric Networking: Service-Oriented and Decentralized Social Networks,Ingmar Baumgart; Fabian Hartmann,,sasost2011.txt
+1,2011,paper,Pervasive Middleware Goes Social: The SAPERE Approach,Gabriella Castelli; Marco Mamei; Alberto Rosi; Franco Zambonelli,,sasost2011.txt
+1,2011,keynote,Modeling the Dynamics of Inter-Personal Interest Exchange,H. Van Dyke Parunak,,sasost2011.txt
+2,2013,invited,"Raising social awareness - implications, analysis and design of socio-technical systems",Jean Botev,,sasost2013.txt
+2,2013,invited,Social capital for self-organising Socio-technical systems,Jeremy Pitt,,sasost2013.txt
+2,2013,invited,Exploit the technical to explore the social: the case of emergent virtual teams,Giuseppe Valetto,,sasost2013.txt
+2,2013,invited,Topological and Temporal Complexity in Socio-Technical Systems,Ingo Scholtes,,sasost2013.txt
+2,2013,invited,The Importance of Asymmetry for Rapidly Reaching Consensus,Jacob Beal,,sasost2013.txt
+2,2013,paper,Application of Learning to Trust-Adaptive Agents,Yvonne Bernard; Jan Kantert; Lukas Klejnowski; Nils Schreiber; Christian Müller-Schloer,,sasost2013.txt
+2,2013,invited,Trust-based Algorithms and Decision Procedures for Power Management Systems,Gerrit Anders,,sasost2013.txt
+2,2013,invited,Adapting rules and policies in open systems,Dídac Busquets,,sasost2013.txt
+2,2013,invited,Exploiting self-organising communities to improve recommendations in P2P systems,Matteo Mordacchini,,sasost2013.txt
+3,2014,keynote,Big Data and Society,Ingo Scholtes,,sasost2014.txt
+3,2014,session,Normative and Trust-Aware Systems,,,sasost2014.txt
+3,2014,paper,An Effective Implementation of Norms in Trust-Aware Open Self-Organising Systems,Jan-Philipp Steghöfer; Gerrit Anders; Jan Kantert; Christian Müller-Schloer; Wolfgang Reif,Normative and Trust-Aware Systems,sasost2014.txt
+3,2014,session,Analysis and Modelling,,,sasost2014.txt
+3,2014,paper,Statistical Inference Framework for Source Detection of Contagion Processes on Arbitrary Network Structures,Nino Antulov-Fantulin; Alen Lancic; Hrvoje Stefancic; Mile Sikic; Tomislav Smuc,Analysis and Modelling,sasost2014.txt
+3,2014,paper,"It's Good to Be Different: Diversity, Heterogeneity, and Dynamics in Collective Systems",Peter R. Lewis; Harry Goldingay; Vivek Nallur,Analysis and Modelling,sasost2014.txt
+3,2014,session,Collective Awareness,,,sasost2014.txt
+3,2014,paper,Collective Awareness for Collective Action in Socio-technical Systems,Aikaterini Bourazeri; Jeremy Pitt,Collective Awareness,sasost2014.txt
+3,2014,paper,Cognitive Structure of Collective Awareness Platforms,Franco Bagnoli; Andrea Guazzini; Giovanna Pacini; Ioannis Stavrakakis; Evangelia Kokolaki; George Theodorakopoulos,Collective Awareness,sasost2014.txt
+3,2014,paper,"Reflection, Collectives and Adaptation: the Role of Models in the Design of Collective Adaptive Systems",Stuart Anderson; Mark Hartswood; Marina Jirotka,Collective Awareness,sasost2014.txt
+3,2014,session,Smart Cities,,,sasost2014.txt
+3,2014,invited,Using the Digital City Exchange platform for real-time monitoring and prediction in smart cities,Koen van Dam,Smart Cities,sasost2014.txt
+3,2014,invited,Self-Organising Socio-Technical Systems for Smart Cities,Jeremy Pitt,Smart Cities,sasost2014.txt
+4,2015,keynote,Informational Braess Paradox: The Effect of Information on Traffic Congestion,Asu Ozdaglar,,sasost2015.txt
+4,2015,invited,Understanding Complex Systems: When Big Data meets Network Science,Ingo Scholtes,,sasost2015.txt
+4,2015,paper,Privacy-by-Norms Privacy Expectations in Online Interactions,Theodore Patkos; Giorgos Flouris; Panagiotis Papadakos; Antonis Bikakis; Pompeu Casanovas; Jorge González-Conejero; Rebeca Varela Figueroa; Anthony Hunter; Gudjon Idir; George Ioannidis; Marta Kacprzyk-Murawska; Andrzej Nowak; Jeremy Pitt; Dimitris Plexousakis; Agnieszka Rychwalska; Alexandru Stan,,sasost2015.txt
+4,2015,paper,Enhancing RPL for Robust and Efficient Routing in Challenging Environments,Jan Kantert; Christian Ringwald; Georg von Zengen; Sven Tomforde; Lars C. Wolf; Christian Müller-Schloer,,sasost2015.txt
+4,2015,paper,All Together Now: Collective Intelligence for Computer-Supported Collective Action,Giuseppe Valetto; Antonio Bucchiarone; Kurt Geihs; Monika Büscher; Katrina Petersen; Andrzej Nowak; Agnieszka Rychwalska; Jeremy Pitt; Joseph Shalhoub; Francesca Rossi; Paolo Silingardi; Paola Bernardeschi,,sasost2015.txt
+4,2015,paper,Socio-Inspired Design Approaches for Self-Adaptive and Self-Organizing Collaborative Systems,Jean Botev; Steffen Rothkugel; Johannes Klein,,sasost2015.txt
+4,2015,paper,Increasing Information in Socio-Technical MAS Considered Contentious,Vivek Nallur; Julien Monteil; Tyler Sammons; Mélanie Bouroche; Siobhán Clarke,,sasost2015.txt
+4,2015,paper,A Keyless Gossip Algorithm Providing Light-Weight Data Privacy for Prosumer Markets,Sascha Niro; Jose M. Lopez; Dirk Westhoff; Andreas H. Christ,,sasost2015.txt
+5,2016,keynote,"Cross-, Inter-, Multi-, Transdisciplinary Design of Sociotechnical Systems",Kurt Geihs,,sasost2016.txt
+5,2016,invited,Designing Computational Models of Culture-Dependent Behaviours for Virtual Agent Systems,Birgit Lugrin,,sasost2016.txt
+5,2016,paper,Bitcoin and the Myth of Decentralization: Socio-technical Proposals for Restoring Network Integrity,Ariel Ekblaw; Chelsea Barabas; Jonathan Harvey-Buschel; Andrew Lippman,,sasost2016.txt
+5,2016,paper,Emergent Communities in Socio-cognitive Networks,Vincent Danos; Ricardo Honorato-Zimmer,,sasost2016.txt
+5,2016,paper,Interactive Self-Governance and Value-Sensitive Design for Self-Organising Socio-technical Systems,Jeremy Pitt; Ada Diaconescu,,sasost2016.txt
+5,2016,paper,"Bottom-Up Norm Adjustment in Open, Heterogeneous Agent Societies",Sarah Edenhofer; Christopher Stifter; Youssef Madkour; Sven Tomforde; Jan Kantert; Christian Müller-Schloer; Jörg Hähner,,sasost2016.txt
+6,2017,keynote,The Development of Complex Governance Regimes in Sovereign Online Communities,Seth Frey,,sasost2017.txt
+6,2017,session,Socio-Technical Systems Design,Jean Botev,,sasost2017.txt
+6,2017,paper,Social and Asocial Learning in Collective Action Problems: The Rise and Fall of Socially-Beneficial Behaviour,Peter R. Lewis; Anikó Ekárt,Socio-Technical Systems Design,sasost2017.txt
+6,2017,paper,Knowledge Management Processes and Design Principles for Self-Governing Socio-Technical Systems,Jeremy Pitt; Josiah Ober; Ada Diaconescu,Socio-Technical Systems Design,sasost2017.txt
+6,2017,invited,A Change Management Perspective on Interactive Self-Governance,Jan-Philipp Steghöfer,Socio-Technical Systems Design,sasost2017.txt
+6,2017,session,Vehicular and Industrial Applications,Jan-Philipp Steghöfer,,sasost2017.txt
+6,2017,paper,Situation-Based Autonomic Management of Automobile Cruise Control Systems,Arun Adiththan; Kaliappa Ravindran; S. Ramesh,Vehicular and Industrial Applications,sasost2017.txt
+6,2017,paper,Distributive Justice for Fair Auto-Adaptive Clusters of Connected Vehicles,Julian Pedro Garbiso; Ada Diaconescu; Marceau Coupechoux; Jeremy Pitt; Bertrand Leroy,Vehicular and Industrial Applications,sasost2017.txt
+6,2017,paper,Smart-CPR: Self-Organisation and Self-Governance in the Sharing Economy,David Burth Kurka; Jeremy Pitt,Vehicular and Industrial Applications,sasost2017.txt
+6,2017,keynote,Let's Be More Tolerant: Differences Are Good Things,Stephen Marsh,Vehicular and Industrial Applications,sasost2017.txt

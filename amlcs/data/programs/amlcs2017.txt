@@ -1,0 +1,11 @@
+# AMLCS 2017 (workshop no. 1), held with SASO 2017
+# source: https://dblp.org/ (conf/saso/2017fasw; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# source: data/sources/workshop-papers.tsv (programme pages and tables of contents, read 2026-12-22)
+FID: A Faster Image Distribution System for Docker Platform | Kangjin Wang {Kangjin Wang Dblpcahxdfee}; Yong Yang {Yong Yang Dblpbbxdfh}; Ying Li {Ying Li Dblpccxbiaf}; Hanmei Luo {Hanmei Luo Dblpcdixafjb}; Lin Ma {Lin Ma Dblphexdgai}
+In Search of the Ideal Storage Configuration for Docker Containers | Vasily Tarasov {Vasily Tarasov Dblphdxfhgj}; Lukas Rupprecht {Lukas Rupprecht Dblpjbxjdca}; Dimitris Skourtis {Dimitris Skourtis Dblpbbfxfjei}; Amit Warke {Amit Warke Dblpcahxccdi}; Dean Hildebrand {Dean Hildebrand Dblpfgxdaai}; Mohamed Mohamed {Mohamed Mohamed Dblpiexijgd}; NagaPramod Mandagere {NagaPramod Mandagere Dblphixeihe}; Wenji Li {Wenji Li Dblpfhxbgfg}; Raju Rangaswami {Raju Rangaswami Dblpbdxejhh}; Ming Zhao {Ming Zhao Dblpzxmingzhaoc}
+Auto-Scaling of Containers: The Impact of Relative and Absolute Metrics | Emiliano Casalicchio {Emiliano Casalicchio Dblpbaxcedi}; Vanessa Perciballi {Vanessa Perciballi Dblpbjixheie}
+Quality of Service Models for Microservices and Their Integration into the SWITCH IDE | Polona Stefanic {Polona Stefanic Dblpbjbxdfha}; Matej Cigale {Matej Cigale Dblpbjexigjc}; Andrew Jones {Andrew Jones Dblpbfxgjbf}; Vlado Stankovski {Vlado Stankovski Dblpafxghh}
+SWITCH-ing from Multi-Tenant to Event-Driven Videoconferencing Services | Jernej Trnkoczy {Jernej Trnkoczy Dblpdbxdgdh}; Uros Pascinski {Uros Pascinski Dblpcahxdfec}; Sandi Gec {Sandi Gec Dblpbjbxdfid}; Vlado Stankovski {Vlado Stankovski Dblpafxghh}
+@invited Securing Docker's Supply Chain with TUF | Justin Cappos
+@invited Emulation of Automated Control of Large Data Centers At Scale Using Containers | Alan Sill {Alan Sill Dblpbddxcfea}
+@invited Distributed Performance Management for Large-Scale Enterprise Systems: A Model-based Approach | Sherif Abdelwahed {Sherif Abdelwahed Dblpaxsherifabdelwahed}

@@ -1,0 +1,6 @@
+# SCOPES 2015 (workshop no. 1), held with SASO 2015
+# source: https://dblp.org/ (conf/saso/2015w; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Toward Predicting Distributed Systems Dynamics | Amy Kumar {Amy Kumar Dblpbdcxeihb}; Jacob Beal {Jacob Beal Dblpecxbjfd}; Soura Dasgupta {Soura Dasgupta Dblpafxgdhd}; Raghu Mudumbai {Raghu Mudumbai Dblpdexeacg}
+Exploring Spatio-temporal Properties of Bike-Sharing Systems | Vincenzo Ciancia {Vincenzo Ciancia Dblpfaxbjda}; Diego Latella {Diego Latella Dblpjaxcfca}; Mieke Massink {Mieke Massink Dblphjxbhce}; Rytis Paskauskas {Rytis Paskauskas Dblpbegxafie}
+Computational Fields Meet Augmented Reality: Perspectives and Challenges | Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Angelo Croatti {Angelo Croatti Dblpbgjxgbjc}; Alessandro Ricci {Alessandro Ricci Dblpcgxghbi}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
+A Logic Language for Run Time Assessment of Spatial Properties in Self-Organizing Systems | Francesco Luca De Angelis {Francesco Luca De Angelis Dblpcaxcgig}; Giovanna Di Marzo Serugendo {Giovanna Di Marzo Serugendo Dblpsxgdmserugendo}
