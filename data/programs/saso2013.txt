@@ -4,13 +4,23 @@
 # checked 2026-12-22 against Crossref (https://api.crossref.org/, the IEEE records of the proceedings): dblp lists every paper.
 # All papers of the proceedings, in the order of their first pages.
 # The second book holds the workshops; only the texts of the conference itself are taken from it (COMPANION in tools/import_dblp.py).
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://www.cs.drexel.edu/saso2013/program.php (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 42 papers of the proceedings placed in their sessions, 4 talks only in the programme, 3 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   Titles of the keynotes and of the industry talk from the call for participation (https://alice.wu.ac.at/hyperkitty/list/cfp@alice.wu.ac.at/thread/NRPSVUBWUN4L2ASBD7HVXTXIE3RKVCTB). A fourth tutorial, "Adaptivity via Situation Awareness and Self-Modeling", is listed there without speakers.
+@talk From Self-Organizing Mechanisms to Design Patterns to Engineering Self-Organizing Applications | Jose Luis Fernandez-Marquez {Jose Luis Fernandez-Marquez Dblpgexccbd}; Giovanna Di Marzo Serugendo {Giovanna Di Marzo Serugendo Dblpsxgdmserugendo}
+@talk Formal Models of Social Processes: The Pursuit of Computational Justice in Self-Organising Multi-Agent Systems | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Dídac Busquets {Dídac Busquets Dblpjhxcfhf}; Régis Riveret {Régis Riveret Dblphhxcfbc}
+@talk Complex Structures and Collective Dynamics in Networked Systems: A Tutorial | Ingo Scholtes {Ingo Scholtes Dblpsxingoscholtes}; Markus Esch {Markus Esch Dblpfhxehga}
+@session Keynote | David Breen {David E. Breen Dblpdjxbhia}
+@keynote No Equations, No Variables: A Computer-Assisted Approach to Modeling Complex Systems | Yannis Kevrekidis
+@session Distributed Systems and Smart Grid | Ichiro Satoh {Ichiro Satoh Dblpacxccii}
 A Trust- and Cooperation-Based Solution of a Dynamic Resource Allocation Problem | Gerrit Anders {Gerrit Anders Dblpebxbajec}; Jan-Philipp Steghöfer {Jan-Philipp Steghöfer Dblpbgxhbch}; Florian Siefert {Florian Siefert Dblpbbhxgada}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}
 Self-Adapting Coalition Formation Among Electric Vehicles in Smart Grids | Gabriel de Oliveira Ramos {Gabriel de Oliveira Ramos Dblpbddxccjj}; Juan C. Burguillo-Rial {Juan C. Burguillo-Rial Dblpcgxgfae}; Ana L. C. Bazzan {Ana L. C. Bazzan Dblpbxanalcbazzan}
 A Holonic Control Architecture for a Heterogeneous Multi-Objective Smart Micro-Grid | Sylvain Frey {Sylvain Frey Dblpdcxjaie}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; David Menga {David Menga Dblphjxggaf}; Isabelle M. Demeure {Isabelle M. Demeure Dblpdxisabellemdemeure}
+@session Models and Algorithms | Salima Hassas {Salima Hassas Dblpdixchej}
 Regulating Concurrency in Software Transactional Memory: An Effective Model-based Approach | Pierangelo di Sanzo {Pierangelo di Sanzo Dblpdexdbhf}; Francesco Del Re {Francesco Del Re Dblpbdhxijjb}; Diego Rughetti {Diego Rughetti Dblpefxbfhe}; Bruno Ciciani {Bruno Ciciani Dblpcxbrunociciani}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
 Model-based Design of Self-adapting Networked Signal Processing Systems | Julio A. de Oliveira Filho {Julio A. de Oliveira Filho Dblpegxcabb}; Zoltán Papp {Zoltán Papp Dblphhxffhf}; Relja Djapic {Relja Djapic Dblpdexdbaa}; Job Oostveen {Job Oostveen Dblpigxhbb}
 JA-BE-JA: A Distributed Algorithm for Balanced Graph Partitioning | Fatemeh Rahimian {Fatemeh Rahimian Dblpbixiahb}; Amir Hossein Payberah {Amir Hossein Payberah Dblpdcaxeiid}; Sarunas Girdzijauskas {Sarunas Girdzijauskas Dblpecxdjje}; Márk Jelasity {Márk Jelasity Dblpjjxgbi}; Seif Haridi {Seif Haridi Dblphxseifharidi}
+@session Short papers | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
 A Search-Based Approach for Architectural Design of Feedback Control Concerns in Self-Adaptive Systems | Sandro Santos Andrade {Sandro Santos Andrade Dblpejxbihh}; Raimundo José de Araújo Macêdo {Raimundo José de Araújo Macêdo Dblpmxrjdamacedo}
 Simulating Self-Adaptive Component-Based Systems Using MATLAB/Simulink | Christian Heinzemann {Christian Heinzemann Dblphgxghgb}; Jan Rieke {Jan Rieke Dblpdgxjhcj}; Wilhelm Schäfer {Wilhelm Schäfer Dblpdbxfiaj}
 Self-managing Overlays for Infrastructure-less Networks | Luciano Baresi {Luciano Baresi Dblpbxlucianobaresi}; Sam Guinea {Sam Guinea Dblpahxchhc}; Panteha Saeedi {Panteha Saeedi Dblpbccxdgjb}
@@ -19,27 +29,29 @@ Constraint-Based Autonomic Reconfiguration | John A. Hewson {John A. Hewson Dblp
 Toward an Automatic, Online Behavioral Malware Classification System | Raymond Canzanese {Raymond Canzanese Dblpbhxbahic}; Moshe Kam {Moshe Kam Dblpdbxgefa}; Spiros Mancoridis {Spiros Mancoridis Dblpmxspirosmancoridis}
 An Advisor Concept for Distributed Self-organizing Systems Acting in Highly Connected Environments | Philipp Grosselfinger {Philipp Grosselfinger Dblpbdhxijje}; Jörg Denzinger {Jörg Denzinger Dblpdxjdenzinger}; Bernhard Bauer {Bernhard Bauer Dblpbxbernhardbauer}
 Configuration Management for Proactive Adaptation in Pervasive Environments | Sebastian VanSyckel {Sebastian VanSyckel Dblpbgxbbecg}; Dominik Schäfer {Dominik Schäfer Dblpdfxbfef}; Gregor Schiele {Gregor Schiele Dblpjhxefje}; Christian Becker {Christian Becker Dblpbxchristianbecker}
+@session Industry talk | Larry Alexander
+@invited Meeting the Challenge of Large-Scale Socio-Technical Systems Development in the Age of Complexity | Jeffrey Wilcox
+@session Swarms | Paul Robertson {Paul Robertson Dblpegxefehyb}
 Superdiffusive Dispersion and Mixing of Swarms with Reactive Levy Walks | Jacob Beal {Jacob Beal Dblpecxbjfd}
 Distributed Sequential Task Allocation in Foraging Swarms | Harry Goldingay {Harry Goldingay Dblpaexcjbi}; Jort van Mourik {Jort van Mourik Dblpbcxbihc}
 Tracking Time-Dependent Scalar Fields with Swarms of Mobile Sensors | Joshua Kirby {Joshua Kirby Dblpbbhxjaih}; Marco Antonio Montes de Oca {Marco Antonio Montes de Oca Dblpaexbgjc}; Steven Senger {Steven Senger Dblpcexbjef}; Louis F. Rossi {Louis F. Rossi Dblpdhxbbig}; Chien-Chung Shen {Chien-Chung Shen Dblpjjxeag}
 Modeling and Analyzing Large Swarms with Covert Leaders | Yu Sun {Yu Sun Dblpgcxdgij}; Louis F. Rossi {Louis F. Rossi Dblpdhxbbig}; Hao Luan {Hao Luan Dblpdcxegff}; Chien-Chung Shen {Chien-Chung Shen Dblpjjxeag}
+@session Autonomic Management and Middleware | Luciano Baresi {Luciano Baresi Dblpbxlucianobaresi}
 A Framework for the Coordination of Multiple Autonomic Managers in Cloud Environments | Frederico Alvares de Oliveira Jr. {Frederico Alvares de Oliveira Jr. Dblpibxbbfad}; Thomas Ledoux {Thomas Ledoux Dblpafxgigj}; Rémi Sharrock {Rémi Sharrock Dblpabxceia}
 Increasing Efficiency of Data-flow Based Middleware Systems by Adapting Data Generation | Herwig Guggi {Herwig Guggi Dblpbhxbadch}; Bernhard Rinner {Bernhard Rinner Dblpbixdcig}
+@session Keynote | David Breen {David E. Breen Dblpdjxbhia}
+@keynote Architectured Self-Organized Systems: Toward the Best of Both Worlds by "Morphogenetic Engineering" | Rene Doursat {Rene Doursat Dblpecxbfi}
+@session Heuristics and Learning | Giacomo Cabri {Giacomo Cabri Dblpfbxfjga}
 Making Mobile Users' Devices Aware of the Surrounding Physical Environment: An Approach Based on Cognitive Heuristics | Matteo Mordacchini {Matteo Mordacchini Dblphbxgebg}; Andrea Passarella {Andrea Passarella Dblpabxgiad}; Martin J. Chorley {Martin J. Chorley Dblpccxhfbc}; Gualtiero Colombo {Gualtiero Colombo Dblpijxgejh}; Vlad Tanasescu {Vlad Tanasescu Dblpgdxfcjg}
 Learning to be Different: Heterogeneity and Efficiency in Distributed Smart Camera Networks | Peter R. Lewis {Peter R. Lewis Dblpcexeeia}; Lukas Esterle {Lukas Esterle Dblpbjxbadch}; Arjun Chandra {Arjun Chandra Dblpeexdcdg}; Bernhard Rinner {Bernhard Rinner Dblpbixdcig}; Xin Yao {Xin Yao Dblpcgxdgeg}
 Meta-control for Adaptive Cybersecurity in FUZZBUSTER | David J. Musliner {David J. Musliner Dblpmxdavidjmusliner}; Scott E. Friedman {Scott E. Friedman Dblpfhxjjce}; Jeffrey M. Rye {Jeffrey M. Rye Dblpajxiihi}; Tom Marble {Tom Marble Dblpbcdxigfe}
 A Reductionist Approach to Hypothesis-Catching for the Analysis of Self-Organizing Decision-Making Systems | Heiko Hamann {Heiko Hamann Dblpcgxebee}
+@session Wireless Networks | Ichiro Satoh {Ichiro Satoh Dblpacxccii}
 Adaptive Online Estimation of Temporal Connectivity in Dynamic Wireless Networks | Venkat Iyer {Venkat Iyer Dblphhxjjja}; Qingzhi Liu {Qingzhi Liu Dblpafxbaeii}; Stefan Dulman {Stefan Dulman Dblpgexihf}; Koen Langendoen {Koen Langendoen Dblplxkoenlangendoen}
 Lightweight Self-organizing Reconfiguration of Opportunistic Infrastructure-mode WiFi Networks | Daniel J. Dubois {Daniel J. Dubois Dblpgjxhhfj}; Yosuke Bando {Yosuke Bando Dblpjaxca}; Konosuke Watanabe {Konosuke Watanabe Dblpbhxcafh}; Henry Holtzman {Henry Holtzman Dblphdxhffg}
-@talk From Self-Organizing Mechanisms to Design Patterns to Engineering Self-Organizing Applications | Jose Luis Fernandez-Marquez {Jose Luis Fernandez-Marquez Dblpgexccbd}; Giovanna Di Marzo Serugendo {Giovanna Di Marzo Serugendo Dblpsxgdmserugendo}
-@talk Formal Models of Social Processes: The Pursuit of Computational Justice in Self-Organising Multi-Agent Systems | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Dídac Busquets {Dídac Busquets Dblpjhxcfhf}; Régis Riveret {Régis Riveret Dblphhxcfbc}
-@talk Complex Structures and Collective Dynamics in Networked Systems: A Tutorial | Ingo Scholtes {Ingo Scholtes Dblpsxingoscholtes}; Markus Esch {Markus Esch Dblpfhxehga}
-@session Posters |
-Self-Organising Services | Giovanna Di Marzo Serugendo {Giovanna Di Marzo Serugendo Dblpsxgdmserugendo}; Jose Luis Fernandez-Marquez {Jose Luis Fernandez-Marquez Dblpgexccbd}
-ASSISI: Charged Hot Bees Shakin' in the Spotlight | Thomas Schmickl {Thomas Schmickl Dblpgaxddbd}; Martina Szopek {Martina Szopek Dblpbdbxjfad}; Michael Bodi {Michael Bodi Dblpejxiddg}; Sibylle Hahshold {Sibylle Hahshold Dblpbdbxjfge}; Gerald Radspieler {Gerald Radspieler Dblpfexhaja}; Ronald Thenius {Ronald Thenius Dblpfexgfg}; Stjepan Bogdan {Stjepan Bogdan Dblphdxfdgj}; Damjan Miklic {Damjan Miklic Dblpdfxhhed}; Karlo Griparic {Karlo Griparic Dblpbcexafdg}; Tomislav Haus {Tomislav Haus Dblpfdxjjgi}; Serge Kernbach {Serge Kernbach Dblpjhxhaig}; Olga Kernbach {Olga Kernbach Dblpegxbaeai}
-Using CVL to Support Self-Adaptation of Fault-Tolerant Service Compositions | Amanda Sávio Nascimento {Amanda Sávio Nascimento Dblpfjxjjii}; Cecília M. F. Rubira {Cecília M. F. Rubira Dblpiaxfhfc}; Fernando Castor {Fernando Castor Dblpfxfcfilho}
-FESAS: Towards a Framework for Engineering Self-Adaptive Systems | Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}; Sebastian VanSyckel {Sebastian VanSyckel Dblpbgxbbecg}; Christian Becker {Christian Becker Dblpbxchristianbecker}
-Self-synchronization of Nonidentical Machines in Machine-to-Machine Systems | Iva Bojic {Iva Bojic Dblpafxicee}; Mario Kusek {Mario Kusek Dblpjhxddii}
+@session Panel | 
+@panel Social Implications of SASO Systems and Technologies | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt} [moderator]; Ingo Scholtes {Ingo Scholtes Dblpsxingoscholtes}; Mihaela Ulieru {Mihaela Ulieru Dblpigxgid}; Giuseppe Valetto {Giuseppe Valetto Dblpacxbgfb}
+@session Poster session: Demonstrations | Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
 Spatial Computing Meets Realistic Mobile Wireless Problems | Bernát Wiandt {Bernát Wiandt Dblpbbhxdbhi}; Vilmos Simon {Vilmos Simon Dblpahxgaci}; András Kokuti {András Kokuti Dblpbbjxadic}; Jacob Beal {Jacob Beal Dblpecxbjfd}
 Secure Channel Service for MANETs | Francesco L. De Angelis {Francesco L. De Angelis Dblpcaxcgig}; Jose Luis Fernandez-Marquez {Jose Luis Fernandez-Marquez Dblpgexccbd}; Giovanna Di Marzo Serugendo {Giovanna Di Marzo Serugendo Dblpsxgdmserugendo}
 Ants, To-Go: A Portable Demonstration of Large Infrastructure Cyber Defense | Glenn A. Fink {Glenn A. Fink Dblpifxjag}; Keith Fligg {Keith Fligg Dblpgixhejj}; Jereme N. Haack {Jereme N. Haack Dblpcdxeghb}
@@ -51,3 +63,9 @@ Self Organising Flexible Demand for Smart Grid | Patricio E. Petruzzi {Patricio 
 Toward Systematic Conveying of Architecture Design Knowledge for Self-Adaptive Systems | Sandro Santos Andrade {Sandro Santos Andrade Dblpejxbihh}; Raimundo José de Araújo Macêdo {Raimundo José de Araújo Macêdo Dblpmxrjdamacedo}
 Exemplifying Conflict Resolution in Multi-objective Smart Micro-Grids | Sylvain Frey {Sylvain Frey Dblpdcxjaie}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; David Menga {David Menga Dblphjxggaf}; Isabelle M. Demeure {Isabelle M. Demeure Dblpdxisabellemdemeure}
 Tile Assembly Simulator: A Software Package for Tile-Based Algorithmic Self-Assembly | Tyler Fochtman {Tyler Fochtman Dblpbfbxdfaj}; Matthew J. Patitz {Matthew J. Patitz Dblpdbxehgj}
+@session Posters | Daniel J. Dubois {Daniel J. Dubois Dblpgjxhhfj}
+Self-synchronization of Nonidentical Machines in Machine-to-Machine Systems | Iva Bojic {Iva Bojic Dblpafxicee}; Mario Kusek {Mario Kusek Dblpjhxddii}
+Self-Organising Services | Giovanna Di Marzo Serugendo {Giovanna Di Marzo Serugendo Dblpsxgdmserugendo}; Jose Luis Fernandez-Marquez {Jose Luis Fernandez-Marquez Dblpgexccbd}
+FESAS: Towards a Framework for Engineering Self-Adaptive Systems | Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}; Sebastian VanSyckel {Sebastian VanSyckel Dblpbgxbbecg}; Christian Becker {Christian Becker Dblpbxchristianbecker}
+Using CVL to Support Self-Adaptation of Fault-Tolerant Service Compositions | Amanda Sávio Nascimento {Amanda Sávio Nascimento Dblpfjxjjii}; Cecília M. F. Rubira {Cecília M. F. Rubira Dblpiaxfhfc}; Fernando Castor {Fernando Castor Dblpfxfcfilho}
+ASSISI: Charged Hot Bees Shakin' in the Spotlight | Thomas Schmickl {Thomas Schmickl Dblpgaxddbd}; Martina Szopek {Martina Szopek Dblpbdbxjfad}; Michael Bodi {Michael Bodi Dblpejxiddg}; Sibylle Hahshold {Sibylle Hahshold Dblpbdbxjfge}; Gerald Radspieler {Gerald Radspieler Dblpfexhaja}; Ronald Thenius {Ronald Thenius Dblpfexgfg}; Stjepan Bogdan {Stjepan Bogdan Dblphdxfdgj}; Damjan Miklic {Damjan Miklic Dblpdfxhhed}; Karlo Griparic {Karlo Griparic Dblpbcexafdg}; Tomislav Haus {Tomislav Haus Dblpfdxjjgi}; Serge Kernbach {Serge Kernbach Dblpjhxhaig}; Olga Kernbach {Olga Kernbach Dblpegxbaeai}
