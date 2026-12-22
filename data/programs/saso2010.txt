@@ -9,7 +9,7 @@
 @talk Parameters and Tuning Methods in Evolutionary Computing | Gusz Eiben {A. E. Eiben Dblpexaeeiben}
 @talk Self-Organizing Applications with Polyagents (SOAPa) | Sven Brueckner {Sven A. Brueckner Dblpbxsvenbrueckner}
 @session Keynotes | 
-@keynote Cooperation, Norms, and Conflict in Peer-to-Peer and Social Systems | Dirk Helbing
+@keynote Cooperation, Norms, and Conflict in Peer-to-Peer and Social Systems | Dirk Helbing {Dirk Helbing Dblphixgadg}
 @keynote Computing in a Dangerous World | Howard Shrobe {Howard E. Shrobe Dblpsxhowardeshrobe}
 @session Cloud Computing | Jerry Rolia {Jerry Rolia Dblprxjerryrolia}
 VCAE: A Virtualization and Consolidation Analysis Engine for Large Scale Data Centers | Haifeng Chen {Haifeng Chen Dblpaixfh}; Hui Kang {Hui Kang Dblpcexbcfi}; Guofei Jiang {Guofei Jiang Dblpehxeecc}; Kenji Yoshihira {Kenji Yoshihira Dblpdixegh}; Akhilesh Saxena {Akhilesh Saxena Dblpejxbjhg}

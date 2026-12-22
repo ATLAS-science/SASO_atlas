@@ -3,30 +3,48 @@
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
 # checked 2026-12-22 against Crossref (https://api.crossref.org/, the IEEE records of the proceedings): dblp lists every paper.
 # All papers of the proceedings, in the order of their first pages.
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: http://www.cscs.umich.edu/SASO2011/index.php?menu=technical_program (copy of 2011-08-18 on https://web.archive.org/) (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 23 papers of the proceedings placed in their sessions, 4 talks only in the programme, 10 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   The advance programme names no session chairs, and the members of its panel were still to be announced. The tutorial printed in the proceedings as "Self-Aware Networks" was announced as "Autonomic and Self-Aware Networks, and the Example of the Cognitive Packet Network", by Erol Gelenbe and Ricardo Lent.
+@session Tutorials | 
+@talk Self-Aware Networks | Erol Gelenbe {Erol Gelenbe Dblpgxerolgelenbe}
+@talk Modeling and Application of Self-Organizing Systems | Richard Holzer {Richard Holzer Dblphxrichardholzer}; Hermann de Meer {Hermann de Meer Dblpmxhermanndemeer}
+@talk Self-organizing Smart Camera Systems | Jörg Hähner {Jörg Hähner Dblpejxefid}
+@talk How to Build Self-Modeling Systems | Christopher Landauer {Christopher Landauer Dblpdcxbef}; Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}
+@session Keynote | 
+@keynote Self-Organizing and Self-Adaptive Methods for Autonomous Naval Systems: Research Progress, Lessons Learned, Future Directions | Marc Steinberg
+@session Meta-Adaptation | 
 Controlling the Learning Dynamics of Interacting Self-Adapting Systems | Nils Rosemann {Nils Rosemann Dblpcbxccbd}; Werner Brockmann {Werner Brockmann Dblpghxgijj}; Christian Lintze {Christian Lintze Dblpijxbadhd}
 Dependable Risk-Aware Efficiency Improvement for Self-Organizing Emergent Systems | Jonathan Hudson {Jonathan Hudson Dblpaaxfedd}; Jörg Denzinger {Jörg Denzinger Dblpdxjdenzinger}; Holger Kasinger {Holger Kasinger Dblpggxfegg}; Bernhard Bauer {Bernhard Bauer Dblpbxbernhardbauer}
+@session Spatial Computing | 
 VSO: Self-Organizing Spatial Publish Subscribe | Shun-Yun Hu {Shun-Yun Hu Dblphxshunyunhu}; Kuan-Ta Chen {Kuan-Ta Chen Dblpacxbhid}
 NetDetect: Neighborhood Discovery in Wireless Networks Using Adaptive Beacons | Venkat Iyer {Venkat Iyer Dblphhxjjja}; Andrei Pruteanu {Andrei Pruteanu Dblpddxjaie}; Stefan Dulman {Stefan Dulman Dblpgexihf}
 Self-Stabilizing Computation and Preservation of Knowledge of Neighbor Clusters | Colette Johnen {Colette Johnen Dblpbgxeaeh}; Fouzi Mekhaldi {Fouzi Mekhaldi Dblpjgxhfaj}
 Incentive-Based Self-Organization for 2 Dimensional Event Tracking | John Meyer {John Meyer Dblpggxfji}; Fatma Mili {Fatma Mili Dblpjgxbfhg}; Swapna Ghanekar {Swapna Ghanekar Dblpfaxefjd}
+@session Planning and Resource Allocation | 
 Autonomic Role and Mission Allocation Framework for Wireless Sensor Networks | Themistoklis Bourdenas {Themistoklis Bourdenas Dblpdcxbhha}; Kenji Tei {Kenji Tei Dblpgixdedf}; Shinichi Honiden {Shinichi Honiden Dblpbbxcfcc}; Morris Sloman {Morris Sloman Dblpjhxfaaa}
 Using an Automated Planner to Control an Organic Middleware | Julia Schmitt {Julia Schmitt Dblpijxjgej}; Michael Roth {Michael Roth Dblpgdxhgfyc}; Rolf Kiefhaber {Rolf Kiefhaber Dblpiaxihcf}; Florian Kluge {Florian Kluge Dblpecxedai}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
 Towards Self-Adaptation in Real-Time, Networked Systems: Efficient Solving of System Constraints for Automotive Embedded Systems | Marc Zeller {Marc Zeller Dblpdfxhbci}; Christian Prehofer {Christian Prehofer Dblppxcprehofer}; Gereon Weiss {Gereon Weiss Dblpfbxbhei}; Dirk Eilers {Dirk Eilers Dblpibxgiea}; Rudi Knorr {Rudi Knorr Dblpkxrudiknorr}
+@session Monitoring | 
 A Safety Engineering Framework for Open Adaptive Systems | Daniel Schneider {Daniel Schneider Dblpgbxgaadyb}; Mario Trapp {Mario Trapp Dblpibxcfic}
 Spectrum-Based Health Monitoring for Self-Adaptive Systems | Éric Piel {Éric Piel Dblpjfxcjca}; Alberto González-Sanchez {Alberto González-Sanchez Dblpgxalbertogonzalezc}; Hans-Gerhard Groß {Hans-Gerhard Groß Dblpbdxdjbd}; Arjan J. C. van Gemund {Arjan J. C. van Gemund Dblpibxdeag}
+@session New Architectures | 
 Modeling Self-* Systems Using Chemically-Inspired Composable Patterns | Akla-Esso Tchao {Akla-Esso Tchao Dblpjbxbadhd}; Matteo Risoldi {Matteo Risoldi Dblpcixbbbd}; Giovanna Di Marzo Serugendo {Giovanna Di Marzo Serugendo Dblpsxgdmserugendo}
+@session Dynamics of Self-Organization | 
 On the Impact of Variation on Self-Organizing Systems | Adam Campbell {Adam Campbell Dblpcxadamcampbell}; Cortney Riggs {Cortney Riggs Dblpjaxbadhd}; Annie S. Wu {Annie S. Wu Dblpegxdgii}
 A Reactive Agent Based Vehicle Platoon Algorithm with Integrated Obstacle Avoidance Ability | Franck Gechter {Franck Gechter Dblpggxbaej}; Jean-Michel Contet {Jean-Michel Contet Dblphaxbbcc}; Pablo Gruer {Pablo Gruer Dblphixghhh}; Abderrafiaa Koukam {Abderrafiaa Koukam Dblpkxabderkoukam}
+@session Keynote | 
+@keynote Self Organized Collective Wisdom (with a little help) | Scott Page {Scott E. Page Dblpbhxbajh}
+@session Social Dynamics | 
 The Axiomatisation of Socio-Economic Principles for Self-Organising Systems | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Julia Schaumeier {Julia Schaumeier Dblphixbadad}; Alexander Artikis {Alexander Artikis Dblpaxaartikis}
 Using the Process of Norm Emergence to Model Consensus Formation | Christopher D. Hollander {Christopher D. Hollander Dblpjexbadhd}; Annie S. Wu {Annie S. Wu Dblpegxdgii}
 Socially-Constrained Exogenously-Driven Opinion Dynamics: Explorations with a Multi-agent Model | H. Van Dyke Parunak {H. Van Dyke Parunak Dblppxhvdparunak}; Elizabeth Downs {Elizabeth Downs Dblpahxhbbe}; Andrew Yinger {Andrew Yinger Dblpfgxhgdg}
+@session Graph Self-Organization | 
 A Self-Organized Load-Balancing Algorithm for Overlay-Based Decentralized Service Networks | Giuseppe Valetto {Giuseppe Valetto Dblpacxbgfb}; Paul L. Snyder {Paul L. Snyder Dblpgexhgdf}; Daniel J. Dubois {Daniel J. Dubois Dblpgjxhhfj}; Elisabetta Di Nitto {Elisabetta Di Nitto Dblphgxegdf}; Nicolò Maria Calcavecchia {Nicolò Maria Calcavecchia Dblpajxibeh}
 Combining Trust and Self-Organization for Robust Maintaining of Information Coherence in Disturbed MAS | Quang-Anh Nguyen Vu {Quang-Anh Nguyen Vu Dblpjfxbadhd}; Salima Hassas {Salima Hassas Dblpdixchej}; Frederic Armetta {Frederic Armetta Dblpfexgjig}; Benoît Gaudou {Benoît Gaudou Dblpajxchdc}; Richard Canal {Richard Canal Dblpjdxbadhd}
+@session Exploratory Systems | 
 Neuroevolution of Controllers for Self-Organizing Mobile Ad Hoc Networks | David B. Knoester {David B. Knoester Dblpjjxgbef}; Philip K. McKinley {Philip K. McKinley Dblpmxphilipkmckinley}
 An Evolutionary Approach to Network Self-Organization and Resilient Data Diffusion | Andres J. Ramirez {Andres J. Ramirez Dblpfaxdjfc}; Betty H. C. Cheng {Betty H. C. Cheng Dblpjdxceea}; Philip K. McKinley {Philip K. McKinley Dblpmxphilipkmckinley}
-@talk Self-Aware Networks | Erol Gelenbe {Erol Gelenbe Dblpgxerolgelenbe}
-@talk Modeling and Application of Self-Organizing Systems | Richard Holzer {Richard Holzer Dblphxrichardholzer}; Hermann de Meer {Hermann de Meer Dblpmxhermanndemeer}
 @session Posters |
 The Dentition: A Complex System Demonstrating Self-* Principles | Alan Brook {Alan Brook Dblpihxbadhd}; Matthew Brook O'Donnell {Matthew Brook O'Donnell Dblpdbxcdbg}
 Towards Aware, Adaptive and Autonomic Sensor-Actuator Networks | Mahmoud ElGammal {Mahmoud ElGammal Dblpfexhgeb}; Mohamed Eltoweissy {Mohamed Eltoweissy Dblpcjxbdef}

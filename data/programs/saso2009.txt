@@ -4,8 +4,12 @@
 # checked 2026-12-22 against Crossref (https://api.crossref.org/, the IEEE records of the proceedings): dblp lists every paper.
 # All papers of the proceedings, in the order of their first pages.
 # programme: http://radlab.cs.berkeley.edu/saso2009/program_glance.html (read 2026-12-22)
-#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 27 papers of the proceedings placed in their sessions, 3 talks only in the programme, 11 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
-#   The programme does not name the session chairs; three tutorials (structured overlay networks, organic computing, spatial computing for swarms) are listed without speakers.
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 27 papers of the proceedings placed in their sessions, 6 talks only in the programme, 11 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   The programme does not name the session chairs; the people of the tutorials are from http://radlab.cs.berkeley.edu/saso2009/tutorials.html (copy of 2010-10-04 on https://web.archive.org/), where the first names are initials.
+@session Tutorials | 
+@talk Structured Overlay Networks: Self-Organization and Scalability Issues | Anwitaman Datta {Anwitaman Datta Dblpdxanwitamandatta}; Ali Ghodsi {Ali Ghodsi Dblphbxeccgyc}
+@talk Organic Computing: Methodology and Applications | Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}
+@talk Spatial Computing for Swarms | Jacob Beal {Jacob Beal Dblpecxbjfd}
 @session Keynote | 
 @keynote Applying Machine Learning to Systems Management | David Patterson {David A. Patterson Dblppxdapatterson}
 @session Theory | 
@@ -25,7 +29,7 @@ Optimising Sensor Layouts for Direct Measurement of Discrete Variables | X. Rosa
 Biologically-Inspired Construction of Connected k-Hop Dominating Sets in Wireless Sensor Networks | Peter Janacik {Peter Janacik Dblpahxcadc}; Alexander Kujat {Alexander Kujat Dblpgjxhgdf}
 Self-organization of Very Large Sensor Networks Based on Small-worlds Principles | Dan C. Marinescu {Dan C. Marinescu Dblpmxdancristianmarinescu}; Chen Yu {Chen Yu Dblpjixeidjyf}; Gabriela M. Marinescu {Gabriela M. Marinescu Dblpifxdgji}
 @session Panel | 
-@panel Self-management and Cloud Computing | Ozalp Babaoglu {Özalp Babaoglu Dblpbxobabaoglu} [moderator]; John Wilkes {John Wilkes Dblpwxjohnwilkes}; Tal Klein; Alexander Clemm; Thorsten von Eicken {Thorsten von Eicken Dblphgxfcai}; Mendel Rosenblum {Mendel Rosenblum Dblprxmendelrosenblum}
+@panel Self-management and Cloud Computing | Ozalp Babaoglu {Özalp Babaoglu Dblpbxobabaoglu} [moderator]; John Wilkes {John Wilkes Dblpwxjohnwilkes}; Tal Klein; Alexander Clemm {Alexander Clemm Dblpjhxdcbf}; Thorsten von Eicken {Thorsten von Eicken Dblphgxfcai}; Mendel Rosenblum {Mendel Rosenblum Dblprxmendelrosenblum}
 @session Hardware and Networking | 
 Generic Self-Adaptation to Reduce Design Effort for System-on-Chip | Andreas Bernauer {Andreas Bernauer Dblpiaxdebb}; Oliver Bringmann {Oliver Bringmann Dblpagxgied}; Wolfgang Rosenstiel {Wolfgang Rosenstiel Dblprxwrosenstiel}
 A Theoretical Examination of a Self-Adaptation Approach to Improve the Real-Time Capabilities in Multi-Threaded Microprocessors | Uwe Brinkschulte {Uwe Brinkschulte Dblpafxddjg}; Mathias Pacher {Mathias Pacher Dblphexfgdd}

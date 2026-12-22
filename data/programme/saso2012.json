@@ -1,29 +1,9 @@
 {
  "year": 2012,
- "source": "https://www.proceedings.com/content/016/016963webtoc.pdf",
+ "source": "http://saso2012.univ-lyon1.fr/program.php (copy of 2021-12-05 on https://web.archive.org/)",
  "read": "2026-12-22",
- "note": "Sessions from the table of contents of the proceedings (no session chairs there); keynotes and tutorials from https://lists.cs.umbc.edu/pipermail/agents/Week-of-Mon-20120813/002244.html",
+ "note": "Tutorials from the proceedings.",
  "sessions": [
-  {
-   "title": "Keynotes",
-   "chairs": [],
-   "items": [
-    {
-     "kind": "keynote",
-     "title": "Secrets of Swarms Architects: Understanding Construction Dynamics in Ant Colonies",
-     "authors": [
-      "Guy Theraulaz {Guy Theraulaz Dblpegxghij}"
-     ]
-    },
-    {
-     "kind": "keynote",
-     "title": "Social Consensus as a Self-organization Phenomenon",
-     "authors": [
-      "Maxi San Miguel"
-     ]
-    }
-   ]
-  },
   {
    "title": "Tutorials",
    "chairs": [],
@@ -55,8 +35,25 @@
    ]
   },
   {
-   "title": "Biologically-Inspired Self-Organization",
-   "chairs": [],
+   "title": "Keynote",
+   "chairs": [
+    "Salima Hassas {Salima Hassas Dblpdixchej}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Secrets of Swarms Architects: Understanding Construction Dynamics in Ant Colonies",
+     "authors": [
+      "Guy Theraulaz {Guy Theraulaz Dblpegxghij}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Biologically-Inspired Self-Organization I",
+   "chairs": [
+    "Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}"
+   ],
    "items": [
     {
      "kind": "paper",
@@ -76,108 +73,10 @@
    ]
   },
   {
-   "title": "Engineering Self-Adaptive Systems",
-   "chairs": [],
-   "items": [
-    {
-     "kind": "paper",
-     "title": "On the Influence of Inter-Agent Variation on Multi-Agent Algorithms Solving a Dynamic Task Allocation Problem under Uncertainty",
-     "authors": []
-    },
-    {
-     "kind": "paper",
-     "title": "Realizing a Proactive, Self-Optimizing System Behavior within Adaptive, Heterogeneous Many-Core Architectures",
-     "authors": []
-    }
-   ]
-  },
-  {
-   "title": "SASO and Software Engineering",
-   "chairs": [],
-   "items": [
-    {
-     "kind": "paper",
-     "title": "Towards Meta-Adaptation Support with Reusable and Composable Adaptation Components",
-     "authors": []
-    },
-    {
-     "kind": "paper",
-     "title": "Towards Dynamic Evolution of Self-Adaptive Systems Based on Dynamic Updating of Control Loops",
-     "authors": []
-    },
-    {
-     "kind": "paper",
-     "title": "Controlling Self-Organising Software Applications with Archetypes",
-     "authors": []
-    }
-   ]
-  },
-  {
-   "title": "Self-Organizing Distributed Systems",
-   "chairs": [],
-   "items": [
-    {
-     "kind": "paper",
-     "title": "Gossip-Based Learning under Drifting Concepts in Fully Distributed Networks",
-     "authors": []
-    },
-    {
-     "kind": "paper",
-     "title": "An Extremum Seeking Algorithm for Message Batching in Total Order Protocols",
-     "authors": []
-    },
-    {
-     "kind": "paper",
-     "title": "Reconfiguration Primitives for Self-Adapting Overlays in Distributed Publish-Subscribe Systems",
-     "authors": []
-    },
-    {
-     "kind": "paper",
-     "title": "Bridging Interference Barriers in Self-Organized Synchronization",
-     "authors": []
-    }
-   ]
-  },
-  {
-   "title": "Self-Organization in Socio-Economic Systems",
-   "chairs": [],
-   "items": [
-    {
-     "kind": "paper",
-     "title": "Self-Organising Common-Pool Resource Allocation and Canons of Distributive Justice",
-     "authors": []
-    },
-    {
-     "kind": "paper",
-     "title": "Optimised Reputation-Based Adaptive Punishment for Limited Observability",
-     "authors": []
-    }
-   ]
-  },
-  {
-   "title": "Self-Organization in Networks",
-   "chairs": [],
-   "items": [
-    {
-     "kind": "paper",
-     "title": "Constructing Communication Networks with Evolved Digital Organisms",
-     "authors": []
-    },
-    {
-     "kind": "paper",
-     "title": "Dealing with Bootstrapping, Maintenance, and Network Partitions and Mergers in Structured Overlay Networks",
-     "authors": []
-    },
-    {
-     "kind": "paper",
-     "title": "Can Degree Correlation Help to Design Resilient Superpeer Networks?",
-     "authors": []
-    }
-   ]
-  },
-  {
-   "title": "Biologically-Inspired Self-Organization (short papers)",
-   "chairs": [],
+   "title": "Biologically-Inspired Self-Organization II",
+   "chairs": [
+    "Jacob Beal {Jacob Beal Dblpecxbjfd}"
+   ],
    "items": [
     {
      "kind": "paper",
@@ -197,20 +96,44 @@
    ]
   },
   {
-   "title": "Engineering Self-Adaptive Systems (short papers)",
-   "chairs": [],
+   "title": "Engineering Self-Adaptive Systems",
+   "chairs": [
+    "Jean-Pierre Georgé {Jean-Pierre Georgé Dblpbbxbfhc}"
+   ],
    "items": [
     {
      "kind": "paper",
+     "title": "On the Influence of Inter-Agent Variation on Multi-Agent Algorithms Solving a Dynamic Task Allocation Problem under Uncertainty",
+     "authors": []
+    },
+    {
+     "kind": "paper",
      "title": "Fast Precise Distributed Control for Energy Demand Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Realizing a Proactive, Self-Optimizing System Behavior within Adaptive, Heterogeneous Many-Core Architectures",
      "authors": []
     }
    ]
   },
   {
-   "title": "SASO and Software Engineering (short papers)",
-   "chairs": [],
+   "title": "SASO and Software Engineering I",
+   "chairs": [
+    "Kurt Geihs {Kurt Geihs Dblpgxkurtgeihs}"
+   ],
    "items": [
+    {
+     "kind": "paper",
+     "title": "Towards Meta-Adaptation Support with Reusable and Composable Adaptation Components",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Dynamic Evolution of Self-Adaptive Systems Based on Dynamic Updating of Control Loops",
+     "authors": []
+    },
     {
      "kind": "paper",
      "title": "Collective Self-Tuning for Complex Product Design",
@@ -224,9 +147,85 @@
    ]
   },
   {
-   "title": "Self-Organization in Socio-Economic Systems (short papers)",
-   "chairs": [],
+   "title": "SASO and Software Engineering II",
+   "chairs": [
+    "Niloy Ganguly {Niloy Ganguly Dblpfcxgjih}"
+   ],
    "items": [
+    {
+     "kind": "paper",
+     "title": "Controlling Self-Organising Software Applications with Archetypes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self-Organizing Distributed Systems I",
+   "chairs": [
+    "Anthony Karageorgos {Anthony Karageorgos Dblpijxfdii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Gossip-Based Learning under Drifting Concepts in Fully Distributed Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Extremum Seeking Algorithm for Message Batching in Total Order Protocols",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self-Organizing Distributed Systems II",
+   "chairs": [
+    "Márk Jelasity {Márk Jelasity Dblpjjxgbi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reconfiguration Primitives for Self-Adapting Overlays in Distributed Publish-Subscribe Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bridging Interference Barriers in Self-Organized Synchronization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Paul Robertson {Paul Robertson Dblpegxefehyb}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Social Consensus as a Self-organization Phenomenon",
+     "authors": [
+      "Maxi San Miguel {Maxi San Miguel Dblpjgxbbajd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Self-Organization in Socio-Economic Systems",
+   "chairs": [
+    "Franco Zambonelli {Franco Zambonelli Dblpfexdbea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Self-Organising Common-Pool Resource Allocation and Canons of Distributive Justice",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimised Reputation-Based Adaptive Punishment for Limited Observability",
+     "authors": []
+    },
     {
      "kind": "paper",
      "title": "Modeling Adaptative Social Behavior in Collective Problem Solving Algorithms",
@@ -243,12 +242,67 @@
      "authors": []
     }
    ]
+  },
+  {
+   "title": "Self-Organization in Networks",
+   "chairs": [
+    "Ozalp Babaoglu {Özalp Babaoglu Dblpbxobabaoglu}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Constructing Communication Networks with Evolved Digital Organisms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dealing with Bootstrapping, Maintenance, and Network Partitions and Mergers in Structured Overlay Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Can Degree Correlation Help to Design Resilient Superpeer Networks?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "SASO Systems - New Research Directions",
+     "authors": [
+      "Niloy Ganguly {Niloy Ganguly Dblpfcxgjih} [moderator]",
+      "Maxi San Miguel {Maxi San Miguel Dblpjgxbbajd}",
+      "Márk Jelasity {Márk Jelasity Dblpjjxgbi}",
+      "Alois Ferscha {Alois Ferscha Dblpfxaloisferscha}",
+      "Jacob Beal {Jacob Beal Dblpecxbjfd}",
+      "Howard E. Shrobe {Howard E. Shrobe Dblpsxhowardeshrobe}"
+     ]
+    }
+   ]
   }
  ],
  "dblp": {
+  "Dblpbbxbfhc": "11/1572",
+  "Dblpbxobabaoglu": "b/OBabaoglu",
   "Dblpdcxbef": "32/145",
+  "Dblpdixchej": "38/2749",
+  "Dblpecxbjfd": "42/1953",
+  "Dblpegxefehyb": "46/4547-1",
   "Dblpegxghij": "46/6789",
+  "Dblpfcxgjih": "52/6987",
+  "Dblpfexdbea": "54/3140",
+  "Dblpfxaloisferscha": "f/AloisFerscha",
+  "Dblpgxkurtgeihs": "g/KurtGeihs",
   "Dblpidxdgad": "83/3603",
-  "Dblpifxgajf": "85/6095"
+  "Dblpifxgajf": "85/6095",
+  "Dblpijxfdii": "89/5388",
+  "Dblpjgxbbajd": "96/11093",
+  "Dblpjjxgbi": "99/618",
+  "Dblpsxhowardeshrobe": "s/HowardEShrobe",
+  "Dblpvxmirkoviroli": "v/MirkoViroli"
  }
 }

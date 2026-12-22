@@ -4,8 +4,13 @@
 # checked 2026-12-22 against Crossref (https://api.crossref.org/, the IEEE records of the proceedings): dblp lists every paper.
 # All papers of the proceedings, in the order of their first pages.
 # programme: https://www.proceedings.com/content/004/004184webtoc.pdf (read 2026-12-22)
-#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 44 papers of the proceedings placed in their sessions, 0 talks only in the programme, 19 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
-#   Sessions from the table of contents of the proceedings; the session chairs are not named there.
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 44 papers of the proceedings placed in their sessions, 4 talks only in the programme, 19 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   Sessions from the table of contents of the proceedings; the session chairs are not named there; the tutorials are from http://polaris.ing.unimo.it/saso2008/tutorials.html (copy of 2010-04-28 on https://web.archive.org/).
+@session Tutorials | 
+@talk Consensus-based Design of Self-Organizing Multi-Agent Systems | Reza Olfati-Saber
+@talk Autonomic Grid Computing: Self-Adapting and Self-Organizing Approaches and Applications | Manish Parashar {Manish Parashar Dblppxmanishparashar}; Omer F. Rana {Omer F. Rana Dblprxomerfrana}
+@talk Self-Organizing Applications with Polyagents | Sven A. Brueckner {Sven A. Brueckner Dblpbxsvenbrueckner}
+@talk Spatial Approaches to Pervasive Computing | Jonathan Bachrach {Jonathan Bachrach Dblpjcxcaij}; Jacob Beal {Jacob Beal Dblpecxbjfd}; Cristian Borcea {Cristian Borcea Dblpgjxih}; Marco Mamei {Marco Mamei Dblpjaxgfdc}
 @session Invited talks | 
 @invited Universal Patterns of Collective Motion from Minimal Models of Flocking | Tamás Vicsek {Tamás Vicsek Dblphjxbgca}
 @invited When Will the Internet Monitor and Manage Itself? | Scott Kirkpatrick {Scott Kirkpatrick Dblpdjxfbjc}

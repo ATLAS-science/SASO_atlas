@@ -11,7 +11,7 @@
 @talk Formal Models of Social Processes: The Pursuit of Computational Justice in Self-Organising Multi-Agent Systems | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Dídac Busquets {Dídac Busquets Dblpjhxcfhf}; Régis Riveret {Régis Riveret Dblphhxcfbc}
 @talk Complex Structures and Collective Dynamics in Networked Systems: A Tutorial | Ingo Scholtes {Ingo Scholtes Dblpsxingoscholtes}; Markus Esch {Markus Esch Dblpfhxehga}
 @session Keynote | David Breen {David E. Breen Dblpdjxbhia}
-@keynote No Equations, No Variables: A Computer-Assisted Approach to Modeling Complex Systems | Yannis Kevrekidis
+@keynote No Equations, No Variables: A Computer-Assisted Approach to Modeling Complex Systems | Yannis Kevrekidis {Ioannis G. Kevrekidis Dblpehxgebi}
 @session Distributed Systems and Smart Grid | Ichiro Satoh {Ichiro Satoh Dblpacxccii}
 A Trust- and Cooperation-Based Solution of a Dynamic Resource Allocation Problem | Gerrit Anders {Gerrit Anders Dblpebxbajec}; Jan-Philipp Steghöfer {Jan-Philipp Steghöfer Dblpbgxhbch}; Florian Siefert {Florian Siefert Dblpbbhxgada}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}
 Self-Adapting Coalition Formation Among Electric Vehicles in Smart Grids | Gabriel de Oliveira Ramos {Gabriel de Oliveira Ramos Dblpbddxccjj}; Juan C. Burguillo-Rial {Juan C. Burguillo-Rial Dblpcgxgfae}; Ana L. C. Bazzan {Ana L. C. Bazzan Dblpbxanalcbazzan}

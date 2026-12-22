@@ -13,7 +13,7 @@
      "title": "Global-to-Local Programming: Design and Analysis for Amorphous Computers",
      "authors": [
       "Radhika Nagpal {Radhika Nagpal Dblpiexfgdh}",
-      "Daniel Yamins"
+      "Daniel Yamins {Daniel Yamins Dblpegxdcgg}"
      ]
     },
     {
@@ -130,11 +130,11 @@
      "title": "An Industrial Perspective on Self-Adaptive and Self-Organizing Systems",
      "authors": [
       "Robert Laddaga {Robert Laddaga Dblpbbxdhig} [moderator]",
-      "Bruno Klauser",
+      "Bruno Klauser {Bruno Klauser Dblphexefjb}",
       "Ashvin Sanghvi",
       "Fabrice Saffre {Fabrice Saffre Dblpdixgjig}",
       "Mark Berman",
-      "Gregory T. Sullivan",
+      "Gregory T. Sullivan {Gregory T. Sullivan Dblpcaxgeie}",
       "Scott Alexander {Scott Alexander Dblphgxeegc}"
      ]
     }
@@ -442,8 +442,11 @@
  "dblp": {
   "Dblpbbxdhig": "11/3786",
   "Dblpbxsvenbrueckner": "b/SvenBrueckner",
+  "Dblpcaxgeie": "20/6484",
   "Dblpdfxgigi": "35/6868",
   "Dblpdixgjig": "38/6986",
+  "Dblpegxdcgg": "46/3266",
+  "Dblphexefjb": "74/4591",
   "Dblphgxeegc": "76/4462",
   "Dblphxkarenzitahaigh": "h/KarenZitaHaigh",
   "Dblphxmichaelghinchey": "h/MichaelGHinchey",

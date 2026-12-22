@@ -1,0 +1,240 @@
+{
+ "year": 2011,
+ "source": "http://www.cscs.umich.edu/SASO2011/index.php?menu=technical_program (copy of 2011-08-18 on https://web.archive.org/)",
+ "read": "2026-12-22",
+ "note": "The advance programme names no session chairs, and the members of its panel were still to be announced. The tutorial printed in the proceedings as \"Self-Aware Networks\" was announced as \"Autonomic and Self-Aware Networks, and the Example of the Cognitive Packet Network\", by Erol Gelenbe and Ricardo Lent.",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Self-Aware Networks",
+     "authors": [
+      "Erol Gelenbe {Erol Gelenbe Dblpgxerolgelenbe}",
+      "Ricardo Lent {Ricardo Lent Dblpfbxbijb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Modeling and Application of Self-organizing Systems",
+     "authors": [
+      "Hermann de Meer {Hermann de Meer Dblpmxhermanndemeer}",
+      "Richard Holzer {Richard Holzer Dblphxrichardholzer}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Self-organizing Smart Camera Systems",
+     "authors": [
+      "Jörg Hähner {Jörg Hähner Dblpejxefid}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "How to Build Self-Modeling Systems",
+     "authors": [
+      "Christopher Landauer {Christopher Landauer Dblpdcxbef}",
+      "Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Self-Organizing and Self-Adaptive Methods for Autonomous Naval Systems: Research Progress, Lessons Learned, Future Directions",
+     "authors": [
+      "Marc Steinberg"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Meta-Adaptation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Controlling the Learning Dynamics of Interacting Self-Adapting Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dependable Risk-Aware Efficiency Improvement for Self-Organizing Emergent Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Spatial Computing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "VSO: Self-Organizing Spatial Publish Subscribe",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NetDetect: Neighborhood Discovery in Wireless Networks Using Adaptive Beacons",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Stabilizing Computation and Preservation of Knowledge of Neighbor Clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Incentive-Based Self-Organization for 2 Dimensional Event Tracking",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Planning and Resource Allocation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Autonomic Role and Mission Allocation Framework for Wireless Sensor Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using an Automated Planner to Control an Organic Middleware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Self-Adaptation in Real-Time, Networked Systems: Efficient Solving of System Constraints for Automotive Embedded Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Monitoring",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Safety Engineering Framework for Open Adaptive Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Spectrum-Based Health Monitoring for Self-Adaptive Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "New Architectures",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Modeling Self-* Systems Using Chemically-Inspired Composable Patterns",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Dynamics of Self-Organization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the Impact of Variation on Self-Organizing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Reactive Agent Based Vehicle Platoon Algorithm with Integrated Obstacle Avoidance Ability",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Self Organized Collective Wisdom (with a little help)",
+     "authors": [
+      "Scott Page {Scott E. Page Dblpbhxbajh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Social Dynamics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Axiomatisation of Socio-Economic Principles for Self-Organising Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using the Process of Norm Emergence to Model Consensus Formation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Socially-Constrained Exogenously-Driven Opinion Dynamics: Explorations with a Multi-agent Model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph Self-Organization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Self-Organized Load-Balancing Algorithm for Overlay-Based Decentralized Service Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combining Trust and Self-Organization for Robust Maintaining of Information Coherence in Disturbed MAS",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Exploratory Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Neuroevolution of Controllers for Self-Organizing Mobile Ad Hoc Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Evolutionary Approach to Network Self-Organization and Resilient Data Diffusion",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbhxbajh": "17/1097",
+  "Dblpdcxbef": "32/145",
+  "Dblpejxefid": "49/4583",
+  "Dblpfbxbijb": "51/1891",
+  "Dblpgxerolgelenbe": "g/ErolGelenbe",
+  "Dblphxrichardholzer": "h/RichardHolzer",
+  "Dblpifxgajf": "85/6095",
+  "Dblpmxhermanndemeer": "m/HermanndeMeer"
+ }
+}
